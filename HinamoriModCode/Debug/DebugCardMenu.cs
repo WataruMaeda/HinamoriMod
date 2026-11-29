@@ -202,7 +202,7 @@ public partial class DebugCardMenu : Control
                 var held = owned.FirstOrDefault(r => r.Id == model.Id);
                 if (ownedOnly.ButtonPressed && held == null) continue;
                 string name;
-                try { name = model.Title; } catch { name = model.Id.Entry; }
+                try { name = model.Title.GetFormattedText() ?? model.Id.Entry; } catch { name = model.Id.Entry; }
                 if (!name.Contains(search.Text, StringComparison.OrdinalIgnoreCase) &&
                     !model.Id.Entry.Contains(search.Text, StringComparison.OrdinalIgnoreCase)) continue;
                 var row = new HBoxContainer();
