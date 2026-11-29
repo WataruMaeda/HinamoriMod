@@ -4,7 +4,7 @@ using Godot;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Context;
 using MegaCrit.Sts2.Core.Entities.Players;
-using MegaCrit.Sts2.Core.Nodes.Rooms;
+using MegaCrit.Sts2.Core.Runs;
 
 namespace HinamoriMod.HinamoriModCode.Debug;
 
@@ -17,6 +17,16 @@ public partial class DebugInputHandler : Control
         SetAnchorsAndOffsetsPreset(LayoutPreset.FullRect);
         MouseFilter = MouseFilterEnum.Ignore;
         ProcessMode = ProcessModeEnum.Always;
+    }
+
+    public override void _Process(double delta)
+    {
+        if (_menu != null && GodotObject.IsInstanceValid(_menu) &&
+            (RunManager.Instance.IsChangingRooms || RunManager.Instance.HasRunEnded))
+        {
+            _menu.QueueFree();
+            _menu = null;
+        }
     }
 
     public override void _UnhandledKeyInput(InputEvent @event)
@@ -32,14 +42,10 @@ public partial class DebugInputHandler : Control
             return;
         }
 
-        if (!CombatManager.Instance.IsInProgress)
+        var manager = RunManager.Instance;
+        if (!manager.IsInProgress || manager.IsCleaningUp || manager.IsChangingRooms || manager.HasRunEnded)
             return;
-
-        var room = GetParent() as NCombatRoom;
-        var player = room?.CreatureNodes.Select(c => c.Entity)
-            .Where(c => c.Player != null && LocalContext.IsMe(c.Player))
-            .Select(c => c.Player!)
-            .FirstOrDefault();
+        var player = manager.DebugOnlyGetState()?.Players.FirstOrDefault(p => LocalContext.IsMe(p));
         if (player == null)
             return;
 
