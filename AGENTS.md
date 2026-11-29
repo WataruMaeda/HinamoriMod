@@ -15,7 +15,7 @@
 
 1. **本書 `AGENTS.md`** を読む。
 2. **`README.md`** でプロジェクト構造と資料の入口を確認する。
-3. **`GameReference/README.md`** を読み、調査済みAPI・処理フローの索引を把握する。
+3. **`WataruMaeda/Sts2BaseData` の `main` ブランチにある `GameReference/README.md`** を読み、調査済みAPI・処理フローの索引を把握する。
 4. **`GameReference/GameVersion.md`** で解析した `sts2.dll` のビルド番号・SHA-256・解析日時を確認する。現行ゲームDLLとの一致は別途検証が必要。記載されたバージョンでの静的解析結果を最新版の保証として扱わない。
 5. 依頼内容に応じ、**`GameReference/API/`、`GameReference/Mechanics/`、`GameReference/Powers/`** の該当ファイルを読む。全ファイルを無条件に読み込む必要はない。
 6. **指定ブランチの実コード**（例: `HinamoriModCode/Cards/`、`Powers/`、`Relics/`、`Patches/`、`MainFile.cs`）と、必要なローカライズ（`HinamoriMod/localization/`）を確認する。
@@ -25,6 +25,11 @@
 **GitHub検索の注意:** コード検索は既定ブランチのみを対象にする場合がある。作業ブランチの正確な内容は、必ずそのブランチを指定したファイル取得で確認する。
 
 ## 3. ゲーム本体の仕様を調べるとき
+
+- **本体資料の正式な参照先:** [`WataruMaeda/Sts2BaseData`](https://github.com/WataruMaeda/Sts2BaseData) の `main` ブランチ。以下および本書全体の `GameReference/` は、特記がない限りこの別リポジトリ内のパスを指す。HinamoriMod 内の旧資料を探すのではなく、GitHubでリポジトリとブランチを明示して取得する。
+- 本体の日本語名・効果・イベント文言は `GameReference/Localization/` の `cards.json`、`relics.json`、`powers.json`、`characters.json`、`ancients.json`、`events.json` などを参照する。翻訳情報だけでレアリティ・所属カードプール・内部挙動を断定しない。
+- 本体資料は原則参照専用とし、ユーザーの指示なく Sts2BaseData を変更しない。追加解析資料の保存先も Sts2BaseData とするが、書き込みはユーザーの指示を確認する。
+- 本体資料の取得に失敗した場合はその旨を報告し、推測で実装しない。
 
 - **一次資料:** `GameReference/` は、ローカルの `sts2.dll` を Mono.Cecil で解析して作成した資料。資料中の「DLLで確認した」「MOD向け使用例」「未確認」を区別する。
 - 参照優先順位: 対象ブランチの実コード → `GameReference` の該当解析 → 必要ならローカルの現行DLLで追加解析 → ユーザーへの確認。
@@ -61,7 +66,7 @@
 4. 最小限の変更を行い、既存カード・パワー・レリックの効果を維持する。
 5. 可能なら `dotnet build` と、関連するゲーム内シナリオを確認する。実行できなければ未検証と記載する。
 6. GitHubにプッシュしたら **ブランチ、変更ファイル、コミット、確認済み事項、未確認事項** を報告する。
-7. 新しいAPIや処理の解析が増えた場合、`GameReference` に再利用できる要約を追加する。ただしゲーム本体コードの大量転載は避ける。
+7. 新しいAPIや処理の解析が増えた場合、ユーザーの指示を確認して Sts2BaseData の `GameReference` に再利用できる要約を追加する。ただしゲーム本体コードの大量転載は避ける。
 
 ## 6. よくある不具合の確認観点
 

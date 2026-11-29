@@ -12,11 +12,15 @@ BLEACHの雛森桃をモチーフにした **Slay the Spire 2** 用MODの開発�
 
 ## ゲーム本体API・処理の解析資料
 
-- **[GameReference/README.md](GameReference/README.md)** — API、カード使用・コスト計算、パワーなどの資料一覧
-- **[GameReference/GameVersion.md](GameReference/GameVersion.md)** — 解析対象のSteamビルド・DLL SHA-256
-- [GameReference/API/](GameReference/API/) — 主要クラス・メソッドのシグネチャ
-- [GameReference/Mechanics/](GameReference/Mechanics/) — 処理フロー
-- [GameReference/Powers/](GameReference/Powers/) — 本体パワーの個別解析
+本体資料は別リポジトリ **[WataruMaeda/Sts2BaseData](https://github.com/WataruMaeda/Sts2BaseData)** の `main` ブランチを正式な参照先とします。MOD固有の実装・仕様は HinamoriMod で管理します。
+
+- **[GameReference/README.md](https://github.com/WataruMaeda/Sts2BaseData/blob/main/GameReference/README.md)** — API、カード使用・コスト計算、パワーなどの資料一覧
+- **[GameReference/GameVersion.md](https://github.com/WataruMaeda/Sts2BaseData/blob/main/GameReference/GameVersion.md)** — 解析対象のSteamビルド・DLL SHA-256
+- [GameReference/API/](https://github.com/WataruMaeda/Sts2BaseData/tree/main/GameReference/API/) — 主要クラス・メソッドのシグネチャ
+- [GameReference/Mechanics/](https://github.com/WataruMaeda/Sts2BaseData/tree/main/GameReference/Mechanics/) — 処理フロー
+- [GameReference/Powers/](https://github.com/WataruMaeda/Sts2BaseData/tree/main/GameReference/Powers/) — 本体パワーの個別解析
+
+- [GameReference/Localization/](https://github.com/WataruMaeda/Sts2BaseData/tree/main/GameReference/Localization) — 本体の日本語ローカライズ（カード、レリック、パワー、イベント等）
 
 資料は特定バージョンのDLLを静的解析したものです。ゲーム更新後はバージョン照合が必要です。
 
@@ -35,4 +39,4 @@ BLEACHの雛森桃をモチーフにした **Slay the Spire 2** 用MODの開発�
 
 ## 注意
 
-ゲーム本体のDLL、逆コンパイルしたソース一式、ゲームアセットは本リポジトリに保存せず、必要なAPI情報と独自の解析要約のみを `GameReference` に管理します。
+ゲーム本体のDLL、逆コンパイルしたソース一式、ゲームアセットは本リポジトリに保存せず、必要なAPI情報と独自の解析要約のみを Sts2BaseData の `GameReference` に管理します。
