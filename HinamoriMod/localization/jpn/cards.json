@@ -78,7 +78,7 @@
   "HINAMORIMOD-SPIRITUAL_PRESSURE_RELEASE_MOMO.title": "霊圧解放",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_RELEASE_MOMO.description": "手札の他のカード1枚を{IfUpgraded:show:選んで|ランダムに}[gold]廃棄[/gold]する。\n[gold]詠唱[/gold]{Chant:diff()}を得る。",
   "HINAMORIMOD-KIDO_PRODIGY_MOMO.title": "鬼道の才",
-  "HINAMORIMOD-KIDO_PRODIGY_MOMO.description": "[gold]詠唱[/gold]1を得る。\n手札のカード{IfUpgraded:show:すべて|1枚}を戦闘中[gold]アップグレード[/gold]する。",
+  "HINAMORIMOD-KIDO_PRODIGY_MOMO.description": "[gold]詠唱[/gold]1を得る。\n手札のカードすべてを戦闘中[gold]アップグレード[/gold]する。",
   "HINAMORIMOD-COMMUNION_WITH_TOBIUME_MOMO.title": "飛梅との対話",
   "HINAMORIMOD-COMMUNION_WITH_TOBIUME_MOMO.description": "[gold]詠唱[/gold]2を得る。\n[gold]火種[/gold]10を得る。\n次のターン、エナジーを{IfUpgraded:show:2|1}得る。",
   "HINAMORIMOD-FLAMES_PRESENCE_MOMO.title": "炎の気配",
