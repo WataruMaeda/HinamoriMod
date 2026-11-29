@@ -10,7 +10,7 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 /// <summary>
 /// 詠唱破棄：2ENのアンコモンパワー。
 /// 戦闘中、鬼道の詠唱コストを1減らす（最低0）。
-/// 強化すると天賦を得る。複数枚使用した場合は軽減量を加算する。
+/// 強化後は1EN。複数枚使用した場合は軽減量を加算する。
 /// </summary>
 public class KidoDisciplineMomo : HinamoriModCard
 {
@@ -36,7 +36,7 @@ public class KidoDisciplineMomo : HinamoriModCard
 
     protected override void OnUpgrade()
     {
-        // 強化後は初手で引けるよう天賦を付与する。
-        AddKeyword(CardKeyword.Innate);
+        // 強化後は設置コストを2ENから1ENにする。
+        EnergyCost.UpgradeBy(-1);
     }
 }
