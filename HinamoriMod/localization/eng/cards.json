@@ -77,7 +77,7 @@
   "HINAMORIMOD-SPIRITUAL_PRESSURE_RELEASE_MOMO.title": "Spiritual Pressure Release",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_RELEASE_MOMO.description": "{IfUpgraded:show:Choose 1 other card in your hand to Exhaust|Exhaust 1 random other card from your hand}.\nGain 5 Chant.",
   "HINAMORIMOD-KIDO_PRODIGY_MOMO.title": "Kido Prodigy",
-  "HINAMORIMOD-KIDO_PRODIGY_MOMO.description": "Gain 1 Chant.\nUpgrade {IfUpgraded:show:all cards|1 card} in your hand for the rest of combat.",
+  "HINAMORIMOD-KIDO_PRODIGY_MOMO.description": "Gain 1 Chant.\nUpgrade all cards in your hand for the rest of combat.",
   "HINAMORIMOD-COMMUNION_WITH_TOBIUME_MOMO.title": "Communion with Tobiume",
   "HINAMORIMOD-COMMUNION_WITH_TOBIUME_MOMO.description": "Gain 2 Chant.\nGain 10 Ember.\nGain {IfUpgraded:show:2|1} Energy next turn.",
   "HINAMORIMOD-FLAMES_PRESENCE_MOMO.title": "Flames Presence",
