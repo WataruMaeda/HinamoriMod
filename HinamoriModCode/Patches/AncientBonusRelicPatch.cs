@@ -6,6 +6,8 @@ using System.Threading.Tasks;
 using HarmonyLib;
 using HinamoriMod.HinamoriModCode.Relics;
 using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Models.Relics;
 using MegaCrit.Sts2.Core.Events;
 using MegaCrit.Sts2.Core.Models;
 
@@ -63,6 +65,15 @@ public static class AncientBonusRelicPatch
         if (selectedOption.Relic != null)
             ownedIds.Add(selectedOption.Relic.Id);
 
+        // Dusty Tome requires a non-transcendence Ancient card from this player's pool.
+        // Check eligibility without consuming reward RNG or mutating event options.
+        bool CanGrant(RelicModel relic) =>
+            relic is not DustyTome ||
+            player.Character.CardPool.GetUnlockedCards(
+                player.UnlockState, player.RunState.CardMultiplayerConstraint)
+                .Any(c => c.Rarity == CardRarity.Ancient &&
+                    !ArchaicTooth.TranscendenceCards.Contains(c));
+
         // AllPossibleOptions is the Ancient's own set of relic-bearing options.
         // Never pull from the generic relic reward pool.
         List<RelicModel> candidates = ancient.AllPossibleOptions
@@ -70,6 +81,7 @@ public static class AncientBonusRelicPatch
             .Select(o => o.Relic!)
             .Where(r => r.Rarity == MegaCrit.Sts2.Core.Entities.Relics.RelicRarity.Ancient)
             .Where(r => !ownedIds.Contains(r.Id) && r.IsAllowed(player.RunState))
+            .Where(CanGrant)
             .DistinctBy(r => r.Id)
             .ToList();
 
@@ -81,6 +93,7 @@ public static class AncientBonusRelicPatch
                 .Select(o => o.Relic!)
                 .Where(r => r.Rarity == MegaCrit.Sts2.Core.Entities.Relics.RelicRarity.Ancient)
                 .Where(r => !ownedIds.Contains(r.Id) && r.IsAllowed(player.RunState))
+                .Where(CanGrant)
                 .DistinctBy(r => r.Id)
                 .ToList();
         }
@@ -95,6 +108,20 @@ public static class AncientBonusRelicPatch
         // Stable ordering ensures the same RNG result selects the same relic on each peer.
         candidates = candidates.OrderBy(r => r.Id.Entry, StringComparer.Ordinal).ToList();
         RelicModel bonus = player.PlayerRng.Rewards.NextItem(candidates);
+        // AllPossibleOptions may contain an uninitialized canonical relic.
+        // Initialize only the selected bonus, preserving an already configured card.
+        if (bonus is DustyTome tome && tome.AncientCard == null)
+        {
+            tome = (DustyTome)(tome.IsMutable ? tome.MutableClone() : tome.ToMutable());
+            tome.SetupForPlayer(player);
+            if (tome.AncientCard == null)
+            {
+                Godot.GD.Print("[HinamoriMod] Ancient bonus skipped: Dusty Tome setup returned no card");
+                return;
+            }
+            bonus = tome;
+        }
+
         Godot.GD.Print("[HinamoriMod] Ancient bonus selected: " + bonus.Id);
         await RelicCmd.Obtain(bonus, player);
         starter.AncientBonusCount = currentAct + 1;
