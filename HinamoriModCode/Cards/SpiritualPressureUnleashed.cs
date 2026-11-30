@@ -5,10 +5,11 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.ValueProps;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
-/// <summary>霊圧の解放：エセリアル。毎ターン開始時にエナジーを1得る。</summary>
+/// <summary>さよなら：使用時に10ダメージ。毎ターンEN2・HP2回復。</summary>
 public class SpiritualPressureUnleashedMomo : HinamoriModCard
 {
     public override IEnumerable<CardKeyword> CanonicalKeywords =>
@@ -20,7 +21,7 @@ public class SpiritualPressureUnleashedMomo : HinamoriModCard
     ];
 
     public SpiritualPressureUnleashedMomo()
-        : base(2, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+        : base(1, CardType.Power, CardRarity.Rare, TargetType.Self)
     {
     }
 
@@ -28,12 +29,16 @@ public class SpiritualPressureUnleashedMomo : HinamoriModCard
     {
         await MegaCrit.Sts2.Core.Commands.CreatureCmd.TriggerAnim(Owner.Creature, "Prayer", 0f);
 
+        await CreatureCmd.Damage(choiceContext, Owner.Creature, 10m, ValueProp.Unpowered, null, null);
+        if (!Owner.Creature.IsAlive)
+            return;
+
         await PowerCmd.Apply<SpiritualPressureUnleashedPower>(
             choiceContext, Owner.Creature, 1m, Owner.Creature, this);
     }
 
     protected override void OnUpgrade()
     {
-        EnergyCost.UpgradeBy(-1);
+        RemoveKeyword(CardKeyword.Ethereal);
     }
 }
