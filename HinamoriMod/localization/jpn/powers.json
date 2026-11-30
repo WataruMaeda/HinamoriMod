@@ -11,7 +11,7 @@
   "HINAMORIMOD-FREE_CHANT_SKILL_POWER.title": "崩輪",
   "HINAMORIMOD-FREE_CHANT_SKILL_POWER.description": "次にプレイする[blue]{Amount}[/blue]枚のスキルのコストは[blue]0[/blue]{energyPrefix:energyIcons(1)}。",
   "HINAMORIMOD-FREE_CHANT_SKILL_POWER.smartDescription": "次にプレイする[blue]{Amount}[/blue]枚のスキルのコストは[blue]0[/blue]{energyPrefix:energyIcons(1)}。",
-  "HINAMORIMOD-NEXT_TURN_CHANT_POWER.title": "鬼道の修練",
+  "HINAMORIMOD-NEXT_TURN_CHANT_POWER.title": "憧れ",
   "HINAMORIMOD-NEXT_TURN_CHANT_POWER.description": "次のターン開始時、詠唱を{Amount}獲得する。",
   "HINAMORIMOD-NEXT_TURN_CHANT_POWER.smartDescription": "次のターン開始時、詠唱を{Amount}獲得する。",
   "HINAMORIMOD-KIDO_MASTER_POWER.title": "鬼道の達人",
