@@ -74,7 +74,7 @@
   "HINAMORIMOD-SPLITTING_VOID_MOMO.description": "Gain 1 Buffer.",
   "HINAMORIMOD-FULL_INCANTATION_MOMO.title": "Full Incantation",
   "HINAMORIMOD-FULL_INCANTATION_MOMO.description": "Gain 2 Chant.\nThe next Hado or Bakudo card you play deals {IfUpgraded:show:2|1.5} times damage and gains {IfUpgraded:show:2|1.5} times Block.",
-  "HINAMORIMOD-SPIRITUAL_PRESSURE_RELEASE_MOMO.title": "Spiritual Pressure Release",
+  "HINAMORIMOD-SPIRITUAL_PRESSURE_RELEASE_MOMO.title": "Lie",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_RELEASE_MOMO.description": "{IfUpgraded:show:Choose 1 other card in your hand to Exhaust|Exhaust 1 random other card from your hand}.\nGain 5 Chant.",
   "HINAMORIMOD-KIDO_PRODIGY_MOMO.title": "Kido Prodigy",
   "HINAMORIMOD-KIDO_PRODIGY_MOMO.description": "Gain 1 Chant.\nUpgrade all cards in your hand for the rest of combat.",
