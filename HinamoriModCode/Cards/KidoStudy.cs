@@ -17,7 +17,7 @@ public class KidoStudyMomo : HinamoriModCard
     ];
 
     public KidoStudyMomo()
-        : base(1, CardType.Power, CardRarity.Rare, TargetType.Self) { }
+        : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
