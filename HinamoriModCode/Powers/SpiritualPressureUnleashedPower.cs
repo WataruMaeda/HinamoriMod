@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 霊圧の解放：ターン開始時に追加エナジーを獲得する。
+/// さよなら：ターン開始時にスタックごとにEN2・HP2回復。
 /// ターン開始時フックの動作順は要ビルド・ゲーム内確認。
 /// </summary>
 public class SpiritualPressureUnleashedPower : HinamoriModPower
@@ -26,6 +26,8 @@ public class SpiritualPressureUnleashedPower : HinamoriModPower
         if (player != Owner.Player || !Owner.IsAlive || Amount <= 0)
             return;
 
-        await PlayerCmd.GainEnergy((int)Amount, player);
+        await PlayerCmd.GainEnergy(2 * (int)Amount, player);
+        if (Owner.IsAlive)
+            await CreatureCmd.Heal(Owner, 2 * (int)Amount);
     }
 }
