@@ -131,7 +131,7 @@
   "HINAMORIMOD-ITS_YOU_MOMO.description": "[gold]筋力[/gold]を{StrengthPower}得る。\nカードを1枚引く。",
   "HINAMORIMOD-KIDO_RECITATION_MOMO.title": "鬼道の反復",
   "HINAMORIMOD-KIDO_RECITATION_MOMO.description": "手札の破道または縛道1枚にリプレイ{Replay}を付与する。",
-  "HINAMORIMOD-KIDO_STUDY_MOMO.title": "鬼道の研鑽",
+  "HINAMORIMOD-KIDO_STUDY_MOMO.title": "錯乱",
   "HINAMORIMOD-KIDO_STUDY_MOMO.description": "毎ターン開始時、ランダムなカード1枚を生成し、廃棄とエセリアルを付与する。{IfUpgraded:show:\n生成するカードはアップグレード済み。|}",
   "HINAMORIMOD-INHERITED_RESOLVE_MOMO.title": "受け継ぐ想い",
   "HINAMORIMOD-INHERITED_RESOLVE_MOMO.description": "毎ターン開始時、ランダムなパワーカードを1枚生成する。このターン、それはコストを支払わずにプレイできる。{IfUpgraded:show:\n生成するカードはアップグレード済み。|}",
