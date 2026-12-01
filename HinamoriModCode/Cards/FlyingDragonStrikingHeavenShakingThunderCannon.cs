@@ -15,13 +15,9 @@ using System.Threading.Tasks;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 破道の六十三「飛竜撃賊震天雷炮」
-///
-/// 通常：10 + この戦闘でプレイした破道の回数 × 3
-/// 強化：10 + この戦闘でプレイした破道の回数 × 4
-///
-/// 自身の今回の使用はダメージ計算に含めない。
-/// 使用完了後は次回以降の破道使用回数に含まれる。
+/// 破道の九十一「千手皎天汰炮」
+/// 通常5、強化7ダメージを使用済み破道の回数分与える。
+/// 今回の使用は含めず、使用完了後は次回以降に計上する。
 /// </summary>
 public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
     : HinamoriModCard
@@ -50,11 +46,8 @@ public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        // 破道1回あたりの追加ダメージ
-        new DamageVar(3m, ValueProp.Move),
-
-        // 基本ダメージ
-        new IntVar("NormalDamage", 10m),
+        // 1ヒットあたりのダメージ
+        new DamageVar(5m, ValueProp.Move),
 
         // フィニッシャーと同じ計算用変数
         new CalculationBaseVar(0m),
@@ -75,7 +68,7 @@ public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
         : base(
             1,
             CardType.Attack,
-            CardRarity.Rare,
+            CardRarity.Uncommon,
             TargetType.AnyEnemy)
     {
     }
@@ -92,12 +85,11 @@ public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
         // 使用完了済みの破道だけを数える
         int hadoCount = GetHadoPlayCount();
 
-        // 基本ダメージ + 破道回数 × 追加ダメージ
-        decimal damage =
-            DynamicVars["NormalDamage"].IntValue
-            + DynamicVars.Damage.BaseValue * hadoCount;
+        if (hadoCount <= 0)
+            return;
 
-        await DamageCmd.Attack(damage)
+        await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+            .WithHitCount(hadoCount)
             .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
             .WithAttackerAnim("Cast", 0.5f)
@@ -107,7 +99,7 @@ public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
 
     protected override void OnUpgrade()
     {
-        // 破道1回あたりの追加ダメージを3→4に変更
-        DynamicVars.Damage.UpgradeValueBy(1m);
+        // 1ヒットあたりのダメージを5→7に変更
+        DynamicVars.Damage.UpgradeValueBy(2m);
     }
 }
