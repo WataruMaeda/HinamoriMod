@@ -5,6 +5,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Hooks;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
 using System;
@@ -23,6 +24,8 @@ public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
     : HinamoriModCard
 {
     private const string CalculatedHitsKey = "CalculatedHits";
+
+    private int _lastResolvedHitCount;
 
     public override int ChantCost => 2;
 
@@ -44,6 +47,16 @@ public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
                 card.HasHinamoriTag(HinamoriCardTag.Hado));
     }
 
+    // 固定EN・詠唱コストとは独立して、本体のX効果補正を適用する。
+    private int GetResolvedHitCount()
+    {
+        var combatState = CombatState;
+        if (combatState == null)
+            return 0;
+
+        return Math.Max(0, Hook.ModifyXValue(combatState, this, GetHadoPlayCount()));
+    }
+
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         // 1ヒットあたりのダメージ
@@ -60,7 +73,7 @@ public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
                 var flyingDragon =
                     (FlyingDragonStrikingHeavenShakingThunderCannonMomo)card;
 
-                return flyingDragon.GetHadoPlayCount();
+                return flyingDragon.GetResolvedHitCount();
             })
     ];
 
@@ -82,8 +95,11 @@ public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
 
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
 
-        // 使用完了済みの破道だけを数える
-        int hadoCount = GetHadoPlayCount();
+        // 初回使用時に補正済みXを確定し、リプレイでは同じ値を再利用する。
+        if (cardPlay.IsFirstInSeries)
+            _lastResolvedHitCount = GetResolvedHitCount();
+
+        int hadoCount = _lastResolvedHitCount;
 
         if (hadoCount <= 0)
             return;
