@@ -59,7 +59,7 @@
 | 雷吼炮 | Uncommon | ThunderRoarCannonMomo | 2EN＋詠3 | 40ダメージ | 45ダメージ | 殴打 | 実装済・未確認 |
 | 双蓮蒼火墜 | Rare | TwinLotusBlueFirefallMomo | 2EN＋詠3 | 敵全体に10ダメージ×2、火傷5 | 敵全体に12ダメージ×2、火傷5 | 旋風刃、アストラルパルス | 実装済・未確認 |
 | 黒棺 | Rare | BlackCoffinMomo | 0EN＋全詠唱 | 所持しているすべての詠唱を消費し、消費量×6ダメージ（詠唱コスト軽減対象外） | 消費量×8ダメージ | スターダスト | 実装済・未確認 |
-| 千手皎天汰炮 | Rare | FlyingDragonStrikingHeavenShakingThunderCannonMomo | 1EN＋詠2 | 戦闘中の使用済み破道回数分、5ダメージを与える | 1ヒット7ダメージ | フィニッシャー | 実装済・未確認（X補正TODO） |
+| 千手皎天汰炮 | Rare | FlyingDragonStrikingHeavenShakingThunderCannonMomo | 1EN＋詠2 | 戦闘中の使用済み破道回数分、5ダメージを与える | 1ヒット7ダメージ | フィニッシャー | X補正実装済・実機未確認 |
 
 ## 縛道（15件）
 
@@ -281,10 +281,10 @@
 - [ ] ビルド、0～3の表示と実消費、詠唱不足時の使用、捨て札からの回収、錯乱の自己生成・重複、通常・強化混在、マルチ同期を検証する。
 
 
-### TODO：千手皎天汰炮のX効果補正対応
+### 千手皎天汰炮のX効果補正対応（実装済・検証TODO）
 
 - 基礎Xは今回の使用を除く、自分の戦闘中の使用完了済み破道回数。X系レリック等の補正を攻撃回数に適用する。
 - 固定1EN＋詠唱2、レア、1ヒット通常5／強化7、単体攻撃を維持。EN全消費型のXコストには変更しない。
 - 例：破道3回、X＋2なら5ヒット（通常25、強化35、筋力等は各ヒットに適用）。基礎Xが0でも補正後Xが正なら攻撃する。
-- 調査済み：Sts2BaseData main の GameReference/Mechanics/CostCalculation.md、API/CardModel.md、API/CardPlay.md、API/RelicModel.md。固定ENと独自Xを分離して本体のX補正を呼ぶ正確なAPI・レリック側の適用条件は未確認。推測で実装しない。
-- 追加調査：本体のX補正レリック実装、対応するHook、標準XカードのX値取得経路を確認し、固定コストカードへの適用可否を検証する。表示と実際のヒット数、0回、リプレイ、自動使用、マルチプレイ、補正の重複適用をテストする。
+- 調査済み：Sts2BaseData feature/InputGPT の GameReference/Investigations/Delirium-XCost-2026-12-02.md。Hook.ModifyXValue(CombatState, this, rawX) を表示・実行の共通計算に使用。初回使用時に補正済み攻撃回数を確定し、リプレイで再利用する。
+- 未検証：ビルド、表示と実際のヒット数、0回、リプレイ、自動使用、マルチプレイ、補正の重複適用。ケミカルXの発光演出は本体のXフラグ条件を変更しないため対象外。
