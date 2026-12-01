@@ -36,6 +36,15 @@ public abstract class HinamoriModCard(
     /// <summary>
     /// 掴趾追雀による一時的な詠唱無料化
     /// </summary>
+    // 錯乱で生成されたカードの固定詠唱コストを戦闘中免除する。
+    public bool FreeChantThisCombat { get; private set; }
+
+    public void SetChantFreeThisCombat()
+    {
+        AssertMutable();
+        FreeChantThisCombat = true;
+    }
+
     public bool FreeChantThisTurn { get; private set; }
 
     public void SetChantFreeThisTurn()
@@ -118,6 +127,9 @@ public abstract class HinamoriModCard(
         {
             if (ChantCost < 0)
                 return -1;
+
+            if (FreeChantThisCombat)
+                return 0;
 
             // 記憶リキッド・各種ポーション等による一時的な無料化
             if (IsTemporarilyFreeCard)
@@ -211,7 +223,7 @@ public abstract class HinamoriModCard(
         get
         {
             if (ChantCost <= 0 || IsVoidFormFreeNow || IsTemporarilyFreeCard ||
-                IsPinnacleAutoPlay || FreeChantThisTurn)
+                IsPinnacleAutoPlay || FreeChantThisTurn || FreeChantThisCombat)
                 return 0;
             if (!IsMutable || CombatState == null)
                 return ChantCost;
@@ -272,6 +284,10 @@ public abstract class HinamoriModCard(
             _voidFormAppliesToPaidPlay = false;
             return true;
         }
+
+        // 錯乱による固定詠唱無料化（黒棺の固有処理は別）。
+        if (FreeChantThisCombat)
+            return true;
 
         // 記憶リキッド・各種ポーション等による一時的な無料化
         if (IsTemporarilyFreeCard)
