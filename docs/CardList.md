@@ -59,7 +59,7 @@
 | 雷吼炮 | Uncommon | ThunderRoarCannonMomo | 2EN＋詠3 | 40ダメージ | 45ダメージ | 殴打 | 実装済・未確認 |
 | 双蓮蒼火墜 | Rare | TwinLotusBlueFirefallMomo | 2EN＋詠3 | 敵全体に10ダメージ×2、火傷5 | 敵全体に12ダメージ×2、火傷5 | 旋風刃、アストラルパルス | 実装済・未確認 |
 | 黒棺 | Rare | BlackCoffinMomo | 0EN＋全詠唱 | 所持しているすべての詠唱を消費し、消費量×6ダメージ（詠唱コスト軽減対象外） | 消費量×8ダメージ | スターダスト | 実装済・未確認 |
-| 千手皎天汰炮 | Uncommon | FlyingDragonStrikingHeavenShakingThunderCannonMomo | 1EN＋詠2 | 戦闘中の使用済み破道回数分、5ダメージを与える | 1ヒット7ダメージ | フィニッシャー | 実装済・未確認 |
+| 千手皎天汰炮 | Rare | FlyingDragonStrikingHeavenShakingThunderCannonMomo | 1EN＋詠2 | 戦闘中の使用済み破道回数分、5ダメージを与える | 1ヒット7ダメージ | フィニッシャー | 実装済・未確認 |
 
 ## 縛道（15件）
 
