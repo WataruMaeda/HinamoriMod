@@ -68,7 +68,7 @@ public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
         : base(
             1,
             CardType.Attack,
-            CardRarity.Uncommon,
+            CardRarity.Rare,
             TargetType.AnyEnemy)
     {
     }
