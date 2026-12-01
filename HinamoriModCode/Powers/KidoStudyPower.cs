@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Models;
 
 namespace HinamoriMod.HinamoriModCode.Powers;
 
-/// <summary>鬼道の研鑽。掴趾追雀のカードプール・生成処理を再利用する。</summary>
+/// <summary>錯乱。ランダムなENコストの雛森カードを生成する。</summary>
 public class KidoStudyPower : HinamoriModPower
 {
     // 雛森専用のパワーアイコン。
@@ -32,7 +32,7 @@ public class KidoStudyPower : HinamoriModPower
             .GetUnlockedCards(
                 player.UnlockState,
                 player.RunState.CardMultiplayerConstraint)
-            .Where(card => card is HinamoriModCard)
+            .Where(card => card is HinamoriModCard && !card.EnergyCost.CostsX)
             .ToList();
 
         if (candidates.Count == 0)
@@ -50,11 +50,17 @@ public class KidoStudyPower : HinamoriModPower
             if (generated == null)
                 continue;
 
-            generated.AddKeyword(CardKeyword.Exhaust);
-            generated.AddKeyword(CardKeyword.Ethereal);
-
             if (UpgradeGeneratedCards && generated.IsUpgradable)
                 CardCmd.Upgrade(generated);
+
+            // 強化後に設定し、元のコストより高い値も許容する。
+            generated.EnergyCost.SetUntilPlayed(
+                player.RunState.Rng.CombatCardGeneration.NextInt(0, 4), false);
+            if (generated is HinamoriModCard momoCard)
+                momoCard.SetChantFreeThisCombat();
+
+            generated.AddKeyword(CardKeyword.Exhaust);
+            generated.AddKeyword(CardKeyword.Ethereal);
             await CardPileCmd.AddGeneratedCardToCombat(
                 generated, PileType.Hand, player);
         }
