@@ -88,7 +88,7 @@
   "HINAMORIMOD-SPIRITUAL_ENERGY_CONVERSION_MOMO.description": "Spend 3 Chant.\nGain {Energy:diff()} Energy.",
   "HINAMORIMOD-ADVERSITY_FLAME_MOMO.title": "Despair",
   "HINAMORIMOD-ADVERSITY_FLAME_MOMO.description": "Exhaust all Status{IfUpgraded:show: and Curse|} cards in your hand, draw pile, and discard pile.\nGain {Ember:diff()} [gold]Ember[/gold] for each card exhausted.",
-  "HINAMORIMOD-TOBIUMES_SLASH_MOMO.title": "Tobiume's Slash",
+  "HINAMORIMOD-TOBIUMES_SLASH_MOMO.title": "Blade of Fury",
   "HINAMORIMOD-TOBIUMES_SLASH_MOMO.description": "Deal {Damage:diff()} damage to an enemy.\nGain {Forge:diff()} [gold]Ember[/gold].",
   "HINAMORIMOD-FLAME_GUARD_MOMO.title": "Flame Guard",
   "HINAMORIMOD-FLAME_GUARD_MOMO.description": "Gain {Block:diff()} Block.\nGain {Forge:diff()} [gold]Ember[/gold].",
