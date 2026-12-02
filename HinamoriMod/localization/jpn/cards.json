@@ -81,7 +81,7 @@
   "HINAMORIMOD-KIDO_PRODIGY_MOMO.description": "[gold]詠唱[/gold]1を得る。\n手札のカードすべてを戦闘中[gold]アップグレード[/gold]する。",
   "HINAMORIMOD-COMMUNION_WITH_TOBIUME_MOMO.title": "飛梅との対話",
   "HINAMORIMOD-COMMUNION_WITH_TOBIUME_MOMO.description": "[gold]詠唱[/gold]2を得る。\n[gold]火種[/gold]10を得る。\n次のターン、エナジーを{IfUpgraded:show:2|1}得る。",
-  "HINAMORIMOD-FLAMES_PRESENCE_MOMO.title": "炎の気配",
+  "HINAMORIMOD-FLAMES_PRESENCE_MOMO.title": "哀しみの炎",
   "HINAMORIMOD-FLAMES_PRESENCE_MOMO.description": "[gold]火種[/gold]{Ember:diff()}を得る。",
   "HINAMORIMOD-AVENGE_CAPTAIN_AIZEN_MOMO.title": "藍染隊長の仇",
   "HINAMORIMOD-AVENGE_CAPTAIN_AIZEN_MOMO.description": "{Damage:diff()}ダメージ、[gold]火傷[/gold]{Burn:diff()}を与える。{Block:diff()}[gold]ブロックを得る。[/gold]\n使用するたび、ダメージ・ブロックがそれぞれ{Growth:diff()}増加する。2ダメージごとに[gold]火傷[/gold]が1増加する。\n何度でもアップグレードできる。",
