@@ -71,7 +71,7 @@
   "HINAMORIMOD-FULL_INCANTATION_MOMO.description": "[gold]詠唱[/gold]2を得る。\n次に使用する[gold]破道[/gold]・[gold]縛道[/gold]のダメージとブロックが{IfUpgraded:show:2|1.5}倍になる。",
   "HINAMORIMOD-CHANT_PREPARATION_MOMO.title": "詠唱準備",
   "HINAMORIMOD-CHANT_PREPARATION_MOMO.description": "[gold]詠唱[/gold]{Chant:diff()}を得る。",
-  "HINAMORIMOD-SPIRITUAL_PRESSURE_FOCUS_MOMO.title": "霊圧集中",
+  "HINAMORIMOD-SPIRITUAL_PRESSURE_FOCUS_MOMO.title": "安心感",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_FOCUS_MOMO.description": "[gold]詠唱[/gold]{Chant:diff()}を得る。\nカードを{Cards:diff()}枚引く。",
   "HINAMORIMOD-KIDO_TRAINING_MOMO.title": "憧れ",
   "HINAMORIMOD-KIDO_TRAINING_MOMO.description": "[gold]詠唱[/gold]{Chant:diff()}を得る。\n次のターン、[gold]詠唱[/gold]{NextTurnChantPower:diff()}を得る。",
