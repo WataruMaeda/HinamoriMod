@@ -127,7 +127,7 @@
 | 詠唱破棄 | Uncommon | KidoDisciplineMomo | 2EN | すべての鬼道の詠唱コスト−1（最低0） | 天賦を付与、効果は同じ | 未設定 | 実装済・未確認 |
 | 鬼道の鍛錬 | Common | EssenceOfKidoMomo | 1EN | 鬼道を3回使用するたび1ドロー（回数はターンを跨いで蓄積） | 0EN | 未設定 | 実装済・未確認 |
 | 霊圧制御 | Uncommon | SpiritualPressureControlMomo | 1EN | 鬼道を使うたび3ブロック | 天賦を付与、効果は同じ | 未設定 | 実装済・未確認 |
-| 飛梅と共に | Uncommon | TogetherWithTobiumeMomo | 1EN | 毎ターン開始時、火種＋5 | 火種＋8 | 未設定 | 実装済・未確認 |
+| 仕組まれた悲劇 | Uncommon | TogetherWithTobiumeMomo | 1EN | 毎ターン開始時、火種＋5 | 火種＋8 | 未設定 | 実装済・未確認 |
 | 炎の循環 | Uncommon | FlameCycleMomo | 1EN | 火種を獲得するたびランダムな敵1体に火傷1（獲得処理1回につき1回発動） | 火種を獲得するたび敵全体に火傷1 | 未設定 | 実装済・未確認 |
 | どうして | Rare | KidoResearchMomo | 1EN | 毎ターン開始時、火種1を消費して筋力＋1・敏捷性＋1（火種不足時は不発） | 1EN、火種2を消費して筋力＋2・敏捷性＋2（火種不足時は不発） | 未設定 | 実装済・未確認 |
 | さよなら | Rare | SpiritualPressureUnleashedMomo | 1EN | エセリアル。自分に10ダメージ（ブロック可能）。毎ターン開始時、EN＋2、HP回復2 | エセリアル解除 | 未設定 | 実装済・未確認 |
