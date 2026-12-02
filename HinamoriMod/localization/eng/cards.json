@@ -118,7 +118,7 @@
   "HINAMORIMOD-BLAZING_TOBIUME_MOMO.description": "At the start of each turn, apply {BlazingTobiumePower:diff()} Burn to ALL enemies.",
   "HINAMORIMOD-FLAME_CYCLE_MOMO.title": "Flame Cycle",
   "HINAMORIMOD-FLAME_CYCLE_MOMO.description": "Whenever you gain Ember, apply 1 Burn to {IfUpgraded:show:ALL enemies|a random enemy}.",
-  "HINAMORIMOD-KIDO_RESEARCH_MOMO.title": "Kido Research",
+  "HINAMORIMOD-KIDO_RESEARCH_MOMO.title": "Why?",
   "HINAMORIMOD-KIDO_RESEARCH_MOMO.description": "At the start of each turn, consume {IfUpgraded:show:2|1} Ember to gain {IfUpgraded:show:2|1} Strength and {IfUpgraded:show:2|1} Dexterity. Does not trigger if you have insufficient Ember.",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_UNLEASHED_MOMO.title": "Goodbye",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_UNLEASHED_MOMO.description": "Take 10 damage (can be blocked).\nAt the start of each turn, gain 2 Energy and heal 2 HP.",
