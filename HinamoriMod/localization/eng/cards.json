@@ -80,7 +80,7 @@
   "HINAMORIMOD-KIDO_PRODIGY_MOMO.description": "Gain 1 Chant.\nUpgrade all cards in your hand for the rest of combat.",
   "HINAMORIMOD-COMMUNION_WITH_TOBIUME_MOMO.title": "Communion with Tobiume",
   "HINAMORIMOD-COMMUNION_WITH_TOBIUME_MOMO.description": "Gain 2 Chant.\nGain 10 Ember.\nGain {IfUpgraded:show:2|1} Energy next turn.",
-  "HINAMORIMOD-FLAMES_PRESENCE_MOMO.title": "Flames Presence",
+  "HINAMORIMOD-FLAMES_PRESENCE_MOMO.title": "Flames of Sorrow",
   "HINAMORIMOD-FLAMES_PRESENCE_MOMO.description": "Gain 5 Ember.",
   "HINAMORIMOD-SIX_ROD_LIGHT_PRISON_MOMO.title": "Rikujokoro",
   "HINAMORIMOD-SIX_ROD_LIGHT_PRISON_MOMO.description": "Apply {Weak:diff()} [gold]Weak[/gold] to an enemy.\nGain {Block:diff()} Block.\nThe next [gold]Power[/gold] you play costs 0 Energy and 0 Chant.",
