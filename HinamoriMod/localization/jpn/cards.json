@@ -69,7 +69,7 @@
   "HINAMORIMOD-SPLITTING_VOID_MOMO.description": "[gold]バッファ[/gold]を1得る。",
   "HINAMORIMOD-FULL_INCANTATION_MOMO.title": "完全詠唱",
   "HINAMORIMOD-FULL_INCANTATION_MOMO.description": "[gold]詠唱[/gold]2を得る。\n次に使用する[gold]破道[/gold]・[gold]縛道[/gold]のダメージとブロックが{IfUpgraded:show:2|1.5}倍になる。",
-  "HINAMORIMOD-CHANT_PREPARATION_MOMO.title": "詠唱準備",
+  "HINAMORIMOD-CHANT_PREPARATION_MOMO.title": "ひたむきな心",
   "HINAMORIMOD-CHANT_PREPARATION_MOMO.description": "[gold]詠唱[/gold]{Chant:diff()}を得る。",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_FOCUS_MOMO.title": "安心感",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_FOCUS_MOMO.description": "[gold]詠唱[/gold]{Chant:diff()}を得る。\nカードを{Cards:diff()}枚引く。",
