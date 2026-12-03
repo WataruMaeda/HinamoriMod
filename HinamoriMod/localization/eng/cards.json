@@ -114,7 +114,7 @@
   "HINAMORIMOD-SPIRITUAL_PRESSURE_CONTROL_MOMO.description": "Whenever you play a Kido card, gain 3 Block.",
   "HINAMORIMOD-TOGETHER_WITH_TOBIUME_MOMO.title": "Orchestrated Tragedy",
   "HINAMORIMOD-TOGETHER_WITH_TOBIUME_MOMO.description": "At the start of each turn, gain {TogetherWithTobiumePower:diff()} Ember.",
-  "HINAMORIMOD-BLAZING_TOBIUME_MOMO.title": "Blazing Tobiume",
+  "HINAMORIMOD-BLAZING_TOBIUME_MOMO.title": "Unhealed Wounds",
   "HINAMORIMOD-BLAZING_TOBIUME_MOMO.description": "At the start of each turn, apply {BlazingTobiumePower:diff()} Burn to ALL enemies.",
   "HINAMORIMOD-FLAME_CYCLE_MOMO.title": "Flame Cycle",
   "HINAMORIMOD-FLAME_CYCLE_MOMO.description": "Whenever you gain Ember, apply 1 Burn to {IfUpgraded:show:ALL enemies|a random enemy}.",
