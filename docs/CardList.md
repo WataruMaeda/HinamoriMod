@@ -124,7 +124,7 @@
 | カード名 | レアリティ | クラス名 | コスト | 通常効果 | 強化後 | 参考カード | 実装状況 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 鬼道の達人 | Uncommon | KidoMasterMomo | 2EN | 毎ターン開始時、詠唱＋2 | 毎ターン詠唱＋3 | 未設定 | 実装済・未確認 |
-| 詠唱破棄 | Uncommon | KidoDisciplineMomo | 2EN | すべての鬼道の詠唱コスト−1（最低0） | 天賦を付与、効果は同じ | 未設定 | 実装済・未確認 |
+| 勇気ある一歩 | Uncommon | KidoDisciplineMomo | 2EN | すべての鬼道の詠唱コスト−1（最低0） | 天賦を付与、効果は同じ | 未設定 | 実装済・未確認 |
 | 鬼道の鍛錬 | Common | EssenceOfKidoMomo | 1EN | 鬼道を3回使用するたび1ドロー（回数はターンを跨いで蓄積） | 0EN | 未設定 | 実装済・未確認 |
 | 霊圧制御 | Uncommon | SpiritualPressureControlMomo | 1EN | 鬼道を使うたび3ブロック | 天賦を付与、効果は同じ | 未設定 | 実装済・未確認 |
 | 仕組まれた悲劇 | Uncommon | TogetherWithTobiumeMomo | 1EN | 毎ターン開始時、火種＋5 | 火種＋8 | 未設定 | 実装済・未確認 |
