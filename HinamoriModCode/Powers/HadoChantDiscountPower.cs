@@ -1,14 +1,32 @@
+using System;
+using HinamoriMod.HinamoriModCode.Cards;
+using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Powers;
+using MegaCrit.Sts2.Core.Models;
 
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 public class HadoChantDiscountPower : HinamoriModPower
 {
-    // —Xê—p‚Ìƒpƒ[ƒAƒCƒRƒ“B
+    // é››æ£®å°‚ç”¨ã®ãƒ‘ãƒ¯ãƒ¼ã‚¢ã‚¤ã‚³ãƒ³ã€‚
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/HadoChantDiscountPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/HadoChantDiscountPower.png";
 
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
     protected override bool IsVisibleInternal => true;
+
+    public override bool TryModifyEnergyCostInCombatLate(
+        CardModel card, decimal originalCost, out decimal modifiedCost)
+    {
+        modifiedCost = originalCost;
+        if (card is not HinamoriModCard momo || card.Owner.Creature != Owner ||
+            !momo.HasHinamoriTag(HinamoriCardTag.Hado) || momo.ChantCost < 0 ||
+            card.EnergyCost.CostsX || originalCost <= 0 ||
+            (card.Pile?.Type != PileType.Hand && card.Pile?.Type != PileType.Play))
+            return false;
+
+        modifiedCost = Math.Max(0m, originalCost - Amount);
+        return true;
+    }
 }
