@@ -51,7 +51,7 @@
   "HINAMORIMOD-HANGING_STAR_MOMO.description": "Gain {Block:diff()} Block.\n[gold]Retain[/gold].\nReturn this card to your hand after playing it.\nPinnacle of Kido can automatically play each Tsuriboshi only once per turn.",
   "HINAMORIMOD-TRACING_SPARROW_MOMO.title": "Tracing Sparrow",
   "HINAMORIMOD-TRACING_SPARROW_MOMO.description": "Choose 1 of 3 random Hinamori cards and add it to your hand.\nIt costs 0 Energy and 0 Chant this turn and gains {Replay:diff()} [gold]Replay[/gold].",
-  "HINAMORIMOD-CHANT_PREPARATION_MOMO.title": "Chant Preparation",
+  "HINAMORIMOD-CHANT_PREPARATION_MOMO.title": "Devoted Heart",
   "HINAMORIMOD-CHANT_PREPARATION_MOMO.description": "Gain {Chant:diff()} Chant.",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_FOCUS_MOMO.title": "Reassurance",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_FOCUS_MOMO.description": "Gain {Chant:diff()} Chant.\nDraw {Cards:diff()} card(s).",
