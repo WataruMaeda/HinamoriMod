@@ -93,7 +93,7 @@
 | 嘘 | Uncommon | SpiritualPressureReleaseMomo | 1EN | 手札のほかのカード1枚をランダム廃棄、詠唱＋5 | 廃棄カードを選択可能 | 未設定 | 実装済・未確認 |
 | 鬼道の才 | Common | KidoProdigyMomo | 1EN | 詠唱＋1、手札1枚を戦闘中アップグレード | 手札すべてをアップグレード | 武装 | 実装済・未確認 |
 | 葛藤 | Uncommon | SpiritualEnergyConversionMomo | 0EN＋詠3 | 2EN獲得。詠唱コスト軽減可能 | 3EN獲得 | アラインメント（参考案） | 実装済・未確認 |
-| 副隊長の機転 | Uncommon | LieutenantsIngenuityMomo | 1EN | 山札から1枚選んで手札に加え、手札1枚を選んで廃棄 | 山札と捨て札から1枚ずつ選んで手札に加え、手札1枚を選んで廃棄 | 未設定 | 実装済・ゲーム内動作確認済 |
+| 決意の行動 | Uncommon | LieutenantsIngenuityMomo | 1EN | 山札から1枚選んで手札に加え、手札1枚を選んで廃棄 | 山札と捨て札から1枚ずつ選んで手札に加え、手札1枚を選んで廃棄 | 未設定 | 実装済・ゲーム内動作確認済 |
 
 ## 飛梅・火種（6件）
 
