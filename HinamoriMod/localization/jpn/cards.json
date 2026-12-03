@@ -87,7 +87,7 @@
   "HINAMORIMOD-AVENGE_CAPTAIN_AIZEN_MOMO.description": "{Damage:diff()}ダメージ、[gold]火傷[/gold]{Burn:diff()}を与える。{Block:diff()}[gold]ブロックを得る。[/gold]\n使用するたび、ダメージ・ブロックがそれぞれ{Growth:diff()}増加する。2ダメージごとに[gold]火傷[/gold]が1増加する。\n何度でもアップグレードできる。",
   "HINAMORIMOD-SPIRITUAL_ENERGY_CONVERSION_MOMO.title": "葛藤",
   "HINAMORIMOD-SPIRITUAL_ENERGY_CONVERSION_MOMO.description": "[gold]詠唱[/gold]3を消費する。\nエナジー{Energy:diff()}を得る。",
-  "HINAMORIMOD-KIDO_MASTER_MOMO.title": "鬼道の達人",
+  "HINAMORIMOD-KIDO_MASTER_MOMO.title": "戦線復帰",
   "HINAMORIMOD-KIDO_MASTER_MOMO.description": "毎ターン開始時、[gold]詠唱[/gold]{KidoMasterPower:diff()}を得る。",
   "HINAMORIMOD-ADVERSITY_FLAME_MOMO.title": "絶望",
   "HINAMORIMOD-ADVERSITY_FLAME_MOMO.description": "手札・山札・捨て札の状態異常{IfUpgraded:show:と呪い|}をすべて[gold]廃棄[/gold]する。\n廃棄したカード1枚につき[gold]火種[/gold]{Ember:diff()}を得る。",
