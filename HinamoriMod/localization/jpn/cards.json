@@ -119,7 +119,7 @@
   "HINAMORIMOD-TOGETHER_WITH_TOBIUME_MOMO.description": "毎ターン開始時、[gold]火種[/gold]を{TogetherWithTobiumePower:diff()}得る。",
   "HINAMORIMOD-BLAZING_TOBIUME_MOMO.title": "癒えない傷",
   "HINAMORIMOD-BLAZING_TOBIUME_MOMO.description": "毎ターン開始時、敵全体に[gold]火傷[/gold]{BlazingTobiumePower:diff()}を与える。",
-  "HINAMORIMOD-FLAME_CYCLE_MOMO.title": "炎の循環",
+  "HINAMORIMOD-FLAME_CYCLE_MOMO.title": "副隊長として",
   "HINAMORIMOD-FLAME_CYCLE_MOMO.description": "[gold]火種[/gold]を獲得するたび、{IfUpgraded:show:敵全体|ランダムな敵1体}に[gold]火傷[/gold]1を付与する。",
   "HINAMORIMOD-KIDO_RESEARCH_MOMO.title": "どうして",
   "HINAMORIMOD-KIDO_RESEARCH_MOMO.description": "毎ターン開始時、[gold]火種[/gold]{IfUpgraded:show:2|1}を消費して[gold]筋力[/gold]{IfUpgraded:show:2|1}と[gold]敏捷性[/gold]{IfUpgraded:show:2|1}を得る。火種が不足している場合は発動しない。",
