@@ -86,7 +86,7 @@
 | カード名 | レアリティ | クラス名 | コスト | 通常効果 | 強化後 | 参考カード | 実装状況 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 精神統一 | - | MeditationMomo | 1EN | 詠唱＋2 | 詠唱＋3 | 畏敬 | 実装済・未確認 |
-| 詠唱準備 | Common | ChantPreparationMomo | 0EN | 詠唱＋2、廃棄 | 廃棄なし | 墓場の爆発 | 実装済・未確認 |
+| ひたむきな心 | Common | ChantPreparationMomo | 0EN | 詠唱＋2、廃棄 | 廃棄なし | 墓場の爆発 | 実装済・未確認 |
 | 安心感 | Common | SpiritualPressureFocusMomo | 1EN | 詠唱＋1、1ドロー | 詠唱＋1、2ドロー | 未設定 | 実装済・未確認 |
 | 憧れ | Common | KidoTrainingMomo | 1EN | 詠唱＋1、次ターン詠唱＋3 | 次ターン詠唱＋4 | 隠し財産 | 実装済・未確認 |
 | 完全詠唱 | Rare | FullIncantationMomo | 2EN | 詠唱＋2、次の破道・縛道のダメージ／ブロック×1.5 | 倍率×2 | 未設定 | 実装済・未確認 |
