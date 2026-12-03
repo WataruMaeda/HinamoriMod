@@ -113,7 +113,7 @@
   "HINAMORIMOD-KIDO_DISCIPLINE_MOMO.description": "すべての[gold]鬼道[/gold]カードの詠唱コストを1減らす（最低0）。",
   "HINAMORIMOD-ESSENCE_OF_KIDO_MOMO.title": "鬼道の鍛錬",
   "HINAMORIMOD-ESSENCE_OF_KIDO_MOMO.description": "[gold]鬼道[/gold]を3回使用するたび、カードを1枚引く。",
-  "HINAMORIMOD-SPIRITUAL_PRESSURE_CONTROL_MOMO.title": "霊圧制御",
+  "HINAMORIMOD-SPIRITUAL_PRESSURE_CONTROL_MOMO.title": "助けたい想い",
   "HINAMORIMOD-SPIRITUAL_PRESSURE_CONTROL_MOMO.description": "[gold]破道[/gold]・[gold]縛道[/gold]を使用するたび、3[gold]ブロック[/gold]を得る。",
   "HINAMORIMOD-TOGETHER_WITH_TOBIUME_MOMO.title": "仕組まれた悲劇",
   "HINAMORIMOD-TOGETHER_WITH_TOBIUME_MOMO.description": "毎ターン開始時、[gold]火種[/gold]を{TogetherWithTobiumePower:diff()}得る。",
