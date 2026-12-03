@@ -106,7 +106,7 @@
   "HINAMORIMOD-FLAME_EXPLOSION_MOMO.description": "Deal {Damage:diff()} damage.\nTrigger the target's [gold]Burn[/gold] damage {Triggers:diff()} time(s), reducing [gold]Burn[/gold] by 1 after each trigger.",
   "HINAMORIMOD-FLAME_ABSORPTION_MOMO.title": "Flame Absorption",
   "HINAMORIMOD-FLAME_ABSORPTION_MOMO.description": "Remove all [gold]Burn[/gold] from the target.\nHeal 1 HP for every 3 [gold]Burn[/gold] removed.",
-  "HINAMORIMOD-KIDO_DISCIPLINE_MOMO.title": "Incantation Abandonment",
+  "HINAMORIMOD-KIDO_DISCIPLINE_MOMO.title": "A Courageous Step",
   "HINAMORIMOD-KIDO_DISCIPLINE_MOMO.description": "Reduce the Chant cost of all Kido cards by 1 (minimum 0).",
   "HINAMORIMOD-ESSENCE_OF_KIDO_MOMO.title": "Kido Discipline",
   "HINAMORIMOD-ESSENCE_OF_KIDO_MOMO.description": "Whenever you play 3 Kido cards, draw 1 card.",
