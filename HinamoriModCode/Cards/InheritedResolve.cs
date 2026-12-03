@@ -8,9 +8,12 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
-/// <summary>受け継ぐ想い。全キャラプールとスターコストは未対応。</summary>
+/// <summary>縛道「天挺空羅」。</summary>
 public class InheritedResolveMomo : HinamoriModCard
 {
+    public override HinamoriCardTag HinamoriTags =>
+        HinamoriCardTag.Bakudo | HinamoriCardTag.Kido;
+
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new PowerVar<InheritedResolvePower>(1m)
