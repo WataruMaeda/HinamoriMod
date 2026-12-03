@@ -18,7 +18,7 @@
   "HINAMORIMOD-CRAWLING_FLAME_MOMO.title": "Crawling Flame",
   "HINAMORIMOD-CRAWLING_FLAME_MOMO.description": "Deal {Damage:diff()} damage to an enemy and apply {Burn:diff()} Burn.",
   "HINAMORIMOD-YELLOW_FIRE_FLASH_MOMO.title": "Yellow Fire Flash",
-  "HINAMORIMOD-YELLOW_FIRE_FLASH_MOMO.description": "Deal {Damage:diff()} damage to an enemy.\nReduce the Chant cost of your next Hado card by 1.",
+  "HINAMORIMOD-YELLOW_FIRE_FLASH_MOMO.description": "Deal {Damage:diff()} damage to an enemy.\nReduce the Energy and Chant costs of your next Hado card by 1 each.",
   "HINAMORIMOD-BLUE_FIREFALL_MOMO.title": "Blue Firefall",
   "HINAMORIMOD-BLUE_FIREFALL_MOMO.description": "Deal {Damage:diff()} damage to ALL enemies.\nGain {Forge:diff()} [gold]Ember[/gold].",
   "HINAMORIMOD-ABOLISHING_FLAMES_MOMO.title": "Abolishing Flames",
