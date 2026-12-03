@@ -126,7 +126,7 @@
   "HINAMORIMOD-PINNACLE_OF_HADO_MOMO.description": "Whenever you draw a [gold]{IfUpgraded:show:Kido|Hado}[/gold] card, automatically play it.\nPinnacle of Kido can automatically play each Tsuriboshi only once per turn.",
   "HINAMORIMOD-ITS_YOU_MOMO.title": "It Was You!!",
   "HINAMORIMOD-ITS_YOU_MOMO.description": "Gain {StrengthPower} Strength.\nDraw 1 card.",
-  "HINAMORIMOD-KIDO_RECITATION_MOMO.title": "Kido Recitation",
+  "HINAMORIMOD-KIDO_RECITATION_MOMO.title": "Kido Application",
   "HINAMORIMOD-KIDO_RECITATION_MOMO.description": "Give a Kido card in your hand {Replay} Replay.",
   "HINAMORIMOD-KIDO_STUDY_MOMO.title": "Delirium",
   "HINAMORIMOD-KIDO_STUDY_MOMO.description": "At the start of each turn, add a random-cost {IfUpgraded:show:upgraded |}card to your hand. It gains Exhaust and Ethereal.",
