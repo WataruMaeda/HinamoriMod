@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
-/// <summary>鬼道の探究：ターン開始時に火種1を消費し、筋力と敏捷性を得る。</summary>
+/// <summary>どうして：ターン開始時に火種1を消費し、筋力と敏捷性を得る。</summary>
 public class KidoResearchMomo : HinamoriModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
