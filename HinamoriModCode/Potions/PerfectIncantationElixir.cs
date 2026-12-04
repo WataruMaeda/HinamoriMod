@@ -14,8 +14,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Potions;
 
 /// <summary>完全詠唱の秘薬。画像・ビルド・ゲーム内動作は要検証。</summary>
-[Pool(typeof(HinamoriModPotionPool))]
-public class PerfectIncantationElixir : CustomPotionModel
+public class PerfectIncantationElixir : HinamoriModPotion
 {
     public const int PrimaryAmount = 10;
     public override PotionRarity Rarity => PotionRarity.Rare;
