@@ -14,7 +14,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 赤火砲
+/// カード名：破道の三十一・赤火砲
+/// コスト：0EN＋詠唱2
+/// 通常効果：8ダメージ、火傷2、火種5獲得。
+/// 強化効果：12ダメージ、火傷2、火種5獲得。
 /// </summary>
 public class RedFrameCannonMomo : HinamoriModCard
 {
