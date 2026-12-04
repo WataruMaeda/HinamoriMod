@@ -9,6 +9,10 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
+/// <summary>
+/// 完全詠唱：2EN、詠唱2を得る。
+/// 次に使用する破道・縛道のダメージとブロックを1.5倍にする。強化後は2倍。
+/// </summary>
 public class FullIncantationMomo : HinamoriModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
