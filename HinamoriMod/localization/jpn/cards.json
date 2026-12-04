@@ -37,7 +37,7 @@
   "HINAMORIMOD-BLACK_COFFIN_MOMO.title": "破道の九十・黒棺",
   "HINAMORIMOD-BLACK_COFFIN_MOMO.description": "所持している[gold]詠唱[/gold]をすべて消費する。\n消費した詠唱1につき{Damage:diff()}ダメージを与える。",
   "HINAMORIMOD-RESTRAIN_MOMO.title": "縛道の一・塞",
-  "HINAMORIMOD-RESTRAIN_MOMO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n[gold]脱力[/gold]{Weak:diff()}を付与する。",
+  "HINAMORIMOD-RESTRAIN_MOMO.description": "3[gold]ブロック[/gold]を得る。\n[gold]脱力[/gold]{IfUpgraded:show:2|1}を付与する。",
   "HINAMORIMOD-CRAWLING_ROPE_MOMO.title": "縛道の四・這縄",
   "HINAMORIMOD-CRAWLING_ROPE_MOMO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n[gold]詠唱[/gold]{Chant:diff()}を得る。",
   "HINAMORIMOD-REPULSE_MOMO.title": "縛道の八・斥",
