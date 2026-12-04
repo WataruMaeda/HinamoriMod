@@ -11,13 +11,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// ‰©‰Î‘M
+/// 黄火閃
 /// </summary>
 public class YellowFireFlashMomo : HinamoriModCard
 {
     public override int ChantCost => 1;
 
-    // ƒJ[ƒh‚Ìƒ^ƒO
+    // カードのタグ
     public override HinamoriCardTag HinamoriTags =>
         HinamoriCardTag.Hado | HinamoriCardTag.Kido;
 
