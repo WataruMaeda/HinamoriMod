@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 飛梅の一閃：敵1体に7ダメージを与え、火種を7獲得するコモンアタック。
+/// 怒りの刃：敵1体に7ダメージを与え、火種を7獲得するコモンアタック。
 /// 強化後はダメージを変えず、獲得する火種だけを7から10に増やす。
 /// </summary>
 public class TobiumesSlashMomo : HinamoriModCard
