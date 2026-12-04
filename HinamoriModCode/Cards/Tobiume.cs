@@ -13,7 +13,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 飛梅
+/// 弾け、飛梅！
 /// </summary>
 public class TobiumeMomo : HinamoriModCard
 {
