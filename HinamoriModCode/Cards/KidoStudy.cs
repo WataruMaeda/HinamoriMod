@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
-/// <summary>鬼道の研鑽。強化後は生成カードをアップグレードする。</summary>
+/// <summary>錯乱。強化後は生成カードをアップグレードする。</summary>
 public class KidoStudyMomo : HinamoriModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
