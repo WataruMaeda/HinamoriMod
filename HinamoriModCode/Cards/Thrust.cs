@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 衝
-/// 0コスト6ダメージ
+/// カード名：破道の一・衝
+/// コスト：0EN
+/// 通常効果：6ダメージ。
+/// 強化効果：9ダメージ。
 /// </summary>
 public class ThrustMomo : HinamoriModCard
 {
