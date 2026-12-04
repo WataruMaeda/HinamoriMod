@@ -12,8 +12,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 破道「双蓮蒼火墜」
-/// 敵全体に2回ダメージを与え、火傷5を付与する。
+/// カード名：破道の七十三・双蓮蒼火墜
+/// コスト：2EN＋詠唱3
+/// 通常効果：全体10ダメージを2回、火傷5。
+/// 強化効果：全体12ダメージを2回、火傷5。
 /// </summary>
 public class TwinLotusBlueFirefallMomo : HinamoriModCard
 {
