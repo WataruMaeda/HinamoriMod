@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 霊圧集中
+/// 安心感
 /// 通常：1EN、詠唱＋1、1ドロー
 /// 強化：1EN、詠唱＋1、2ドロー
 /// </summary>
