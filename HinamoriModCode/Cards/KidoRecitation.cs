@@ -13,7 +13,7 @@ using MegaCrit.Sts2.Core.Models;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 鬼道の反復：手札の鬼道を1枚選ぶ。
+/// 鬼道の応用：手札の鬼道を1枚選ぶ。
 /// 掴趾追雀と同じ BaseReplayCount で戦闘中持続するリプレイを付与する。
 /// </summary>
 public class KidoRecitationMomo : HinamoriModCard
