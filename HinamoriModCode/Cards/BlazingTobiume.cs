@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 燃え盛る炎：毎ターン開始時に敵全体へ火傷を付与する。
+/// 癒えない傷：毎ターン開始時に敵全体へ火傷を付与する。
 /// 通常2、強化後3。
 /// </summary>
 public class BlazingTobiumeMomo : HinamoriModCard
