@@ -34,7 +34,7 @@
   "HINAMORIMOD-FLYING_DRAGON_STRIKING_HEAVEN_SHAKING_THUNDER_CANNON_MOMO.title": "Senju Koten Taiho",
   "HINAMORIMOD-FLYING_DRAGON_STRIKING_HEAVEN_SHAKING_THUNDER_CANNON_MOMO.description": "Deal {Damage:diff()} damage for each [gold]Hado[/gold] played this combat.\n({CalculatedHits:diff()} hits)",
   "HINAMORIMOD-RESTRAIN_MOMO.title": "Sai",
-  "HINAMORIMOD-RESTRAIN_MOMO.description": "Gain {Block:diff()} Block.\nApply {Weak:diff()} Weak to an enemy.",
+  "HINAMORIMOD-RESTRAIN_MOMO.description": "Gain 3 Block.\nApply {IfUpgraded:show:2|1} Weak to an enemy.",
   "HINAMORIMOD-CRAWLING_ROPE_MOMO.title": "Hainawa",
   "HINAMORIMOD-CRAWLING_ROPE_MOMO.description": "Gain {Block:diff()} Block.\nGain {Chant:diff()} Chant.",
   "HINAMORIMOD-REPULSE_MOMO.title": "Seki",
