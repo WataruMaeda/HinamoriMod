@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 飛梅と共に：毎ターン開始時に火種を獲得する。
+/// 仕組まれた悲劇：毎ターン開始時に火種を獲得する。
 /// 通常5、強化後8。重複使用時は獲得量が加算される。
 /// </summary>
 public class TogetherWithTobiumeMomo : HinamoriModCard
