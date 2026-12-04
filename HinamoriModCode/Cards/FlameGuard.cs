@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 炎の守り：自分に8ブロックを付与し、火種を5獲得するコモンスキル。
+/// 制止：自分に8ブロックを付与し、火種を5獲得するコモンスキル。
 /// 強化後もブロックは8のまま、獲得する火種が5から8に増える。
 /// </summary>
 public class FlameGuardMomo : HinamoriModCard
