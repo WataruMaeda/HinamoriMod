@@ -12,9 +12,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「塞」
-/// 0EN、3ブロック、敵1体に脱力1
-/// 強化後：脱力2
+/// カード名：縛道の一・塞
+/// コスト：0EN
+/// 通常効果：3ブロック、敵1体に脱力1。
+/// 強化効果：脱力2。
 /// </summary>
 public class RestrainMomo : HinamoriModCard
 {
