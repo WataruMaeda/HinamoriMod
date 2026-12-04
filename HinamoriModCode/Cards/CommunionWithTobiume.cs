@@ -12,7 +12,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 飛梅との対話
+/// 交錯する想い
 /// 通常：2EN、詠唱+2、火種+10、次ターンEN+1
 /// 強化：2EN、詠唱+2、火種+10、次ターンEN+2
 /// </summary>
