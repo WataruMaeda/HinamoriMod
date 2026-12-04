@@ -14,8 +14,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Potions;
 
 /// <summary>飛梅の霊髄。画像・ビルド・ゲーム内動作は要検証。</summary>
-[Pool(typeof(HinamoriModPotionPool))]
-public class TobiumeEssence : CustomPotionModel
+public class TobiumeEssence : HinamoriModPotion
 {
     public const int PrimaryAmount = 30;
     public const int BurnAmount = 5;
