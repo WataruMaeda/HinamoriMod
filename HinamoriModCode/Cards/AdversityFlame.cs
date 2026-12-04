@@ -12,7 +12,7 @@ using MegaCrit.Sts2.Core.Models;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 逆境の炎
+/// 絶望
 /// 通常：1EN。手札・山札・捨て札の状態異常をすべて廃棄し、廃棄した1枚につき火種を2得る。
 /// 強化：1EN。状態異常に加えて呪いも廃棄対象にする。
 /// </summary>
