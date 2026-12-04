@@ -30,7 +30,7 @@
   "HINAMORIMOD-KIDO_SECRET_MANUAL.description": "各ターン、最初に使用する破道・縛道の詠唱コストを0にする。",
   "HINAMORIMOD-KIDO_SECRET_MANUAL.flavor": "雛森桃の戦いを支える品。",
   "HINAMORIMOD-FORBIDDEN_ARTS_PRICE.title": "藍染の手紙",
-  "HINAMORIMOD-FORBIDDEN_ARTS_PRICE.description": "毎ターン開始時、エナジーを1獲得し、ランダムな状態異常カード1枚を手札に加える。",
+  "HINAMORIMOD-FORBIDDEN_ARTS_PRICE.description": "毎ターン開始時、エナジーを2獲得し、火傷カード1枚を手札に加える。",
   "HINAMORIMOD-FORBIDDEN_ARTS_PRICE.flavor": "雛森桃の戦いを支える品。",
   "HINAMORIMOD-SQUAD_FIVE_LIEUTENANT_BADGE.description": "各Act開始時、選択したエンシェントと同じエンシェントのレリックを、所持済みを除いてランダムに1個追加獲得する。",
   "HINAMORIMOD-SQUAD_FIVE_LIEUTENANT_BADGE.title": "五番隊副官章",
