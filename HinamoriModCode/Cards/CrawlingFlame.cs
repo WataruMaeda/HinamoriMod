@@ -12,7 +12,10 @@ using HinamoriMod.HinamoriModCode.Powers;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 伏火
+/// カード名：破道の十二・伏火
+/// コスト：0EN＋詠唱1
+/// 通常効果：5ダメージ、火傷1。
+/// 強化効果：7ダメージ、火傷2。
 /// </summary>
 public class CrawlingFlameMomo : HinamoriModCard
 {
