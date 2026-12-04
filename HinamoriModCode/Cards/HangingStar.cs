@@ -13,6 +13,7 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 /// 縛道「吊星」
 /// 0EN＋詠唱2、10ブロック、保留
 /// 使用後、手札に戻る
+/// 仲間の救援による自動使用はカード1枚につき毎ターン1回まで。
 /// 強化後：13ブロック
 /// </summary>
 public class HangingStarMomo : HinamoriModCard
