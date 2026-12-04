@@ -14,7 +14,7 @@ using MegaCrit.Sts2.Core.Models;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 霊圧解放
+/// 嘘
 /// 通常：1EN、手札の他のカード1枚をランダム廃棄、
 ///       詠唱+5
 /// 強化：1EN、廃棄カードを選択可能、詠唱+5
