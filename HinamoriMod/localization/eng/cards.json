@@ -125,7 +125,7 @@
   "HINAMORIMOD-PINNACLE_OF_HADO_MOMO.title": "Allied Rescue",
   "HINAMORIMOD-PINNACLE_OF_HADO_MOMO.description": "Whenever you draw a [gold]{IfUpgraded:show:Hado or Bakudo|Hado}[/gold] card, automatically play it.\nAllied Rescue can automatically play each Tsuriboshi only once per turn.",
   "HINAMORIMOD-ITS_YOU_MOMO.title": "It Was You!!",
-  "HINAMORIMOD-ITS_YOU_MOMO.description": "Gain {StrengthPower} Strength.\nDraw 1 card.",
+  "HINAMORIMOD-ITS_YOU_MOMO.description": "Gain 1 Strength.\nDraw 1 card.",
   "HINAMORIMOD-KIDO_RECITATION_MOMO.title": "Kido Application",
   "HINAMORIMOD-KIDO_RECITATION_MOMO.description": "Give a Hado or Bakudo card in your hand {Replay} Replay.",
   "HINAMORIMOD-KIDO_STUDY_MOMO.title": "Delirium",
