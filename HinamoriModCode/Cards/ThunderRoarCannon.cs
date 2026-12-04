@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 破道「雷吼炮」
-/// 敵1体に50ダメージ（強化後65ダメージ）
+/// カード名：破道の六十三・雷吼炮
+/// コスト：2EN＋詠唱3
+/// 通常効果：50ダメージ。
+/// 強化効果：65ダメージ。
 /// </summary>
 public class ThunderRoarCannonMomo : HinamoriModCard
 {
