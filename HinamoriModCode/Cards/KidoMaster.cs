@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 鬼道の達人
+/// 戦線復帰
 /// 2EN、毎ターン開始時に詠唱を2獲得する。
 /// 強化後は3獲得する。
 /// </summary>
