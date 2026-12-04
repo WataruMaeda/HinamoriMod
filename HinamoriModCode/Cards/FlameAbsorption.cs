@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 炎の吸収：対象の火傷をすべて消費し、火傷3につきHPを1回復するレアスキル。
+/// 冬の花火：対象の火傷をすべて消費し、火傷3につきHPを1回復するレアスキル。
 /// 通常2EN、強化後1EN。使用後は廃棄せず、火傷3未満なら回復量は0。
 /// </summary>
 public class FlameAbsorptionMomo : HinamoriModCard
