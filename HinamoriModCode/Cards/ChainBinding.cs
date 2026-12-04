@@ -1,5 +1,4 @@
 ﻿
-using HinamoriMod.HinamoriModCode.Powers;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -65,13 +64,8 @@ public class ChainBindingMomo : HinamoriModCard
 
         // エセリアルも除去し、戦闘中のコストを無料化する。
         selected.RemoveKeyword(CardKeyword.Ethereal);
-        var freePower = Owner.Creature.GetPower<ChainBindingFreePower>();
-        if (freePower == null)
-        {
-            await PowerCmd.Apply<ChainBindingFreePower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
-            freePower = Owner.Creature.GetPower<ChainBindingFreePower>();
-        }
-        freePower?.Register(selected);
+        // 本体のカード単位の戦闘中コスト補正を使用する。
+        selected.SetToFreeThisCombat();
         if (selected is HinamoriModCard momoCard)
             momoCard.SetChantFreeThisCombat();
 
