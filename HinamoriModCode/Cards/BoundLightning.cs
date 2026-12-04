@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 綴雷電
-/// 5ダメージ*2
+/// カード名：破道の十一・綴雷電
+/// コスト：1EN
+/// 通常効果：5ダメージを2回与える。
+/// 強化効果：7ダメージを2回与える。
 /// </summary>
 public class BoundLightningMomo : HinamoriModCard
 {
