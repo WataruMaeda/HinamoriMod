@@ -14,8 +14,8 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 鬼道の才
-/// 通常：1EN、詠唱+1、手札すべてを戦闘中強化
-/// 強化：1EN、詠唱+1、手札すべてを戦闘中強化、保留
+/// 通常：1EN、詠唱+1、手札の強化可能なカードすべてを戦闘中強化
+/// 強化：1EN、詠唱+1、手札の強化可能なカードすべてを戦闘中強化、自身に保留を付与
 /// </summary>
 public class KidoProdigyMomo : HinamoriModCard
 {
