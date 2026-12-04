@@ -10,8 +10,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 破道「闐嵐」
-/// 敵全体にダメージを与え、カードを2枚引く。
+/// カード名：破道の五十八・闐嵐
+/// コスト：2EN＋詠唱2
+/// 通常効果：全体15ダメージ、2ドロー。
+/// 強化効果：全体19ダメージ、2ドロー。
 /// </summary>
 public class RagingStormMomo : HinamoriModCard
 {
