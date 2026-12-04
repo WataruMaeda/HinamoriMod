@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 霊力変換
+/// 葛藤
 /// 通常：0EN＋詠唱3、2EN獲得
 /// 強化：0EN＋詠唱3、3EN獲得
 /// 詠唱コスト軽減を適用する。
