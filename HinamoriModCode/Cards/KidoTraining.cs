@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 鬼道の修練
+/// 憧れ
 /// 通常：1EN、詠唱＋1、次ターン詠唱＋3
 /// 強化：1EN、詠唱＋1、次ターン詠唱＋4
 /// </summary>
