@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 詠唱破棄：2ENのアンコモンパワー。
+/// 勇気ある一歩：2ENのアンコモンパワー。
 /// 戦闘中、鬼道の詠唱コストを1減らす（最低0）。
 /// 強化後は1EN。複数枚使用した場合は軽減量を加算する。
 /// </summary>
