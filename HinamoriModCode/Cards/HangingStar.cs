@@ -10,11 +10,11 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「吊星」
-/// 0EN＋詠唱2、10ブロック、保留
-/// 使用後、手札に戻る
-/// 仲間の救援による自動使用はカード1枚につき毎ターン1回まで。
-/// 強化後：13ブロック
+/// カード名：縛道の三十七・吊星
+/// コスト：0EN＋詠唱2
+/// 通常効果：10ブロック、保留、使用後に手札へ戻る。
+/// 強化効果：13ブロック。
+/// 特殊仕様：仲間の救援による自動使用はカード1枚につき毎ターン1回まで。
 /// </summary>
 public class HangingStarMomo : HinamoriModCard
 {
