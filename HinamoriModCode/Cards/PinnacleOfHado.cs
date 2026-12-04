@@ -7,7 +7,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 鬼道の極意。強化後は縛道も自動使用する。
+/// 仲間の救援。強化後は縛道も自動使用する。
 /// ドロー時の自動使用処理はPinnacleOfHadoPowerで行う。
 /// </summary>
 public class PinnacleOfHadoMomo : HinamoriModCard
