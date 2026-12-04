@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 瞬歩
-/// 1コスト 5ブロック
+/// カード名：瞬歩
+/// コスト：1EN
+/// 通常効果：5ブロック。
+/// 強化効果：8ブロック。
 /// </summary>
 public class ShunpoMomo : HinamoriModCard
 {
