@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 炎の循環：火種獲得処理1回につき火傷1を付与する。
+/// 副隊長として：火種獲得処理1回につき火傷1を付与する。
 /// 強化後は対象がランダムな敵1体から敵全体へ変化する。
 /// </summary>
 public class FlameCycleMomo : HinamoriModCard
