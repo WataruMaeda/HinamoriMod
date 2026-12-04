@@ -56,7 +56,7 @@
 | 蒼火墜 | Uncommon | BlueFirefallMomo | 1EN＋詠1 | 敵全体に8ダメージ、火種＋10 | 敵全体に10ダメージ、火種＋12 | Wrought in War | 実装済・未確認 |
 | 廃炎 | Uncommon | AbolishingFlamesMomo | 1EN＋詠3 | 15ダメージ、火傷5 | 18ダメージ、火傷5 | 毒の一刺し | 実装済・未確認 |
 | 闐嵐 | Uncommon | RagingStormMomo | 2EN＋詠2 | 敵全体に15ダメージ、2ドロー | 敵全体に19ダメージ、2ドロー | ビーム一掃、薙ぎ払い、踏みつけ | 実装済・未確認 |
-| 雷吼炮 | Uncommon | ThunderRoarCannonMomo | 2EN＋詠3 | 40ダメージ | 45ダメージ | 殴打 | 実装済・未確認 |
+| 雷吼炮 | Rare | ThunderRoarCannonMomo | 2EN＋詠3 | 50ダメージ | 65ダメージ | 殴打 | 実装済・未確認 |
 | 双蓮蒼火墜 | Rare | TwinLotusBlueFirefallMomo | 2EN＋詠3 | 敵全体に10ダメージ×2、火傷5 | 敵全体に12ダメージ×2、火傷5 | 旋風刃、アストラルパルス | 実装済・未確認 |
 | 黒棺 | Rare | BlackCoffinMomo | 0EN＋全詠唱 | 所持しているすべての詠唱を消費し、消費量×6ダメージ（詠唱コスト軽減対象外） | 消費量×8ダメージ | スターダスト | 実装済・未確認 |
 | 千手皎天汰炮 | Rare | FlyingDragonStrikingHeavenShakingThunderCannonMomo | 1EN＋詠2 | 戦闘中の使用済み破道回数分、5ダメージを与える | 1ヒット7ダメージ | フィニッシャー | X補正実装済・実機未確認 |
@@ -127,14 +127,14 @@
 | 勇気ある一歩 | Uncommon | KidoDisciplineMomo | 2EN | すべての鬼道の詠唱コスト−1（最低0） | 1EN、効果は同じ（天賦なし） | 未設定 | 実装済・未確認 |
 | 鬼道の鍛錬 | Common | EssenceOfKidoMomo | 1EN | 鬼道を3回使用するたび1ドロー（回数はターンを跨いで蓄積） | 0EN | 未設定 | 実装済・未確認 |
 | 助けたい想い | Uncommon | SpiritualPressureControlMomo | 1EN | 鬼道を使うたび3ブロック | 天賦を付与、効果は同じ | 未設定 | 実装済・未確認 |
-| 仕組まれた悲劇 | Uncommon | TogetherWithTobiumeMomo | 1EN | 毎ターン開始時、火種＋5 | 火種＋8 | 未設定 | 実装済・未確認 |
+| 仕組まれた悲劇 | Common | TogetherWithTobiumeMomo | 1EN | 毎ターン開始時、火種＋5 | 火種＋8 | 未設定 | 実装済・未確認 |
 | 副隊長として | Uncommon | FlameCycleMomo | 1EN | 火種を獲得するたびランダムな敵1体に火傷1（獲得処理1回につき1回発動） | 火種を獲得するたび敵全体に火傷1 | 未設定 | 実装済・未確認 |
 | どうして | Rare | KidoResearchMomo | 1EN | 毎ターン開始時、火種1を消費して筋力＋1・敏捷性＋1（火種不足時は不発） | 1EN、火種2を消費して筋力＋2・敏捷性＋2（火種不足時は不発） | 未設定 | 実装済・未確認 |
 | さよなら | Rare | SpiritualPressureUnleashedMomo | 1EN | エセリアル。自分に10ダメージ（ブロック可能）。毎ターン開始時、EN＋2、HP回復2 | エセリアル解除 | 未設定 | 実装済・未確認 |
 | 天挺空羅 | Rare | InheritedResolveMomo | 3EN | 毎ターン開始時、全キャラクターのパワーカードからランダム1枚を手札に生成。生成したターンのみEN・詠唱・スターコストをすべて0にする（廃棄・エセリアルは付与しない） | 生成カードがアップグレード済み | 未設定 | 全キャラクター抽選実装済・未検証（スターコスト無料化は要確認） |
 | 錯乱 | Uncommon | KidoStudyMomo | 1EN | 毎ターン開始時、雛森専用カード（錯乱自身を含む）をランダム1枚生成。EN0～3を均等抽選、固定詠唱コスト0、廃棄・エセリアル付与 | 生成カードがアップグレード済み | 未設定 | 実装済・未確認（EN Xカードは抽選対象外） |
 | 仲間の救援 | Rare | PinnacleOfHadoMomo | 3EN＋詠3 | 破道を引くたび、ランダムな敵へEN・詠唱消費なしで自動使用。自動使用によるドローでも連鎖する。黒棺のみ全詠唱消費 | 3EN＋詠3、破道・縛道を自動使用 | 祈り | 実装済み（動作未確認） |
-| 癒えない傷 | Uncommon | BlazingTobiumeMomo | 2EN | 毎ターン開始時、敵全体に火傷2 | 火傷3 | 未設定 | 実装済・未確認 |
+| 癒えない傷 | Common | BlazingTobiumeMomo | 2EN | 毎ターン開始時、敵全体に火傷2 | 火傷3 | 未設定 | 実装済・未確認 |
 
 ## その他（2件）
 
