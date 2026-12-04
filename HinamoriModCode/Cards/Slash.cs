@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 斬撃
-/// 1コスト 6ダメージ
+/// カード名：斬撃
+/// コスト：1EN
+/// 通常効果：6ダメージ。
+/// 強化効果：9ダメージ。
 /// </summary>
 public class SlashMomo : HinamoriModCard
 {
