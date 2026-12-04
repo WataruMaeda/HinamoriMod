@@ -13,7 +13,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 弾け、飛梅！
+/// カード名：弾け、飛梅！
+/// コスト：2EN
+/// 通常効果：5＋火種数のダメージ、火傷1＋火種10ごとに1、保留。
+/// 強化効果：1EN、効果は同じ。
 /// </summary>
 public class TobiumeMomo : HinamoriModCard
 {
