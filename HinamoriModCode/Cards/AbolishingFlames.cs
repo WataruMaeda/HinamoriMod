@@ -12,7 +12,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 廃炎
+/// カード名：破道の五十四・廃炎
+/// コスト：1EN＋詠唱3
+/// 通常効果：15ダメージ、火傷5。
+/// 強化効果：18ダメージ、火傷5。
 /// </summary>
 public class AbolishingFlamesMomo : HinamoriModCard
 {
