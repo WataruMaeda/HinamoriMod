@@ -19,6 +19,7 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 /// 破道の九十一「千手皎天汰炮」
 /// 通常5、強化7ダメージを使用済み破道の回数分与える。
 /// 今回の使用は含めず、使用完了後は次回以降に計上する。
+/// 攻撃回数には本体のX効果補正を適用し、リプレイでは初回の補正済み回数を再利用する。
 /// </summary>
 public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
     : HinamoriModCard
