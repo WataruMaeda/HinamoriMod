@@ -1,4 +1,5 @@
 ﻿
+using HinamoriMod.HinamoriModCode.Powers;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -13,7 +14,7 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 /// 縛道「鎖条鎖縛」
 /// 1EN＋詠唱3
 /// 廃棄札1枚を手札に戻す。
-/// 回収したカードの廃棄・エセリアルを除去し、このターンのコストを無料化する。
+/// 回収したカードの廃棄・エセリアルを除去し、戦闘中のコストを無料化する。
 /// 強化後：0EN＋詠唱3
 /// </summary>
 public class ChainBindingMomo : HinamoriModCard
@@ -62,11 +63,17 @@ public class ChainBindingMomo : HinamoriModCard
         // 回収後に再び自動廃棄されないよう、廃棄キーワードを取り除く。
         selected.RemoveKeyword(CardKeyword.Exhaust);
 
-        // エセリアルも除去し、回収したターンのコストを無料化する。
+        // エセリアルも除去し、戦闘中のコストを無料化する。
         selected.RemoveKeyword(CardKeyword.Ethereal);
-        selected.SetToFreeThisTurn();
+        var freePower = Owner.Creature.GetPower<ChainBindingFreePower>();
+        if (freePower == null)
+        {
+            await PowerCmd.Apply<ChainBindingFreePower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
+            freePower = Owner.Creature.GetPower<ChainBindingFreePower>();
+        }
+        freePower?.Register(selected);
         if (selected is HinamoriModCard momoCard)
-            momoCard.SetChantFreeThisTurn();
+            momoCard.SetChantFreeThisCombat();
 
         // キーワードを変更してから、廃棄札のカードを手札へ移動する。
         await CardPileCmd.Add(selected, PileType.Hand);
