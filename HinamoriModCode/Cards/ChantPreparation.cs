@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 詠唱準備
+/// ひたむきな心
 /// 通常：0EN、詠唱＋2、廃棄
 /// 強化：0EN、詠唱＋2、廃棄なし
 /// </summary>
