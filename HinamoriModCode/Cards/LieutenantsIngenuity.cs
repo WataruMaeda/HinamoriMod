@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 副隊長の機転：山札から1枚選んで手札へ移動し、手札1枚を廃棄。
+/// 決意の行動：山札から1枚選んで手札へ移動し、手札1枚を廃棄。
 /// 強化後は捨て札からも1枚回収する。
 /// </summary>
 public class LieutenantsIngenuityMomo : HinamoriModCard
