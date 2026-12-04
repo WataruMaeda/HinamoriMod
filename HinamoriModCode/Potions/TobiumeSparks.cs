@@ -14,8 +14,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Potions;
 
 /// <summary>飛梅の火粉。画像・ビルド・ゲーム内動作は要検証。</summary>
-[Pool(typeof(HinamoriModPotionPool))]
-public class TobiumeSparks : CustomPotionModel
+public class TobiumeSparks : HinamoriModPotion
 {
     public const int PrimaryAmount = 15;
     public override PotionRarity Rarity => PotionRarity.Common;
