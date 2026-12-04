@@ -128,7 +128,7 @@
   "HINAMORIMOD-PINNACLE_OF_HADO_MOMO.title": "仲間の救援",
   "HINAMORIMOD-PINNACLE_OF_HADO_MOMO.description": "[gold]破道{IfUpgraded:show:・縛道|}[/gold]カードを引くたび、それを自動でプレイする。",
   "HINAMORIMOD-ITS_YOU_MOMO.title": "お前か！！",
-  "HINAMORIMOD-ITS_YOU_MOMO.description": "[gold]筋力[/gold]を{StrengthPower}得る。\nカードを1枚引く。",
+  "HINAMORIMOD-ITS_YOU_MOMO.description": "[gold]筋力[/gold]を1得る。\nカードを1枚引く。",
   "HINAMORIMOD-KIDO_RECITATION_MOMO.title": "鬼道の応用",
   "HINAMORIMOD-KIDO_RECITATION_MOMO.description": "手札の破道・縛道1枚にリプレイ{Replay}を付与する。",
   "HINAMORIMOD-KIDO_STUDY_MOMO.title": "錯乱",
