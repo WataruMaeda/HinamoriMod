@@ -11,7 +11,7 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 縛道「円閘扇」
-/// 1EN＋詠唱2、18ブロック
+/// 2EN＋詠唱1、18ブロック
 /// 強化後：24ブロック
 /// </summary>
 public class RoundLockFanMomo : HinamoriModCard
