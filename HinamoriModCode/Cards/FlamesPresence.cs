@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 炎の気配
+/// 哀しみの炎
 /// 通常：0EN、火種+5、廃棄
 /// 強化：0EN、火種+5、廃棄なし
 /// </summary>
