@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 炎の拘束：敵1体に火傷2を付与し、自分に5ブロックを得るコモンスキル。
+/// 飛梅の援護：敵1体に火傷2を付与し、自分に5ブロックを得るコモンスキル。
 /// 強化後はブロックを変えず、付与する火傷だけを2から3に増やす。
 /// </summary>
 public class FlameBindMomo : HinamoriModCard
