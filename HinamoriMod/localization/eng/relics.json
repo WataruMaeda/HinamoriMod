@@ -30,7 +30,7 @@
   "HINAMORIMOD-KIDO_SECRET_MANUAL.description": "The first Hado or Bakudo you play each turn costs 0 Chant.",
   "HINAMORIMOD-KIDO_SECRET_MANUAL.flavor": "An item supporting Hinamori's fighting style.",
   "HINAMORIMOD-FORBIDDEN_ARTS_PRICE.title": "Aizen's Letter",
-  "HINAMORIMOD-FORBIDDEN_ARTS_PRICE.description": "At the start of each turn, gain 1 Energy and add a random Status card to your hand.",
+  "HINAMORIMOD-FORBIDDEN_ARTS_PRICE.description": "At the start of each turn, gain 2 Energy and add a Burn to your hand.",
   "HINAMORIMOD-FORBIDDEN_ARTS_PRICE.flavor": "An item supporting Hinamori's fighting style.",
   "HINAMORIMOD-SQUAD_FIVE_LIEUTENANT_BADGE.description": "At the start of each Act, after choosing an Ancient relic, gain 1 additional random relic from the same Ancient, excluding relics you already own.",
   "HINAMORIMOD-SQUAD_FIVE_LIEUTENANT_BADGE.title": "Squad 5 Lieutenant Badge",
