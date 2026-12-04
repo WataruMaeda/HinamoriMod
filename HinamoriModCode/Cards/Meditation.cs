@@ -9,7 +9,10 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 精神統一：1ENで詠唱を2獲得する初期スキル。強化後は詠唱を3獲得する。
+/// カード名：精神統一
+/// コスト：1EN
+/// 通常効果：詠唱2を得る。
+/// 強化効果：詠唱3を得る。
 /// </summary>
 public class MeditationMomo : HinamoriModCard
 {
