@@ -11,15 +11,15 @@
 | 白雷 | `WhiteLightning.cs` | `DamageCmd.Attack`, `CardPileCmd.Draw` | 単体攻撃→ドロー |
 | 蒼火墜 | `BlueFirefall.cs` | `SpendChant`, `DamageCmd.Attack`, `EmberCmd.GainEmber` | 詠唱消費→全体攻撃→火種獲得 |
 | 赤煙遁 | `RedSmokeEscape.cs` | `CreatureCmd.GainBlock`, `CardPileCmd.Draw` | ブロック獲得→ドロー |
-| 霊圧集中 | `SpiritualPressureFocus.cs` | `PowerCmd.Apply<ChantPower>`, `CardPileCmd.Draw` | 詠唱獲得→ドロー |
-| 霊圧解放 | `SpiritualPressureRelease.cs` | `CardSelectCmd.FromHand`, `CardCmd.Exhaust`, `PowerCmd.Apply<ChantPower>` | 手札から選択／ランダム廃棄→詠唱獲得 |
+| 霊圧集中 | `Reassurance.cs` | `PowerCmd.Apply<ChantPower>`, `CardPileCmd.Draw` | 詠唱獲得→ドロー |
+| 霊圧解放 | `Lie.cs` | `CardSelectCmd.FromHand`, `CardCmd.Exhaust`, `PowerCmd.Apply<ChantPower>` | 手札から選択／ランダム廃棄→詠唱獲得 |
 | 鬼道の才 | `KidoProdigy.cs` | `CardSelectCmd.FromHandForUpgrade`, `CardCmd.Upgrade` | 手札のカードを戦闘中強化 |
 | 掴趾追雀 | `TracingSparrow.cs` | `CardFactory.GetDistinctForCombat`, `CardSelectCmd.FromChooseACardScreen`, `CardPileCmd.AddGeneratedCardToCombat` | 候補生成→1枚選択→無料化・リプレイ付与→手札へ |
 | 鎖条鎖縛 | `ChainBinding.cs` | `PileType.Exhaust.GetPile`, `CardSelectCmd.FromChooseACardScreen`, `CardPileCmd.Add` | 廃棄札から1枚選択して手札へ |
-| 炎の気配 | `FlamesPresence.cs` | `EmberCmd.GainEmber`, `RemoveKeyword` | 火種獲得、強化後に廃棄キーワード除去 |
-| 逆境の炎 | `AdversityFlame.cs` | `PileType.Hand.GetPile`, `CardCmd.Exhaust`, `EmberCmd.GainEmber` | 状態異常（強化後は呪いも）を廃棄し、成功枚数に応じて火種獲得 |
+| 炎の気配 | `FlamesOfSorrow.cs` | `EmberCmd.GainEmber`, `RemoveKeyword` | 火種獲得、強化後に廃棄キーワード除去 |
+| 逆境の炎 | `Despair.cs` | `PileType.Hand.GetPile`, `CardCmd.Exhaust`, `EmberCmd.GainEmber` | 状態異常（強化後は呪いも）を廃棄し、成功枚数に応じて火種獲得 |
 | 黒棺 | `BlackCoffin.cs` | `GetPower<ChantPower>`, `PowerCmd.ModifyAmount`, `DamageCmd.Attack` | 初回だけ詠唱を全消費し、リプレイで消費量を再利用 |
-| 霊力変換 | `SpiritualEnergyConversion.cs` | `SpendChant`, `PlayerCmd.GainEnergy` | 詠唱消費→エナジー獲得 |
+| 霊力変換 | `InnerConflict.cs` | `SpendChant`, `PlayerCmd.GainEnergy` | 詠唱消費→エナジー獲得 |
 
 ## 2. 処理別メソッド早見表
 
@@ -57,7 +57,7 @@
 
 ### 3-1. 手札の対象カードをまとめて廃棄する
 
-出典：`AdversityFlame.cs`、`SpiritualPressureRelease.cs`
+出典：`Despair.cs`、`Lie.cs`
 
 ```csharp
 // 廃棄で手札の内容が変わるので、対象一覧を先に固定する。
@@ -76,7 +76,7 @@ foreach (CardModel card in targets)
 
 ### 3-2. 詠唱コストを消費してから効果を発動する
 
-出典：`SpiritualEnergyConversion.cs`、`HinamoriModCard.cs`
+出典：`InnerConflict.cs`、`HinamoriModCard.cs`
 
 ```csharp
 // 詠唱が足りなければ、以降の効果を発動しない。
@@ -140,7 +140,7 @@ await CardPileCmd.Draw(
 | 斬撃 | `SlashMomo` | 実装済 | 未調査 |
 | 瞬歩 | `ShunpoMomo` | 実装済 | 未調査 |
 | 精神統一 | `MeditationMomo` | 実装済 | 未調査 |
-| 赤火砲 | `RedFrameCannonMomo` | 実装済 | 未調査 |
+| 赤火砲 | `RedFlameCannonMomo` | 実装済 | 未調査 |
 | 衝 | `ThrustMomo` | 実装済 | 未調査 |
 | 白雷 | `WhiteLightingMomo` | 実装済 | 未調査 |
 | 綴雷電 | `BoundLightningMomo` | 実装済 | 未調査 |
@@ -152,7 +152,7 @@ await CardPileCmd.Draw(
 | 雷吼炮 | `ThunderRoarCannonMomo` | 実装済 | 未調査 |
 | 双蓮蒼火墜 | `TwinLotusBlueFirefallMomo` | 実装済 | 未調査 |
 | 黒棺 | `BlackCoffinMomo` | 実装済 | 確認済（本書に記載） |
-| 飛竜撃賊震天雷炮 | `FlyingDragonStrikingHeavenShakingThunderCannonMomo` | 実装済 | 未調査 |
+| 飛竜撃賊震天雷炮 | `SenjuKotenTaihoMomo` | 実装済 | 未調査 |
 | 塞 | `RestrainMomo` | 実装済 | 未調査 |
 | 這縄 | `CrawlingRopeMomo` | 実装済 | 未調査 |
 | 斥 | `RepulseMomo` | 実装済 | 未調査 |
@@ -168,44 +168,44 @@ await CardPileCmd.Draw(
 | 鎖条鎖縛 | `ChainBindingMomo` | 実装済 | 確認済（本書に記載） |
 | 倒山晶 | `InvertedMountainCrystalMomo` | 実装済 | 未調査 |
 | 断空 | `SplittingVoidMomo` | 実装済 | 未調査 |
-| 詠唱準備 | `ChantPreparationMomo` | 実装済 | 未調査 |
-| 霊圧集中 | `SpiritualPressureFocusMomo` | 実装済 | 確認済（本書に記載） |
-| 鬼道の修練 | `KidoTrainingMomo` | 実装済 | 未調査 |
+| 詠唱準備 | `DevotedHeartMomo` | 実装済 | 未調査 |
+| 霊圧集中 | `ReassuranceMomo` | 実装済 | 確認済（本書に記載） |
+| 鬼道の修練 | `AdmirationMomo` | 実装済 | 未調査 |
 | 完全詠唱 | `FullIncantationMomo` | 未確認 | 未調査 |
-| 霊圧解放 | `SpiritualPressureReleaseMomo` | 未確認 | 確認済（本書に記載） |
+| 霊圧解放 | `LieMomo` | 未確認 | 確認済（本書に記載） |
 | 詠唱破棄 | `IncantationAbandonmentMomo` | 未確認 | 未調査 |
 | 鬼道の才 | `KidoProdigyMomo` | 未確認 | 確認済（本書に記載） |
-| 霊力変換 | `SpiritualEnergyConversionMomo` | 未実装 | 確認済（本書に記載） |
+| 霊力変換 | `InnerConflictMomo` | 未実装 | 確認済（本書に記載） |
 | 弾け、飛梅！ | `TobiumeMomo` | 実装済 | 未調査 |
-| 飛梅との対話 | `CommunionWithTobiumeMomo` | 未確認 | 未調査 |
-| 炎の気配 | `FlamesPresenceMomo` | 実装済 | 確認済（本書に記載） |
-| 飛梅の一閃 | `TobiumesSlashMomo` | 未確認 | 未調査 |
-| 炎の守り | `FlameGuardMomo` | 未確認 | 未調査 |
-| 逆境の炎 | `AdversityFlameMomo` | 実装済・未確認 | 確認済（本書に記載） |
+| 飛梅との対話 | `EntangledFeelingsMomo` | 未確認 | 未調査 |
+| 炎の気配 | `FlamesOfSorrowMomo` | 実装済 | 確認済（本書に記載） |
+| 飛梅の一閃 | `BladeOfFuryMomo` | 未確認 | 未調査 |
+| 炎の守り | `FlameRestraintMomo` | 未確認 | 未調査 |
+| 逆境の炎 | `DespairMomo` | 実装済・未確認 | 確認済（本書に記載） |
 | 藍染隊長の仇 | `AvengeCaptainAizenMomo` | 仕様変更・実装要確認 | 未調査 |
 | 飛梅の炎撃 | `TobiumesFlameStrikeMomo` | 未確認 | 未調査 |
-| 炎の拘束 | `FlameBindMomo` | 未確認 | 未調査 |
-| 燃焼促進 | `AcceleratedCombustionMomo` | 未確認 | 未調査 |
-| 飛梅の炎舞 | `TobiumesFlameDanceMomo` | 未確認 | 未調査 |
-| 飛梅の火花 | `TobiumesSparkMomo` | 未確認 | 未調査 |
+| 炎の拘束 | `TobiumeSupportMomo` | 未確認 | 未調査 |
+| 燃焼促進 | `TobiumeFollowUpStrikeMomo` | 未確認 | 未調査 |
+| 飛梅の炎舞 | `FalseTruthMomo` | 未確認 | 未調査 |
+| 飛梅の火花 | `TobiumeBlazingFlameMomo` | 未確認 | 未調査 |
 | 炎の爆発 | `FlameExplosionMomo` | 未実装 | 未調査 |
-| 炎の吸収 | `FlameAbsorptionMomo` | 未実装 | 未調査 |
-| 鬼道の達人 | `KidoMasterMomo` | 実装済 | 未調査 |
-| 鬼道の鍛錬 | `KidoDisciplineMomo` | 未確認 | 未調査 |
-| 鬼道の真髄 | `EssenceOfKidoMomo` | 未確認 | 未調査 |
-| 霊圧制御 | `SpiritualPressureControlMomo` | 未確認 | 未調査 |
-| 飛梅と共に | `TogetherWithTobiumeMomo` | 未確認 | 未調査 |
-| 炎の循環 | `FlameCycleMomo` | 未確認 | 未調査 |
-| 鬼道の探究 | `KidoResearchMomo` | 効果変更・未確認 | 未調査 |
-| 霊圧の解放 | `SpiritualPressureUnleashedMomo` | 未確認 | 未調査 |
+| 炎の吸収 | `WinterFireworksMomo` | 未実装 | 未調査 |
+| 鬼道の達人 | `ReturnToTheFrontlineMomo` | 実装済 | 未調査 |
+| 鬼道の鍛錬 | `CourageousStepMomo` | 未確認 | 未調査 |
+| 鬼道の真髄 | `KidoPracticeMomo` | 未確認 | 未調査 |
+| 霊圧制御 | `DesireToHelpMomo` | 未確認 | 未調査 |
+| 飛梅と共に | `OrchestratedTragedyMomo` | 未確認 | 未調査 |
+| 炎の循環 | `AsALieutenantMomo` | 未確認 | 未調査 |
+| 鬼道の探究 | `WhyMomo` | 効果変更・未確認 | 未調査 |
+| 霊圧の解放 | `GoodbyeMomo` | 未確認 | 未調査 |
 | 瞬歩の鍛錬 | `ShunpoTrainingMomo` | 未確認 | 未調査 |
 | 斬術の鍛錬 | `ZanjutsuTrainingMomo` | 未確認 | 未調査 |
 | 白打の鍛錬 | `HakudaTrainingMomo` | 未確認 | 未調査 |
-| 受け継ぐ想い | `InheritedResolveMomo` | 未確認 | 未調査 |
-| 破道の極致（仮称） | `PinnacleOfHadoMomo` | 未確認 | 未調査 |
-| 燃え盛る炎 | `BlazingTobiumeMomo` | 未実装 | 未調査 |
+| 受け継ぐ想い | `TenteikuraMomo` | 未確認 | 未調査 |
+| 破道の極致（仮称） | `AlliedRescueMomo` | 未確認 | 未調査 |
+| 燃え盛る炎 | `UnhealedWoundsMomo` | 未実装 | 未調査 |
 | お前か！！ | `ItsYouMomo` | 未確認 | 未調査 |
-| 鬼道の反復 | `KidoRecitationMomo` | 未確認 | 未調査 |
+| 鬼道の反復 | `KidoApplicationMomo` | 未確認 | 未調査 |
 
 
 ## 8. 全88ソースのメソッド逆引き
@@ -213,7 +213,7 @@ await CardPileCmd.Draw(
 全88件のC#ソース本文を調査し、ドット付きメソッド呼び出し **229種類**を抽出した [全ソースメソッド索引](AllSourceMethodIndex.md) を作成した。カードだけでなく、Commands / Powers / Patches / Debug / Character / UI なども含む。抽出は簡易解析であり、単独メソッド呼び出しや定義一覧を網羅するものではない。
 
 
-## 9. 飛梅の一閃（`TobiumesSlash.cs`）
+## 9. 飛梅の一閃（`BladeOfFury.cs`）
 
 | メソッド・変数 | 効果・用途 |
 |---|---|
@@ -225,7 +225,7 @@ await CardPileCmd.Draw(
 **実装の参照元**：`Slash.cs` の単体攻撃、`BlueFirefall.cs` の火種獲得と強化処理。詠唱消費なし、1ENのコモンアタック。ソース実装のみ、ビルド・ゲーム内動作未確認。
 
 
-## 10. 炎の守り（`FlameGuard.cs`）
+## 10. 炎の守り（`FlameRestraint.cs`）
 
 | メソッド・変数 | 効果・用途 |
 |---|---|
@@ -236,7 +236,7 @@ await CardPileCmd.Draw(
 | `EmberCmd.GainEmber(DynamicVars.Forge.IntValue, Owner)` | ブロック獲得後に火種5を獲得する。飛梅の生成判定も共通処理に任せる |
 | `DynamicVars.Forge.UpgradeValueBy(3)` | 強化後の火種獲得量を5から8に増やす。ブロック8は据え置き |
 
-**参照元**：`RedSmokeEscape.cs` のブロック獲得処理、`BlueFirefall.cs`・`TobiumesSlash.cs` の火種獲得と強化処理。詠唱コストなし、1ENのコモンスキル。ビルド・ゲーム内動作未確認。
+**参照元**：`RedSmokeEscape.cs` のブロック獲得処理、`BlueFirefall.cs`・`BladeOfFury.cs` の火種獲得と強化処理。詠唱コストなし、1ENのコモンスキル。ビルド・ゲーム内動作未確認。
 
 
 ## 11. 飛梅の炎撃（`TobiumesFlameStrike.cs`）
@@ -254,7 +254,7 @@ await CardPileCmd.Draw(
 **参照元**：`AbolishingFlames.cs`・`CrawlingFlame.cs` の攻撃後火傷付与処理。コモン、2EN、詠唱コストなし。ソース実装済み、ビルド・ゲーム内動作未確認。
 
 
-## 炎の拘束（`FlameBind.cs`）
+## 炎の拘束（`TobiumeSupport.cs`）
 
 | メソッド・変数 | 用途 |
 |---|---|
@@ -267,10 +267,10 @@ await CardPileCmd.Draw(
 | `CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, cardPlay)` | 自分へブロックを獲得 |
 | `DynamicVars["Burn"].UpgradeValueBy(1m)` | 強化後に火傷2→3、ブロック5維持 |
 
-**参考実装**：`Restrain.cs`（敵を対象に取る防御スキル）、`CrawlingFlame.cs`（火傷付与）、`FlameGuard.cs`（ブロック獲得）。ソース実装済み、ビルド・ゲーム内動作未確認。
+**参考実装**：`Restrain.cs`（敵を対象に取る防御スキル）、`CrawlingFlame.cs`（火傷付与）、`FlameRestraint.cs`（ブロック獲得）。ソース実装済み、ビルド・ゲーム内動作未確認。
 
 
-## 燃焼促進（`AcceleratedCombustion.cs`）
+## 燃焼促進（`TobiumeFollowUpStrike.cs`）
 
 | メソッド・変数 | 用途 |
 |---|---|
@@ -281,10 +281,10 @@ await CardPileCmd.Draw(
 | `PowerCmd.Apply<BurnPower>(...)` | 現在値と同じ火傷を追加してスタックを2倍にする |
 | `EnergyCost.UpgradeBy(-1)` | 強化後のエナジーコストを2→1に変更 |
 
-**参照元**：`BlackCoffin.cs`（`GetPower<T>()` と `Amount`）、`FlameBind.cs`（`PowerCmd.Apply<BurnPower>`）、`FlamesPresence.cs`・`Tobiume.cs`（廃棄キーワード・エナジーコスト強化）。ソース実装済み、ビルド・ゲーム内動作未確認。
+**参照元**：`BlackCoffin.cs`（`GetPower<T>()` と `Amount`）、`TobiumeSupport.cs`（`PowerCmd.Apply<BurnPower>`）、`FlamesOfSorrow.cs`・`Tobiume.cs`（廃棄キーワード・エナジーコスト強化）。ソース実装済み、ビルド・ゲーム内動作未確認。
 
 
-## 飛梅の炎舞（`TobiumesFlameDance.cs`）
+## 飛梅の炎舞（`FalseTruth.cs`）
 
 | メソッド・変数 | 用途 |
 |---|---|
@@ -296,10 +296,10 @@ await CardPileCmd.Draw(
 | `EmberCmd.GainEmber(burnAmount, Owner)` | 攻撃前に保持した火傷と同量の火種を獲得 |
 | `DynamicVars.Damage.UpgradeValueBy(3m)` | 強化時のダメージ6→9 |
 
-**参照元**：`TobiumesSlash.cs`（単体攻撃＋火種獲得）、`BlackCoffin.cs`（`GetPower<T>()` と `Amount`）、`EmberCmd.cs`（火種獲得・飛梅生成）。攻撃で対象が倒れても攻撃前の火傷数を火種獲得に使う。ソース実装済み、ビルド・ゲーム内動作未確認。
+**参照元**：`BladeOfFury.cs`（単体攻撃＋火種獲得）、`BlackCoffin.cs`（`GetPower<T>()` と `Amount`）、`EmberCmd.cs`（火種獲得・飛梅生成）。攻撃で対象が倒れても攻撃前の火傷数を火種獲得に使う。ソース実装済み、ビルド・ゲーム内動作未確認。
 
 
-## 飛梅の火花（`TobiumesSpark.cs`）
+## 飛梅の火花（`TobiumeBlazingFlame.cs`）
 
 | メソッド・変数 | 用途 |
 |---|---|
@@ -310,7 +310,7 @@ await CardPileCmd.Draw(
 | `PowerCmd.Apply<BurnPower>(...)` | 各敵に火傷2（強化後3）を付与 |
 | `DynamicVars["Burn"].UpgradeValueBy(1m)` | 強化後の火傷2→3 |
 
-**参照元**：`TwinLotusBlueFirefall.cs`（敵全体への火傷付与と列挙）、`FlameBind.cs`（火傷変数と強化処理）。既存の`BurnPower`のターン開始ダメージ・ターン終了時減少は変更しない。ビルド・ゲーム内動作未確認。
+**参照元**：`TwinLotusBlueFirefall.cs`（敵全体への火傷付与と列挙）、`TobiumeSupport.cs`（火傷変数と強化処理）。既存の`BurnPower`のターン開始ダメージ・ターン終了時減少は変更しない。ビルド・ゲーム内動作未確認。
 
 
 ## 炎の爆発（`FlameExplosion.cs`）
@@ -325,10 +325,10 @@ await CardPileCmd.Draw(
 | `PowerCmd.Decrement(burn)` | 生存中の対象に即時発動1回につき火傷を1減らす |
 | `DynamicVars["Triggers"].UpgradeValueBy(1m)` | 強化時の発動回数1→2 |
 
-**参照元**：`BurnPower.cs`（火傷ダメージ・スタック減少）、`TobiumesFlameDance.cs`（攻撃・火傷参照）、`BlackCoffin.cs`（`GetPower<T>()`）。攻撃後に火傷ダメージを処理し、対象死亡または火傷0で停止。ビルド・ゲーム内動作未確認。
+**参照元**：`BurnPower.cs`（火傷ダメージ・スタック減少）、`FalseTruth.cs`（攻撃・火傷参照）、`BlackCoffin.cs`（`GetPower<T>()`）。攻撃後に火傷ダメージを処理し、対象死亡または火傷0で停止。ビルド・ゲーム内動作未確認。
 
 
-## 炎の吸収（`FlameAbsorption.cs`）
+## 炎の吸収（`WinterFireworks.cs`）
 
 | メソッド・変数 | 用途 |
 |---|---|
@@ -338,41 +338,41 @@ await CardPileCmd.Draw(
 | `CreatureCmd.Heal(Owner.Creature, healAmount)` | 火傷消費量に応じてHP回復。**既存MOD内に使用例が見つからず、シグネチャ・ビルド未検証** |
 | `EnergyCost.UpgradeBy(-1)` | 強化で2EN→1EN |
 
-**参照元**：`AcceleratedCombustion.cs`（火傷参照）、`HinamoriModCard.cs`・`DebugResourceHelper.cs`（`PowerCmd.Remove`）、`AcceleratedCombustion.cs`（コスト強化）。`CreatureCmd.Heal`の実際のAPI適合はゲーム側アセンブリで要確認。ビルド・ゲーム内動作未確認。
+**参照元**：`TobiumeFollowUpStrike.cs`（火傷参照）、`HinamoriModCard.cs`・`DebugResourceHelper.cs`（`PowerCmd.Remove`）、`TobiumeFollowUpStrike.cs`（コスト強化）。`CreatureCmd.Heal`の実際のAPI適合はゲーム側アセンブリで要確認。ビルド・ゲーム内動作未確認。
 
 
-## 鬼道の鍛錬（`KidoDiscipline.cs`）
+## 鬼道の鍛錬（`CourageousStep.cs`）
 
 | メソッド・変数 | 効果・用途 |
 | --- | --- |
-| `PowerCmd.Apply<KidoDisciplinePower>` | 使用時に継続的な詠唱軽減を1スタック付与する |
+| `PowerCmd.Apply<CourageousStepPower>` | 使用時に継続的な詠唱軽減を1スタック付与する |
 | `AddKeyword(CardKeyword.Innate)` | 強化時に天賦を付与する（APIのビルド確認は未実施） |
 | `HinamoriModCard.EffectiveChantCost` | 鬼道タグのあるカードの詠唱コストから軽減スタックを差し引く（最低0） |
 | `SpendChant` | 既存の実効詠唱コストを使用するため、新規の消費処理は不要 |
 
-**参照元**：`KidoMaster.cs`、`KidoMasterPower.cs`、`HadoChantDiscountPower.cs`、`HinamoriModCard.cs`。ビルド・ゲーム内動作未確認。
+**参照元**：`ReturnToTheFrontline.cs`、`ReturnToTheFrontlinePower.cs`、`HadoChantDiscountPower.cs`、`HinamoriModCard.cs`。ビルド・ゲーム内動作未確認。
 
 
-## 鬼道の真髄（`EssenceOfKido.cs`）
+## 鬼道の真髄（`KidoPractice.cs`）
 
 | メソッド・変数 | 効果・用途 |
 | --- | --- |
-| `PowerCmd.Apply<EssenceOfKidoPower>` | 1スタックのパワーを設置。複数枚でドロー枚数を増やす |
+| `PowerCmd.Apply<KidoPracticePower>` | 1スタックのパワーを設置。複数枚でドロー枚数を増やす |
 | `AfterCardPlayed` | 自分が使用した鬼道タグ付きカードをカウントする。リプレイも含む |
 | `_kidoUseCount` | ターンを跨ぐ使用回数。3回で0に戻す。戦闘終了後はパワーとともに破棄 |
 | `CardPileCmd.Draw` | 3回ごとにパワーのAmount枚ドローする |
 | `EnergyCost.UpgradeBy(-1)` | 強化後のカードコストを0ENにする |
 
-**参照元**：`FreeKidoChantPower.cs`（カード使用フック）、`WhiteLightning.cs`（ドロー）、`FlameAbsorption.cs`（コスト強化）。ビルド・ゲーム内動作未確認。
+**参照元**：`FreeKidoChantPower.cs`（カード使用フック）、`WhiteLightning.cs`（ドロー）、`WinterFireworks.cs`（コスト強化）。ビルド・ゲーム内動作未確認。
 
 
-## 霊圧制御（`SpiritualPressureControl.cs`）
+## 霊圧制御（`DesireToHelp.cs`）
 
 | メソッド・変数 | 効果・用途 |
 | --- | --- |
-| `PowerCmd.Apply<SpiritualPressureControlPower>` | 使用時にブロック獲得量3のパワーを付与 |
+| `PowerCmd.Apply<DesireToHelpPower>` | 使用時にブロック獲得量3のパワーを付与 |
 | `AfterCardPlayed` | 自分の鬼道タグ付きカード使用を検知。リプレイもカウントする想定 |
 | `CreatureCmd.GainBlock(Owner, Amount, cardPlay)` | 鬼道1回につきパワーのスタック量のブロックを得る。**オーバーロードのビルド確認が必要** |
 | `AddKeyword(CardKeyword.Innate)` | 強化後に天賦を付与 |
 
-**参照元**：`FreeKidoChantPower.cs`、`FlameGuard.cs`、`KidoDiscipline.cs`。ビルド・ゲーム内動作未確認。
+**参照元**：`FreeKidoChantPower.cs`、`FlameRestraint.cs`、`CourageousStep.cs`。ビルド・ゲーム内動作未確認。

@@ -38,13 +38,13 @@ public class HinamoriMod : PlaceholderCharacterModel
         ModelDb.Card<ShunpoMomo>(),
         ModelDb.Card<ShunpoMomo>(),
         ModelDb.Card<MeditationMomo>(),
-        ModelDb.Card<RedFrameCannonMomo>()
+        ModelDb.Card<RedFlameCannonMomo>()
     ];
 
     /// <summary>初期レリック</summary>
     public override IReadOnlyList<RelicModel> StartingRelics =>
     [
-        ModelDb.Relic<KidoFundamentals>(),
+        ModelDb.Relic<KidoGuide>(),
         ModelDb.Relic<SquadFiveLieutenantBadge>()
     ];
     

@@ -36,8 +36,8 @@ public static class EmberCmd
 
         // 炎の循環：火種の獲得量にかかわらず、獲得処理1回につき1回発動する。
         // 通常版と強化版を別パワーとして保持し、混在時にも対象を区別する。
-        var normalCycle = player.Creature.GetPower<FlameCyclePower>();
-        var allCycle = player.Creature.GetPower<FlameCycleAllPower>();
+        var normalCycle = player.Creature.GetPower<AsALieutenantPower>();
+        var allCycle = player.Creature.GetPower<AsALieutenantAllPower>();
         if ((normalCycle?.Amount ?? 0) > 0 || (allCycle?.Amount ?? 0) > 0)
         {
             var enemies = player.Creature.CombatState

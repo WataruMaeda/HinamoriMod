@@ -11,11 +11,11 @@
 | [`HundredStepRailings.cs`](../HinamoriModCode/Cards/HundredStepRailings.cs) | HundredStepRailingsMomo | `ArgumentNullException.ThrowIfNull`、`DynamicVars.Vulnerable.UpgradeValueBy`、`PowerCmd.Apply<FreeChantAttackPower>`、`PowerCmd.Apply<VigorPower>`、`PowerCmd.Apply<VulnerablePower>` | 10 |
 | [`IncantationAbandonment.cs`](../HinamoriModCode/Cards/IncantationAbandonment.cs) | IncantationAbandonmentMomo | `EnergyCost.UpgradeBy`、`PowerCmd.Apply<FreeKidoChantPower>` | 5 |
 | [`InvertedMountainCrystal.cs`](../HinamoriModCode/Cards/InvertedMountainCrystal.cs) | InvertedMountainCrystalMomo | `CreatureCmd.GainBlock`、`DynamicVars.Block.UpgradeValueBy`、`PowerCmd.Apply<BlurPower>` | 10 |
-| [`KidoMaster.cs`](../HinamoriModCode/Cards/KidoMaster.cs) | KidoMasterMomo | `PowerCmd.Apply<KidoMasterPower>` | 5 |
+| [`ReturnToTheFrontline.cs`](../HinamoriModCode/Cards/ReturnToTheFrontline.cs) | ReturnToTheFrontlineMomo | `PowerCmd.Apply<ReturnToTheFrontlinePower>` | 5 |
 | [`KidoProdigy.cs`](../HinamoriModCode/Cards/KidoProdigy.cs) | KidoProdigyMomo | `CardCmd.Upgrade`、`CardSelectCmd.FromHandForUpgrade`、`PileType.Hand.GetPile`、`PowerCmd.Apply<ChantPower>` | 10 |
-| [`KidoTraining.cs`](../HinamoriModCode/Cards/KidoTraining.cs) | KidoTrainingMomo | `PowerCmd.Apply<ChantPower>`、`PowerCmd.Apply<NextTurnChantPower>` | 8 |
+| [`Admiration.cs`](../HinamoriModCode/Cards/Admiration.cs) | AdmirationMomo | `PowerCmd.Apply<ChantPower>`、`PowerCmd.Apply<AdmirationChantPower>` | 8 |
 | [`Meditation.cs`](../HinamoriModCode/Cards/Meditation.cs) | MeditationMomo | `PowerCmd.Apply<ChantPower>` | 3 |
 | [`RagingStorm.cs`](../HinamoriModCode/Cards/RagingStorm.cs) | RagingStormMomo | `CardPileCmd.Draw`、`DamageCmd.Attack`、`DynamicVars.Damage.UpgradeValueBy` | 10 |
-| [`RedFrameCannon.cs`](../HinamoriModCode/Cards/RedFrameCannon.cs) | RedFrameCannonMomo | `ArgumentNullException.ThrowIfNull`、`DamageCmd.Attack`、`DynamicVars.Damage.UpgradeValueBy`、`EmberCmd.GainEmber`、`PowerCmd.Apply<BurnPower>` | 7 |
+| [`RedFlameCannon.cs`](../HinamoriModCode/Cards/RedFlameCannon.cs) | RedFlameCannonMomo | `ArgumentNullException.ThrowIfNull`、`DamageCmd.Attack`、`DynamicVars.Damage.UpgradeValueBy`、`EmberCmd.GainEmber`、`PowerCmd.Apply<BurnPower>` | 7 |
 | [`RedSmokeEscape.cs`](../HinamoriModCode/Cards/RedSmokeEscape.cs) | RedSmokeEscapeMomo | `CardPileCmd.Draw`、`CreatureCmd.GainBlock`、`DynamicVars.Block.UpgradeValueBy` | 10 |
 | [`Repulse.cs`](../HinamoriModCode/Cards/Repulse.cs) | RepulseMomo | `CreatureCmd.GainBlock`、`DynamicVars.Block.UpgradeValueBy`、`PowerCmd.Apply<ReflectPower>` | 9 |

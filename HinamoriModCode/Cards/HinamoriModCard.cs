@@ -93,7 +93,7 @@ public abstract class HinamoriModCard(
         IsMutable &&
         CombatState != null &&
         this is not BlackCoffinMomo &&
-        Owner.Creature.GetPower<PinnacleOfHadoPower>()?.IsAutoPlaying(this) == true;
+        Owner.Creature.GetPower<AlliedRescuePower>()?.IsAutoPlaying(this) == true;
 
     /// <summary>
     /// 記憶リキッド・各種ポーション等の SetToFreeThisTurn による一時的な無料化。
@@ -149,7 +149,7 @@ public abstract class HinamoriModCard(
             // 義魂丸：そのターン最初の破道・縛道は詠唱0。
             if (HasHinamoriTag(HinamoriCardTag.Kido) &&
                 IsMutable && CombatState != null &&
-                Owner.Relics.OfType<KidoSecretManual>().Any(r => r.IsDiscountAvailable))
+                Owner.Relics.OfType<SoulCandy>().Any(r => r.IsDiscountAvailable))
                 return 0;
 
         // 鬼道の結晶：このターン中、鬼道の詠唱コスト0
@@ -213,7 +213,7 @@ public abstract class HinamoriModCard(
                 CombatState != null)
             {
                 discount += Owner.Creature
-                    .GetPower<KidoDisciplinePower>()?.Amount ?? 0;
+                    .GetPower<CourageousStepPower>()?.Amount ?? 0;
             }
 
             return Math.Max(0, ChantCost - discount);
@@ -237,7 +237,7 @@ public abstract class HinamoriModCard(
             if (HasHinamoriTag(HinamoriCardTag.Hado))
                 discount += Owner.Creature.GetPower<HadoChantDiscountPower>()?.Amount ?? 0;
             if (HasHinamoriTag(HinamoriCardTag.Kido))
-                discount += Owner.Creature.GetPower<KidoDisciplinePower>()?.Amount ?? 0;
+                discount += Owner.Creature.GetPower<CourageousStepPower>()?.Amount ?? 0;
             return Math.Max(0, ChantCost - discount);
         }
     }
@@ -249,7 +249,7 @@ public abstract class HinamoriModCard(
 
     internal bool HasSecretManualDiscount =>
         HasHinamoriTag(HinamoriCardTag.Kido) &&
-        Owner.Relics.OfType<KidoSecretManual>().Any(r => r.IsDiscountAvailable);
+        Owner.Relics.OfType<SoulCandy>().Any(r => r.IsDiscountAvailable);
 
     protected override bool IsPlayable =>
         base.IsPlayable &&
@@ -351,7 +351,7 @@ public abstract class HinamoriModCard(
         if (ChantCostBeforeSingleUseFree > 0 &&
             (HasHinamoriTag(HinamoriCardTag.Hado) ||
              HasHinamoriTag(HinamoriCardTag.Bakudo)) &&
-            Owner.Relics.OfType<KidoSecretManual>()
+            Owner.Relics.OfType<SoulCandy>()
                 .FirstOrDefault(r => r.IsDiscountAvailable) is { } secretManual)
         {
             secretManual.MarkKidoPlayed();

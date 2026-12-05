@@ -16,15 +16,15 @@ public static class HinamoriOrobasUpgradePatch
     [HarmonyPostfix]
     private static void UpgradeStarterRelic(RelicModel starterRelic, ref RelicModel __result)
     {
-        if (starterRelic is KidoFundamentals && starterRelic is not KidoEssence)
-            __result = ModelDb.Relic<KidoEssence>().ToMutable();
+        if (starterRelic is KidoGuide && starterRelic is not KidoTextbook)
+            __result = ModelDb.Relic<KidoTextbook>().ToMutable();
     }
 
     [HarmonyPatch(typeof(RelicCmd), nameof(RelicCmd.Replace))]
     [HarmonyPrefix]
     private static void PreserveAncientRewardCounter(RelicModel original, RelicModel replace)
     {
-        if (original is KidoFundamentals oldRelic && replace is KidoEssence upgraded)
+        if (original is KidoGuide oldRelic && replace is KidoTextbook upgraded)
         {
             upgraded.AncientBonusCount = oldRelic.AncientBonusCount;
             upgraded.HasReceivedNeowRelic = oldRelic.HasReceivedNeowRelic;

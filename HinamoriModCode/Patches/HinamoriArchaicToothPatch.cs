@@ -15,6 +15,6 @@ public static class HinamoriArchaicToothPatch
     [HarmonyPostfix]
     private static void AddHinamoriUpgrade(Dictionary<ModelId, CardModel> __result)
     {
-        __result[ModelDb.Card<RedFrameCannonMomo>().Id] = ModelDb.Card<IttoKasoMomo>();
+        __result[ModelDb.Card<RedFlameCannonMomo>().Id] = ModelDb.Card<IttoKasoMomo>();
     }
 }
