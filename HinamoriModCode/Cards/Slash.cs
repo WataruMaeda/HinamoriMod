@@ -11,10 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：斬撃
-/// コスト：1EN
-/// 通常効果：6ダメージ。
-/// 強化効果：9ダメージ。
+/// 斬撃
+/// コスト：1EN。
+/// 通常：6ダメージを与える。
+/// 強化：9ダメージ。
 /// </summary>
 public class SlashMomo : HinamoriModCard
 {
@@ -22,11 +22,9 @@ public class SlashMomo : HinamoriModCard
     protected override HashSet<CardTag> CanonicalTags =>
         new() { CardTag.Strike };
 
-    // 基本ダメージ：6
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(6m, ValueProp.Move)];
 
-    // コスト1、アタック、ベーシック、敵1体
     public SlashMomo() : base(
         1,
         CardType.Attack,
@@ -51,7 +49,6 @@ public class SlashMomo : HinamoriModCard
             .Execute(choiceContext);
     }
 
-    // 強化後：6 → 9
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(3m);

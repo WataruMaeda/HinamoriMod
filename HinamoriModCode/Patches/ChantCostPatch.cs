@@ -7,6 +7,9 @@ using MegaCrit.Sts2.Core.Nodes.Cards;
 
 namespace HinamoriMod.HinamoriModCode.Patches;
 
+/// <summary>
+/// NCard.UpdateVisuals の完了後、雛森専用カードの実効詠唱コストに合わせて表示を更新する。
+/// </summary>
 [HarmonyPatch(typeof(NCard), nameof(NCard.UpdateVisuals))]
 public static class ChantCostPatch
 {

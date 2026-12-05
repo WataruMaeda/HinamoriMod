@@ -4,6 +4,9 @@ using MegaCrit.Sts2.Core.Nodes;
 
 namespace HinamoriMod.HinamoriModCode.Debug;
 
+/// <summary>
+/// NRun._Ready の完了後、ランに戦闘デバッグ用の入力ハンドラーを登録する。
+/// </summary>
 [HarmonyPatch(typeof(NRun), nameof(NRun._Ready))]
 internal static class CombatDebugPatch
 {

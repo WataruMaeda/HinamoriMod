@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 飛梅の援護：敵1体に火傷2を付与し、自分に5ブロックを得るコモンスキル。
-/// 強化後はブロックを変えず、付与する火傷だけを2から3に増やす。
+/// 飛梅の援護
+/// コスト：1EN。
+/// 通常：敵1体に火傷2を付与し、5ブロックを得る。
+/// 強化：火傷3。
 /// </summary>
 public class FlameBindMomo : HinamoriModCard
 {

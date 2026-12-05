@@ -9,10 +9,10 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：精神統一
-/// コスト：1EN
-/// 通常効果：詠唱2を得る。
-/// 強化効果：詠唱3を得る。
+/// 精神統一
+/// コスト：1EN。
+/// 通常：詠唱2を得る。
+/// 強化：詠唱3。
 /// </summary>
 public class MeditationMomo : HinamoriModCard
 {

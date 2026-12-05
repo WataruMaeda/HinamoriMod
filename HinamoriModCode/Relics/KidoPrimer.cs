@@ -13,7 +13,9 @@ using MegaCrit.Sts2.Core.CardSelection;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
-/// <summary>鬼道の手引き：初期ドロー後、雛森専用カード3択から1枚を手札に加えて1枚廃棄する。生成カードはこのターン無料。</summary>
+/// <summary>
+/// 瀞霊廷通信。戦闘の最初のターンに基本カード以外の雛森専用カードから最大3枚を提示し、選んだ1枚を手札に加える。生成カードをそのターンだけ無料にし、手札から1枚選んで廃棄する。
+/// </summary>
 public class KidoPrimer : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Rare;

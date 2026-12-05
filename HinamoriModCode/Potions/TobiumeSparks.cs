@@ -13,7 +13,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace HinamoriMod.HinamoriModCode.Potions;
 
-/// <summary>飛梅の火粉。画像・ビルド・ゲーム内動作は要検証。</summary>
+/// <summary>
+/// 飛梅の火粉。戦闘中に自身に使用し、火種15を得る。
+/// </summary>
 public class TobiumeSparks : HinamoriModPotion
 {
     public const int PrimaryAmount = 15;

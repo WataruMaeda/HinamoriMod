@@ -11,8 +11,7 @@ using MegaCrit.Sts2.Core.Models;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 次に使用するパワーカードのEN・詠唱コストを0にする。
-/// ターンをまたいで持続する。
+/// 六杖光牢。次のパワーカードのEN・詠唱コストを0にする。実際に軽減対象となる手動使用で1スタックを消費し、残りはターンをまたぐ。
 /// </summary>
 public class FreeChantPowerCardPower : HinamoriModPower
 {

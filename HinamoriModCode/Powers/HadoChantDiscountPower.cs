@@ -6,9 +6,11 @@ using MegaCrit.Sts2.Core.Models;
 
 namespace HinamoriMod.HinamoriModCode.Powers;
 
+/// <summary>
+/// 破道コスト軽減。次の破道のEN・詠唱コストをスタック数分軽減する。詠唱の支払い処理で効果を消費する。
+/// </summary>
 public class HadoChantDiscountPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/HadoChantDiscountPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/HadoChantDiscountPower.png";
 

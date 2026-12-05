@@ -8,7 +8,12 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
-/// <summary>錯乱。強化後は生成カードをアップグレードする。</summary>
+/// <summary>
+/// 錯乱
+/// コスト：1EN。
+/// 通常：毎ターン開始時、コストをランダム化したカード1枚を手札に生成し、廃棄とエセリアルを付与する。
+/// 強化：生成カードを強化する。
+/// </summary>
 public class KidoStudyMomo : HinamoriModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>

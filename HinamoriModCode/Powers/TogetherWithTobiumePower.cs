@@ -6,11 +6,10 @@ using MegaCrit.Sts2.Core.Entities.Powers;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 飛梅と共に：各ターンのエナジーリセット後に火種を獲得する。
+/// 仕組まれた悲劇。所有者のエナジーリセット後、スタック数分の火種を得る。
 /// </summary>
 public class TogetherWithTobiumePower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/TogetherWithTobiumePower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/TogetherWithTobiumePower.png";
 

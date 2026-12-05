@@ -9,6 +9,9 @@ using BaseLib.BaseLibScenes;
 
 namespace HinamoriMod.HinamoriModCode.Patches;
 
+/// <summary>
+/// NCustomRunScreen._Ready の完了後、カスタムランのキャラクター選択領域のスクロール設定を補正する。
+/// </summary>
 [HarmonyPatch(typeof(NCustomRunScreen), "_Ready")]
 public static class CustomRunScrollPatch
 {

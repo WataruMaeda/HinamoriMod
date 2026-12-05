@@ -8,8 +8,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 次のターン開始時に詠唱を獲得する。
-/// 複数回付与された場合は獲得量を合算する。
+/// 憧れ。次のエナジーリセット後にスタック数分の詠唱を得て、このパワーを解除する。
 /// </summary>
 public class NextTurnChantPower : HinamoriModPower
 {

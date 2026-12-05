@@ -10,11 +10,10 @@ using System.Threading.Tasks;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「鎖条鎖縛」
-/// 1EN＋詠唱3
-/// 廃棄札1枚を手札に戻す。
-/// 回収したカードの廃棄・エセリアルを除去し、戦闘中のコストを無料化する。
-/// 強化後：0EN＋詠唱3
+/// 縛道の六十三・鎖条鎖縛
+/// コスト：1EN＋詠唱3。
+/// 通常：廃棄札1枚を手札に戻し、廃棄とエセリアルを取り除き、この戦闘中のコストを無料にする。
+/// 強化：0EN。
 /// </summary>
 public class ChainBindingMomo : HinamoriModCard
 {

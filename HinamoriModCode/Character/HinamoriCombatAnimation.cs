@@ -3,8 +3,7 @@ using Godot;
 namespace HinamoriMod.HinamoriModCode.Character;
 
 /// <summary>
-/// Plays a named animation on Hinamori's active combat sprite.
-/// No-op outside of combat or when the visual has not been instantiated.
+/// 雛森の戦闘アニメーションの名前と本体のアニメーターに渡す状態遷移を定義する。
 /// </summary>
 public static class HinamoriCombatAnimation
 {

@@ -7,8 +7,7 @@ using MegaCrit.Sts2.Core.Models.Relics;
 namespace HinamoriMod.HinamoriModCode.Patches;
 
 /// <summary>
-/// Orobas upgrades Hinamori's starter relic instead of giving a Circlet.
-/// Preserve the per-Act Ancient reward counter when replacing the relic.
+/// TouchOfOrobas.GetUpgradedStarterRelic と RelicCmd.Replace に介入する。雛森の初期レリックを鬼道の教本へ置き換え、五番隊副官章のActごとの追加報酬状態を引き継ぐ。
 /// </summary>
 [HarmonyPatch]
 public static class HinamoriOrobasUpgradePatch

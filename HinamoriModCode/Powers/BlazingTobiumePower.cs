@@ -8,12 +8,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 燃え盛る炎：プレイヤーの各ターン開始時、敵全体へ火傷を付与する。
-/// 複数回適用すると付与量が加算される。
+/// 癒えない傷。所有者のエナジーリセット後、生存している敵全体にスタック数分の火傷を付与する。
 /// </summary>
 public class BlazingTobiumePower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/BlazingTobiumePower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/BlazingTobiumePower.png";
 

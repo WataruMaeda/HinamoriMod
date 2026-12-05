@@ -15,6 +15,9 @@ using System.Threading.Tasks;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
+/// <summary>
+/// 鬼道の指南書。戦闘部屋に入ったときに詠唱3を得る。上位初期レリックは獲得量を上書きする。
+/// </summary>
 public class KidoFundamentals : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Starter;
@@ -35,8 +38,6 @@ public class KidoFundamentals : HinamoriModRelic
     /// <summary>
     /// 戦闘開始時の処理
     /// </summary>
-    /// <param name="room"></param>
-    /// <returns></returns>
     public override async Task AfterRoomEntered(AbstractRoom room)
     {
         if (room is CombatRoom)

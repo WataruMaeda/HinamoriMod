@@ -9,8 +9,10 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 副隊長として：火種獲得処理1回につき火傷1を付与する。
-/// 強化後は対象がランダムな敵1体から敵全体へ変化する。
+/// 副隊長として
+/// コスト：1EN。
+/// 通常：火種を得るたび、ランダムな敵1体に火傷1を付与する。
+/// 強化：敵全体に付与する。
 /// </summary>
 public class FlameCycleMomo : HinamoriModCard
 {

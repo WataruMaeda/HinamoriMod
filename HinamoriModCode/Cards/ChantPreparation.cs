@@ -11,13 +11,12 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// ひたむきな心
-/// 通常：0EN、詠唱＋2、廃棄
-/// 強化：0EN、詠唱＋2、廃棄なし
+/// コスト：0EN。
+/// 通常：詠唱2を得る。廃棄。
+/// 強化：廃棄を取り除く。
 /// </summary>
 public class ChantPreparationMomo : HinamoriModCard
 {
-    // 通常版は使用後に廃棄する。強化時にはこのキーワードを取り除く。
-    // 通常版は廃棄
     public override IEnumerable<CardKeyword> CanonicalKeywords =>
         [CardKeyword.Exhaust];
 

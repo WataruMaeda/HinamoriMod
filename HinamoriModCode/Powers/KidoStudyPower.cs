@@ -10,10 +10,11 @@ using MegaCrit.Sts2.Core.Models;
 
 namespace HinamoriMod.HinamoriModCode.Powers;
 
-/// <summary>錯乱。ランダムなENコストの雛森カードを生成する。</summary>
+/// <summary>
+/// 錯乱。所有者のエナジーリセット後、スタック数分のカードを生成する。コストをランダム化し、廃棄とエセリアルを付与して手札に加える。
+/// </summary>
 public class KidoStudyPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/KidoStudyPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/KidoStudyPower.png";
 

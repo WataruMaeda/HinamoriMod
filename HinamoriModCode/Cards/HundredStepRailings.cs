@@ -12,11 +12,10 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「百歩欄干」
-/// 1EN＋詠唱2
-/// 敵1体に弱体2、自分に活力2。
-/// 次のアタックのEN・詠唱コストを0にする。
-/// 強化後：弱体3、活力3。
+/// 縛道の六十二・百歩欄干
+/// コスト：1EN＋詠唱2。
+/// 通常：敵1体に弱体2を付与し、活力2を得る。次のアタックのEN・詠唱コストを0にする。
+/// 強化：弱体3、活力3。
 /// </summary>
 public class HundredStepRailingsMomo : HinamoriModCard
 {

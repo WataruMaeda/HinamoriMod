@@ -8,9 +8,10 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「断空」
-/// 通常：1EN＋詠唱2、バッファ1
-/// 強化：1EN＋詠唱1、バッファ1
+/// 縛道の八十一・断空
+/// コスト：1EN。
+/// 通常：バッファ1を得る。
+/// 強化：詠唱コスト1。
 /// </summary>
 public class SplittingVoidMomo : HinamoriModCard
 {

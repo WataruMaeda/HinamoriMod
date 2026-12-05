@@ -9,8 +9,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 飛梅の追撃：対象の火傷スタックを2倍にする、廃棄付きアンコモンスキル。
-/// 強化後は効果と廃棄を維持したまま、エナジーコストを2から1に下げる。
+/// 飛梅の追撃
+/// コスト：2EN。
+/// 通常：対象の火傷を2倍にする。廃棄。
+/// 強化：1EN。
 /// </summary>
 public class AcceleratedCombustionMomo : HinamoriModCard
 {

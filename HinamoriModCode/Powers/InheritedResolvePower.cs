@@ -11,13 +11,14 @@ using MegaCrit.Sts2.Core.Models;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 受け継ぐ想い。全キャラクターのパワーカードから毎ターン生成する。
-/// キャラクター専用プールに雛森MODのプールを加えて抽選する。
-/// TODO: スターコストの一時無料化。
+/// 天挺空羅。所有者のエナジーリセット後、解放済みのキャラクター専用プールからスタック数分のパワーカードを生成する。生成ターンのみ無料化し、雛森のカードには詠唱無料化も適用する。抽選にはマルチプレイ制約を適用する。
+/// </summary>
+// TODO: スターコストの一時無料化。
+/// <summary>
+/// 天挺空羅。所有者のエナジーリセット後、解放済みのキャラクター専用プールからスタック数分のパワーカードを生成する。生成ターンのみ無料化し、雛森のカードには詠唱無料化も適用する。抽選にはマルチプレイ制約を適用する。
 /// </summary>
 public class InheritedResolvePower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/InheritedResolvePower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/InheritedResolvePower.png";
 

@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 怒りの刃：敵1体に7ダメージを与え、火種を7獲得するコモンアタック。
-/// 強化後はダメージを変えず、獲得する火種だけを7から10に増やす。
+/// 怒りの刃
+/// コスト：1EN。
+/// 通常：7ダメージを与え、火種7を得る。
+/// 強化：火種10。
 /// </summary>
 public class TobiumesSlashMomo : HinamoriModCard
 {

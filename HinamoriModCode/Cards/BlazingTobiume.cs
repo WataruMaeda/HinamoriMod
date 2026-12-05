@@ -9,8 +9,10 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 癒えない傷：毎ターン開始時に敵全体へ火傷を付与する。
-/// 通常2、強化後3。
+/// 癒えない傷
+/// コスト：2EN。
+/// 通常：毎ターン開始時、敵全体に火傷2を付与する。
+/// 強化：火傷3。
 /// </summary>
 public class BlazingTobiumeMomo : HinamoriModCard
 {

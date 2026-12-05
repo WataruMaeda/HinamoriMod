@@ -5,7 +5,9 @@ using System.Threading.Tasks;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
-/// <summary>鬼道の秘伝書：各ターン最初の破道・縛道の詠唱コストを0にする。</summary>
+/// <summary>
+/// 義魂丸。各ターンで最初に対象となる破道・縛道の詠唱コストを無料にする。使用済みフラグは戦闘開始時と所有者のエナジーリセット後に初期化する。
+/// </summary>
 public class KidoSecretManual : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Rare;

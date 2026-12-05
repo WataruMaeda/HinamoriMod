@@ -13,7 +13,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace HinamoriMod.HinamoriModCode.Potions;
 
-/// <summary>霊圧の霊薬。画像・ビルド・ゲーム内動作は要検証。</summary>
+/// <summary>
+/// 霊圧の霊薬。戦闘中に自身に使用し、詠唱5を得る。
+/// </summary>
 public class SpiritualElixir : HinamoriModPotion
 {
     public const int PrimaryAmount = 5;

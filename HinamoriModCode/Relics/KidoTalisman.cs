@@ -10,7 +10,9 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
-/// <summary>鬼道の護符：破道・縛道を5回使用するたびブロック10。</summary>
+/// <summary>
+/// 殺気石。破道・縛道を5回使うたびに10ブロックを得る。使用回数は戦闘開始時に初期化する。
+/// </summary>
 public class KidoTalisman : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Common;

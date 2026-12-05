@@ -10,10 +10,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：破道の四・白雷
-/// コスト：1EN
-/// 通常効果：9ダメージ、1ドロー。
-/// 強化効果：10ダメージ、2ドロー。
+/// 破道の四・白雷
+/// コスト：1EN。
+/// 通常：9ダメージを与え、カードを1枚引く。
+/// 強化：10ダメージ、2枚引く。
 /// </summary>
 public class WhiteLightningMomo : HinamoriModCard
 {

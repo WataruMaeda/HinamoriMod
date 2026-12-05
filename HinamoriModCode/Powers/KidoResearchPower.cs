@@ -10,12 +10,10 @@ using MegaCrit.Sts2.Core.Saves.Runs;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 鬼道の探究：毎ターン開始時、火種があれば1消費して筋力・敏捷性を得る。
-/// 重複した場合、各スタックが火種を1ずつ消費する。
+/// どうして。所有者のエナジーリセット後、通常スタックごとに火種1を消費して筋力・敏捷性を1ずつ得る。強化スタックでは消費と獲得が各2になり、通常分より先に処理する。火種が足りない効果は発動しない。
 /// </summary>
 public class KidoResearchPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/KidoResearchPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/KidoResearchPower.png";
 

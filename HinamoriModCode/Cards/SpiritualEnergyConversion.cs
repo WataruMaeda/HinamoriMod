@@ -9,9 +9,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 葛藤
-/// 通常：0EN＋詠唱3、2EN獲得
-/// 強化：0EN＋詠唱3、3EN獲得
-/// 詠唱コスト軽減を適用する。
+/// コスト：0EN＋詠唱3。
+/// 通常：EN2を得る。
+/// 強化：EN3。
 /// </summary>
 public class SpiritualEnergyConversionMomo : HinamoriModCard
 {

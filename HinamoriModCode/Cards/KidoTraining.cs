@@ -11,8 +11,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 憧れ
-/// 通常：1EN、詠唱＋1、次ターン詠唱＋3
-/// 強化：1EN、詠唱＋1、次ターン詠唱＋4
+/// コスト：1EN。
+/// 通常：詠唱1を得て、次のターンに詠唱3を得る。
+/// 強化：次のターンに詠唱4。
 /// </summary>
 public class KidoTrainingMomo : HinamoriModCard
 {

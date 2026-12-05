@@ -8,7 +8,13 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
-/// <summary>どうして：ターン開始時に火種1を消費し、筋力と敏捷性を得る。</summary>
+/// <summary>
+/// どうして
+/// コスト：1EN。
+/// 通常：毎ターン開始時に火種1を消費して筋力・敏捷性を1ずつ得る。
+/// 強化：消費と獲得が各2になる。
+/// 特殊仕様：火種が足りない効果は発動せず、強化分を先に処理する。
+/// </summary>
 public class KidoResearchMomo : HinamoriModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>

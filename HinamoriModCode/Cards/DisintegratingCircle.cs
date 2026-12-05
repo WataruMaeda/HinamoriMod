@@ -12,9 +12,10 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「崩輪」
-/// 敵1体に脱力を付与する。
-/// 次に使用するスキルのEN・詠唱コストを0にする。
+/// 縛道の九・崩輪
+/// コスト：1EN＋詠唱1。
+/// 通常：敵1体に脱力1を付与し、次のスキルのEN・詠唱コストを0にする。
+/// 強化：脱力2。
 /// </summary>
 public class DisintegratingCircleMomo : HinamoriModCard
 {

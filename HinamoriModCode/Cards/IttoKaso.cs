@@ -12,11 +12,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：破道の九十六・一刀火葬
-/// コスト：0EN＋詠唱2
-/// 通常効果：全体20ダメージ、火傷5、火種10獲得、自身のHP5減少。
-/// 強化効果：全体25ダメージ。
-/// 特殊仕様：赤火砲の古代カード版。
+/// 破道の九十六・一刀火葬
+/// コスト：0EN＋詠唱2。
+/// 通常：敵全体に20ダメージと火傷5を与え、火種10を得て、HPを5失う。
+/// 強化：25ダメージ。
 /// </summary>
 public class IttoKasoMomo : HinamoriModCard
 {

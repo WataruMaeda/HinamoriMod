@@ -11,6 +11,9 @@ using MegaCrit.Sts2.Core.Models.Relics;
 
 namespace HinamoriMod.HinamoriModCode.Character;
 
+/// <summary>
+/// 雛森桃のキャラクターモデル。初期デッキ・レリック、各抽選プール、Godot の画面・戦闘リソースを指定する。
+/// </summary>
 public class HinamoriMod : PlaceholderCharacterModel
 {
     public const string CharacterId = "HinamoriMod";

@@ -13,7 +13,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace HinamoriMod.HinamoriModCode.Potions;
 
-/// <summary>飛梅の霊髄。画像・ビルド・ゲーム内動作は要検証。</summary>
+/// <summary>
+/// 飛梅の霊髄。戦闘中に使用すると火種30を得て、生存している敵全体に火傷5を付与する。
+/// </summary>
 public class TobiumeEssence : HinamoriModPotion
 {
     public const int PrimaryAmount = 30;

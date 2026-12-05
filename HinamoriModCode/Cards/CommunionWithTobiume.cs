@@ -13,8 +13,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 交錯する想い
-/// 通常：2EN、詠唱+2、火種+10、次ターンEN+1
-/// 強化：2EN、詠唱+2、火種+10、次ターンEN+2
+/// コスト：2EN。
+/// 通常：詠唱2と火種10を得る。次のターンにEN1を得る。
+/// 強化：次のターンにEN2。
 /// </summary>
 public class CommunionWithTobiumeMomo : HinamoriModCard
 {

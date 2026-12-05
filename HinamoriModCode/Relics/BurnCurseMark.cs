@@ -8,7 +8,9 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
-/// <summary>火傷の呪印：火傷中の敵から受ける攻撃ダメージを追加で20%軽減。</summary>
+/// <summary>
+/// 死覇装。火傷状態の敵から受ける攻撃ダメージをさらに20%軽減する。
+/// </summary>
 public class BurnCurseMark : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Shop;

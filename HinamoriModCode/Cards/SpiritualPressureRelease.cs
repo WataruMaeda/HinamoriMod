@@ -15,9 +15,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 嘘
-/// 通常：1EN、手札の他のカード1枚をランダム廃棄、
-///       詠唱+5
-/// 強化：1EN、廃棄カードを選択可能、詠唱+5
+/// コスト：1EN。
+/// 通常：手札の他のカード1枚をランダムに廃棄し、詠唱5を得る。
+/// 強化：廃棄するカードを選べる。
 /// </summary>
 public class SpiritualPressureReleaseMomo : HinamoriModCard
 {

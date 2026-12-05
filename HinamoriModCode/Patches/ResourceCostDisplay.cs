@@ -2,6 +2,9 @@
 
 namespace HinamoriMod.HinamoriModCode.UI;
 
+/// <summary>
+/// カード上の追加リソースコスト表示に使う Godot コントロールの基底クラス。
+/// </summary>
 public partial class ResourceCostDisplay : Control
 {
     private TextureRect? _icon;

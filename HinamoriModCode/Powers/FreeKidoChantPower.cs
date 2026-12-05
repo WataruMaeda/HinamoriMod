@@ -10,12 +10,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 次の鬼道カードの詠唱コストを0にする。
-/// ターンをまたいで持続する。
+/// 破道・縛道の詠唱無料化。対象カードの詠唱コストを0にし、軽減対象となる手動使用で1スタックを消費する。残りはターンをまたぐ。
 /// </summary>
 public class FreeKidoChantPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/FreeKidoChantPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/FreeKidoChantPower.png";
 

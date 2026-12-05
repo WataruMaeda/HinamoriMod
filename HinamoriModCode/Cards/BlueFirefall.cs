@@ -11,10 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：破道の三十三・蒼火墜
-/// コスト：1EN＋詠唱1
-/// 通常効果：全体8ダメージ、火種10獲得。
-/// 強化効果：全体10ダメージ、火種12獲得。
+/// 破道の三十三・蒼火墜
+/// コスト：1EN＋詠唱1。
+/// 通常：敵全体に8ダメージを与え、火種10を得る。
+/// 強化：10ダメージ、火種12。
 /// </summary>
 public class BlueFirefallMomo : HinamoriModCard
 {

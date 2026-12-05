@@ -8,8 +8,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 決意の行動：山札から1枚選んで手札へ移動し、手札1枚を廃棄。
-/// 強化後は捨て札からも1枚回収する。
+/// 決意の行動
+/// コスト：1EN。
+/// 通常：山札から1枚を手札に加え、手札から1枚選んで廃棄する。
+/// 強化：捨て札からも1枚を手札に加える。
 /// </summary>
 public class LieutenantsIngenuityMomo : HinamoriModCard
 {

@@ -8,6 +8,9 @@ using MegaCrit.Sts2.Core.Runs;
 
 namespace HinamoriMod.HinamoriModCode.Debug;
 
+/// <summary>
+/// ラン中のデバッグショートカットを受け付け、現在の戦闘への操作を振り分ける。
+/// </summary>
 public partial class DebugInputHandler : Control
 {
     private DebugCardMenu? _menu;

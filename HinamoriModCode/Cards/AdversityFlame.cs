@@ -13,8 +13,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 絶望
-/// 通常：1EN。手札・山札・捨て札の状態異常をすべて廃棄し、廃棄した1枚につき火種を2得る。
-/// 強化：1EN。状態異常に加えて呪いも廃棄対象にする。
+/// コスト：1EN。
+/// 通常：手札・山札・捨て札の状態異常をすべて廃棄し、廃棄したカード1枚につき火種2を得る。
+/// 強化：呪いも廃棄対象に含める。
 /// </summary>
 public class AdversityFlameMomo : HinamoriModCard
 {

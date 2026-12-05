@@ -11,9 +11,10 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「嘴突三閃」
-/// 1EN＋詠唱1、敵1体に脱力2、2ドロー
-/// 強化後：脱力3、2ドロー
+/// 縛道の三十・嘴突三閃
+/// コスト：1EN＋詠唱1。
+/// 通常：敵1体に脱力2を付与し、カードを2枚引く。
+/// 強化：脱力3。
 /// </summary>
 public class TripleBeakStrikeMomo : HinamoriModCard
 {

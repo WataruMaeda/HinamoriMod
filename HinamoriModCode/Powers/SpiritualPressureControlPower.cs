@@ -10,12 +10,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 霊圧制御。鬼道を使用するたびに3ブロックを得る。
-/// 複数枚使用した場合はスタック数に応じて獲得量が増える。
+/// 助けたい想い。破道・縛道を使用するたび、スタック数分のブロックを得る。
 /// </summary>
 public class SpiritualPressureControlPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/SpiritualPressureControlPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/SpiritualPressureControlPower.png";
 

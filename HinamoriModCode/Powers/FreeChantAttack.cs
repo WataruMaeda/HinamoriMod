@@ -11,8 +11,7 @@ using MegaCrit.Sts2.Core.Models;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 次のアタックのEN・詠唱コストを0にする。
-/// 使用するまでターンをまたいで持続。
+/// 百歩欄干。次のアタックのEN・詠唱コストを0にする。軽減対象となる手動使用で1スタックを消費し、残りはターンをまたぐ。
 /// </summary>
 public class FreeChantAttackPower : HinamoriModPower
 {

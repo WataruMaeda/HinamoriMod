@@ -8,12 +8,11 @@ using MegaCrit.Sts2.Core.Rooms;
 namespace HinamoriMod.HinamoriModCode.Relics;
 
 /// <summary>
-/// 鬼道の真髄：戦闘開始時に詠唱7、2ターン目以降の開始時に詠唱1。
-/// エンシェント追加報酬は五番隊副官章が管理する。
+/// 鬼道の教本。戦闘開始時に詠唱7を得て、2ターン目以降はエナジーリセット後に詠唱1を得る。鬼道の指南書から置き換わる上位初期レリック。
 /// </summary>
 public class KidoEssence : KidoFundamentals
 {
-    // 鬼道の心得から置き換える上位初期レリック。通常のレア枠には出さない。
+    // 鬼道の指南書から置き換える上位初期レリック。通常のレア枠には出さない。
     public override RelicRarity Rarity => RelicRarity.Starter;
 
     protected override int StartingChant => 7;

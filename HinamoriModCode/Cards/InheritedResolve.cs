@@ -8,7 +8,12 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
-/// <summary>縛道「天挺空羅」。</summary>
+/// <summary>
+/// 天挺空羅
+/// コスト：3EN。
+/// 通常：毎ターン開始時、ランダムなパワーカードを1枚手札に生成し、そのターンのコストを無料にする。
+/// 強化：生成カードを強化する。
+/// </summary>
 public class InheritedResolveMomo : HinamoriModCard
 {
     public override HinamoriCardTag HinamoriTags =>

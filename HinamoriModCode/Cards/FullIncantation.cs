@@ -10,10 +10,10 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：完全詠唱
-/// コスト：2EN
-/// 通常効果：詠唱2を得て、次の破道・縛道のダメージとブロックを1.5倍にする。
-/// 強化効果：倍率2倍。
+/// 完全詠唱
+/// コスト：2EN。
+/// 通常：詠唱2を得て、次の破道・縛道のダメージとブロックを1.5倍にする。
+/// 強化：倍率2倍。
 /// </summary>
 public class FullIncantationMomo : HinamoriModCard
 {

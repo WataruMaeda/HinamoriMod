@@ -4,6 +4,9 @@ using MegaCrit.Sts2.Core.Entities.Players;
 
 namespace HinamoriMod.HinamoriModCode.UI;
 
+/// <summary>
+/// 戦闘UIでプレイヤーの詠唱残量を表示する Godot コントロール。
+/// </summary>
 public partial class NChantCounter : Control
 {
     private Player? _player;

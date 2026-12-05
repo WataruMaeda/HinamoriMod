@@ -9,9 +9,7 @@ using System.Linq;
 namespace HinamoriMod.HinamoriModCode.Patches;
 
 /// <summary>
-/// Hinamori's only Ancient card, Itto Kaso, is also the Archaic Tooth
-/// transcendence result. Vanilla Dusty Tome excludes transcendence cards,
-/// so it otherwise finds no Ancient card for Hinamori.
+/// 薄汚れた本で本体の抽選が候補を得られなかった雛森に一刀火葬を設定する。古びた牙との候補の重複による除外を補う。
 /// </summary>
 internal static class HinamoriDustyTomeSupport
 {
@@ -40,8 +38,7 @@ internal static class HinamoriDustyTomeSupport
 }
 
 /// <summary>
-/// Initialize the normal Ancient event's Dusty Tome when its vanilla
-/// selection returned no eligible card.
+/// DustyTome.SetupForPlayer の完了後、雛森に有効な候補がない場合に一刀火葬を補う。
 /// </summary>
 [HarmonyPatch(typeof(DustyTome), nameof(DustyTome.SetupForPlayer))]
 public static class HinamoriDustyTomeSetupPatch
@@ -52,8 +49,7 @@ public static class HinamoriDustyTomeSetupPatch
 }
 
 /// <summary>
-/// Guard the obtain path too: bonus or other reward paths might obtain
-/// a tome without running SetupForPlayer first.
+/// DustyTome.AfterObtained の直前に、SetupForPlayer を経由しない取得経路でも雛森の候補を補う。
 /// </summary>
 [HarmonyPatch(typeof(DustyTome), nameof(DustyTome.AfterObtained))]
 public static class HinamoriDustyTomeObtainedPatch

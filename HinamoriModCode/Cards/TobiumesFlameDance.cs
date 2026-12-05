@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 偽りの真実：1ENで対象の火傷数と同量の火種を得て、カードを1枚引くアンコモンスキル。
-/// 強化後は2ドロー。火種獲得量は対象の火傷数に連動したまま変わらない。
+/// 偽りの真実
+/// コスト：1EN。
+/// 通常：対象の火傷と同量の火種を得て、カードを1枚引く。
+/// 強化：2枚引く。
 /// </summary>
 public class TobiumesFlameDanceMomo : HinamoriModCard
 {

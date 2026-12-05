@@ -14,8 +14,7 @@ using MegaCrit.Sts2.Core.Models;
 namespace HinamoriMod.HinamoriModCode.Patches;
 
 /// <summary>
-/// Grants one additional relic from the current Ancient's own relic options
-/// when an Ancient choice is made. The counter is saved on the lieutenant badge.
+/// AncientEventModel の選択肢生成後に追加報酬を登録する。選択時に同じエンシェントの候補から未所持レリックを抽選し、使用済み状態を保存する。ピア間で一致するよう候補順を固定し、プレイヤーの報酬RNGを使う。
 /// </summary>
 [HarmonyPatch]
 public static class AncientBonusRelicPatch

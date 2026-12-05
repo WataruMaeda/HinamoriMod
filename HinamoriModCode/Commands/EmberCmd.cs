@@ -12,8 +12,7 @@ using MegaCrit.Sts2.Core.Entities.Players;
 namespace HinamoriMod.HinamoriModCode.Commands;
 
 /// <summary>
-/// 火種の獲得を一元管理するコマンド。
-/// 火種を増やすだけでなく、戦闘中に飛梅が存在しない場合の生成も担当する。
+/// 火種の獲得、飛梅の生成、副隊長としてによる火傷付与を一元管理する。戦闘終了中や0以下の獲得量は処理しない。
 /// </summary>
 public static class EmberCmd
 {

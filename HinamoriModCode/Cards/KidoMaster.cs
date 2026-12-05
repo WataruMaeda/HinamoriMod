@@ -11,8 +11,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 戦線復帰
-/// 2EN、毎ターン開始時に詠唱を2獲得する。
-/// 強化後は3獲得する。
+/// コスト：2EN。
+/// 通常：毎ターン開始時に詠唱2を得る。
+/// 強化：詠唱3。
 /// </summary>
 public class KidoMasterMomo : HinamoriModCard
 {

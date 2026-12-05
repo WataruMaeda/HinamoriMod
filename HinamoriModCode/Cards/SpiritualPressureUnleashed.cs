@@ -9,7 +9,12 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
-/// <summary>さよなら：使用時に10ダメージ。毎ターンEN2・HP2回復。</summary>
+/// <summary>
+/// さよなら
+/// コスト：1EN。
+/// 通常：自分にブロック可能な10ダメージを与える。毎ターン開始時にEN2を得てHPを2回復する。エセリアル。
+/// 強化：エセリアルを取り除く。
+/// </summary>
 public class SpiritualPressureUnleashedMomo : HinamoriModCard
 {
     public override IEnumerable<CardKeyword> CanonicalKeywords =>

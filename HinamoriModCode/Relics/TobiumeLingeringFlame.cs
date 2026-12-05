@@ -9,6 +9,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
+/// <summary>
+/// 飛梅の残り火。所有者の手札を引く直前に、生存しているランダムな敵1体へ火傷1を付与する。後続のデバフ付与フックに選択コンテキストを渡す。
+/// </summary>
 public class TobiumeLingeringFlame : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Uncommon;

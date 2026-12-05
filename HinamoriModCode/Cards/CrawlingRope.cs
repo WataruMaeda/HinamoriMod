@@ -11,10 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：縛道の四・這縄
-/// コスト：1EN
-/// 通常効果：8ブロック、詠唱1獲得。
-/// 強化効果：10ブロック、詠唱2獲得。
+/// 縛道の四・這縄
+/// コスト：1EN。
+/// 通常：8ブロックと詠唱1を得る。
+/// 強化：10ブロック、詠唱2。
 /// </summary>
 public class CrawlingRopeMomo : HinamoriModCard
 {

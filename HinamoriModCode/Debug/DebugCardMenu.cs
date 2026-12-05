@@ -15,6 +15,9 @@ using MegaCrit.Sts2.Core.Nodes.Cards;
 
 namespace HinamoriMod.HinamoriModCode.Debug;
 
+/// <summary>
+/// 戦闘デバッグ用のカード選択メニュー。Godot UI で候補を表示して追加操作を受け付ける。
+/// </summary>
 public partial class DebugCardMenu : Control
 {
     private readonly Player _player;

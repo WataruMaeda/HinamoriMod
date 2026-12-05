@@ -7,7 +7,9 @@ using MegaCrit.Sts2.Core.Rooms;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
-/// <summary>炎の護符：戦闘開始時、敵全体に火傷3。</summary>
+/// <summary>
+/// 馬酔木。戦闘部屋に入ったとき、生存している敵全体に火傷3を付与する。
+/// </summary>
 public class FlameTalisman : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Common;

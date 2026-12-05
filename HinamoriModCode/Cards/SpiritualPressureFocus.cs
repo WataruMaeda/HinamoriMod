@@ -11,8 +11,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 安心感
-/// 通常：1EN、詠唱＋1、1ドロー
-/// 強化：1EN、詠唱＋1、2ドロー
+/// コスト：1EN。
+/// 通常：詠唱1を得て、カードを1枚引く。
+/// 強化：2枚引く。
 /// </summary>
 public class SpiritualPressureFocusMomo : HinamoriModCard
 {

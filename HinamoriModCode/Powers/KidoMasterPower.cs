@@ -8,12 +8,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 鬼道の達人
-/// 毎ターン開始時、詠唱をAmount分獲得する。
+/// 戦線復帰。所有者のエナジーリセット後、スタック数分の詠唱を得る。
 /// </summary>
 public class KidoMasterPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/KidoMasterPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/KidoMasterPower.png";
 

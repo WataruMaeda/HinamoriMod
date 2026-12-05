@@ -8,12 +8,10 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// さよなら：ターン開始時にスタックごとにEN2・HP2回復。
-/// ターン開始時フックの動作順は要ビルド・ゲーム内確認。
+/// さよなら。所有者のエナジーリセット後、1スタックにつきEN2を得てHPを2回復する。
 /// </summary>
 public class SpiritualPressureUnleashedPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/SpiritualPressureUnleashedPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/SpiritualPressureUnleashedPower.png";
 

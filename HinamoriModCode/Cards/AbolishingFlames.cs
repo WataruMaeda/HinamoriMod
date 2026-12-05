@@ -12,14 +12,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：破道の五十四・廃炎
-/// コスト：1EN＋詠唱3
-/// 通常効果：15ダメージ、火傷5。
-/// 強化効果：18ダメージ、火傷5。
+/// 破道の五十四・廃炎
+/// コスト：1EN＋詠唱3。
+/// 通常：15ダメージを与え、火傷5を付与する。
+/// 強化：18ダメージ。
 /// </summary>
 public class AbolishingFlamesMomo : HinamoriModCard
 {
-    // 詠唱コスト
     public override int ChantCost => 3;
 
     // カードのタグ

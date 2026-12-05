@@ -10,8 +10,10 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 飛梅の爆炎：敵全体に火傷2を付与するコモンスキル。
-/// 強化後は付与する火傷を3に増やす。エナジーコストは1のまま。
+/// 飛梅の爆炎
+/// コスト：1EN。
+/// 通常：敵全体に火傷2を付与する。
+/// 強化：火傷3。
 /// </summary>
 public class TobiumesSparkMomo : HinamoriModCard
 {

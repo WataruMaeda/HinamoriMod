@@ -7,7 +7,9 @@ using MegaCrit.Sts2.Core.Models;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
-/// <summary>残火の欠片：所持者が与えるすべての火傷付与量を1増加。</summary>
+/// <summary>
+/// 飛梅の刀身。所有者が火傷を付与する際、付与量を1増やす。
+/// </summary>
 public class LastEmberFragment : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Shop;

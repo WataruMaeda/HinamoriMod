@@ -13,15 +13,16 @@ using MegaCrit.Sts2.Core.Models;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 破道を引くとEN・詠唱消費なしで自動使用する。Amountが2以上なら縛道も対象。
-/// 黒棺は例外として全詠唱を消費する。
+/// 仲間の救援。破道を引いた直後に自動使用する。強化状態では縛道も対象になる。黒棺は詠唱を全消費し、吊星はカード1枚につき毎ターン1回だけ自動使用する。
 /// </summary>
 public class PinnacleOfHadoPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/PinnacleOfHadoPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/PinnacleOfHadoPower.png";
 
+    /// <summary>
+    /// 仲間の救援で進行中の自動使用と、そのターンに自動使用済みの吊星を追跡する。
+    /// </summary>
     private sealed class Data
     {
         public readonly HashSet<CardModel> AutoPlayingCards = new();

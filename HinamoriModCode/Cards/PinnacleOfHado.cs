@@ -7,8 +7,11 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 仲間の救援。強化後は縛道も自動使用する。
-/// ドロー時の自動使用処理はPinnacleOfHadoPowerで行う。
+/// 仲間の救援
+/// コスト：3EN＋詠唱3。
+/// 通常：破道を引くたび、コストを支払わず自動使用する。
+/// 強化：縛道も自動使用する。
+/// 特殊仕様：黒棺の全詠唱消費は適用される。吊星の自動使用はカード1枚につき毎ターン1回まで。
 /// </summary>
 public class PinnacleOfHadoMomo : HinamoriModCard
 {

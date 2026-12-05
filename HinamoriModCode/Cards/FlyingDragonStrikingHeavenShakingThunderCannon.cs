@@ -16,11 +16,11 @@ using System.Threading.Tasks;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：破道の九十一・千手皎天汰炮
-/// コスト：1EN＋詠唱2
-/// 通常効果：使用済み破道の回数分、5ダメージ。
-/// 強化効果：1ヒット7ダメージ。
-/// 特殊仕様：今回の使用は含めず、使用完了後は次回以降に計上する。攻撃回数には本体のX効果補正を適用し、リプレイでは初回の補正済み回数を再利用する。
+/// 破道の九十一・千手皎天汰炮
+/// コスト：1EN＋詠唱2。
+/// 通常：この戦闘で使用済みの破道の回数だけ、5ダメージを与える。
+/// 強化：1回あたり7ダメージ。
+/// 特殊仕様：今回の使用は攻撃後に加算する。攻撃回数に本体のX効果補正を適用し、リプレイでは初回の補正済み回数を再利用する。
 /// </summary>
 public class FlyingDragonStrikingHeavenShakingThunderCannonMomo
     : HinamoriModCard

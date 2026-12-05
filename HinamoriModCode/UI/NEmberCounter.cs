@@ -5,6 +5,9 @@ using MegaCrit.Sts2.Core.Entities.Players;
 
 namespace HinamoriMod.HinamoriModCode.UI;
 
+/// <summary>
+/// 戦闘UIでプレイヤーの火種残量を表示する Godot コントロール。
+/// </summary>
 public partial class NEmberCounter : Control
 {
     private Player? _player;

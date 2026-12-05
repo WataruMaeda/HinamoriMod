@@ -10,7 +10,9 @@ using MegaCrit.Sts2.Core.Models.CardPools;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
-/// <summary>藍染の手紙：毎ターン開始時に2ENを得て、本体の火傷カード1枚を手札に加える。</summary>
+/// <summary>
+/// 藍染の手紙。所有者のエナジーリセット後にEN2を得て、本体の状態異常カード「火傷」1枚を手札に加える。
+/// </summary>
 public class ForbiddenArtsPrice : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Shop;

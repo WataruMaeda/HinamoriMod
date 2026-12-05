@@ -8,12 +8,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 鬼道の真髄：鬼道を3回使用するごとにカードを引く。
-/// 使用回数はターンを跨いで保持し、戦闘ごとに新しいパワーで初期化する。
+/// 鬼道の鍛錬。破道・縛道を3回使うたび、スタック数分のカードを引く。回数はターンをまたいで保持する。
 /// </summary>
 public class EssenceOfKidoPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/EssenceOfKidoPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/EssenceOfKidoPower.png";
 

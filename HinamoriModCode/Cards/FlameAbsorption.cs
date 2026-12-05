@@ -8,8 +8,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 冬の花火：対象の火傷をすべて消費し、火傷3につきHPを1回復するレアスキル。
-/// 通常2EN、強化後1EN。使用後は廃棄せず、火傷3未満なら回復量は0。
+/// 冬の花火
+/// コスト：2EN。
+/// 通常：対象の火傷をすべて取り除き、取り除いた火傷3につきHPを1回復する。
+/// 強化：1EN。
 /// </summary>
 public class FlameAbsorptionMomo : HinamoriModCard
 {

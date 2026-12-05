@@ -12,11 +12,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「六杖光牢」
-/// 2EN＋詠唱1
-/// 敵1体に脱力2、12ブロック
-/// 次に使用するパワーカードのEN・詠唱コスト0
-/// 強化後：16ブロック
+/// 縛道の六十一・六杖光牢
+/// コスト：2EN＋詠唱1。
+/// 通常：敵1体に脱力2を付与し、12ブロックを得る。次のパワーカードのEN・詠唱コストを0にする。
+/// 強化：16ブロック。
 /// </summary>
 public class SixRodLightPrisonMomo : HinamoriModCard
 {

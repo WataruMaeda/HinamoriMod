@@ -7,8 +7,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 助けたい想い：アンコモン・1EN。
-/// 鬼道を使うたび3ブロックを獲得。強化後は天賦。
+/// 助けたい想い
+/// コスト：1EN。
+/// 通常：破道・縛道を使うたび、3ブロックを得る。
+/// 強化：天賦を追加する。
 /// </summary>
 public class SpiritualPressureControlMomo : HinamoriModCard
 {

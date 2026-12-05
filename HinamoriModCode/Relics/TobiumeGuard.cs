@@ -6,7 +6,7 @@ using MegaCrit.Sts2.Core.Rooms;
 namespace HinamoriMod.HinamoriModCode.Relics;
 
 /// <summary>
-/// 飛梅の鍔：戦闘開始時に火種を10獲得する。
+/// 飛梅の鍔。戦闘部屋に入ったときに火種10を得る。
 /// </summary>
 public class TobiumeGuard : HinamoriModRelic
 {

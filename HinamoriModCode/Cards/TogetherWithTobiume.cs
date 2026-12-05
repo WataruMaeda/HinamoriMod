@@ -9,8 +9,11 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 仕組まれた悲劇：毎ターン開始時に火種を獲得する。
-/// 通常5、強化後8。重複使用時は獲得量が加算される。
+/// 仕組まれた悲劇
+/// コスト：1EN。
+/// 通常：毎ターン開始時に火種5を得る。
+/// 強化：火種8。
+/// 特殊仕様：重複使用時は獲得量を加算する。
 /// </summary>
 public class TogetherWithTobiumeMomo : HinamoriModCard
 {

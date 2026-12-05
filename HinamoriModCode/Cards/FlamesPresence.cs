@@ -10,12 +10,12 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 哀しみの炎
-/// 通常：0EN、火種+5、廃棄
-/// 強化：0EN、火種+5、廃棄なし
+/// コスト：0EN。
+/// 通常：火種5を得る。廃棄。
+/// 強化：廃棄を取り除く。
 /// </summary>
 public class FlamesPresenceMomo : HinamoriModCard
 {
-    // 通常版は廃棄
     public override IEnumerable<CardKeyword> CanonicalKeywords =>
         [CardKeyword.Exhaust];
 

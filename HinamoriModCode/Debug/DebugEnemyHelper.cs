@@ -7,6 +7,9 @@ using MegaCrit.Sts2.Core.Entities.Players;
 namespace HinamoriMod.HinamoriModCode.Debug;
 
 // Debug-only fallback: inspect game-version-dependent HP members at runtime.
+/// <summary>
+/// 戦闘デバッグから敵を操作するための処理を提供する。
+/// </summary>
 internal static class DebugEnemyHelper
 {
     private const BindingFlags Flags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance;

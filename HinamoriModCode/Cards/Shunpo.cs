@@ -11,10 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// カード名：瞬歩
-/// コスト：1EN
-/// 通常効果：5ブロック。
-/// 強化効果：8ブロック。
+/// 瞬歩
+/// コスト：1EN。
+/// 通常：5ブロックを得る。
+/// 強化：8ブロック。
 /// </summary>
 public class ShunpoMomo : HinamoriModCard
 {
@@ -29,7 +29,6 @@ public class ShunpoMomo : HinamoriModCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new BlockVar(5m, ValueProp.Move)];
 
-    // コスト1、スキル、ベーシック、自分対象
     public ShunpoMomo() : base(
         1,
         CardType.Skill,
@@ -57,7 +56,6 @@ public class ShunpoMomo : HinamoriModCard
             cardPlay);
     }
 
-    // 強化後：5 → 8
     protected override void OnUpgrade()
     {
         DynamicVars.Block.UpgradeValueBy(3m);

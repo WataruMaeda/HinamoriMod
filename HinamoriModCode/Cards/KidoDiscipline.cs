@@ -8,9 +8,11 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 勇気ある一歩：2ENのアンコモンパワー。
-/// 戦闘中、鬼道の詠唱コストを1減らす（最低0）。
-/// 強化後は1EN。複数枚使用した場合は軽減量を加算する。
+/// 勇気ある一歩
+/// コスト：2EN。
+/// 通常：戦闘中の破道・縛道の詠唱コストを1減らす（最低0）。
+/// 強化：1EN。
+/// 特殊仕様：複数枚使用した場合は軽減量を加算する。
 /// </summary>
 public class KidoDisciplineMomo : HinamoriModCard
 {
