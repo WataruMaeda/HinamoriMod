@@ -133,7 +133,7 @@
   "HINAMORIMOD-TENTEIKURA_MOMO.title": "Tenteikura",
   "HINAMORIMOD-TENTEIKURA_MOMO.description": "At the start of each turn, create a random Power card. It costs 0 this turn.{IfUpgraded:show: The generated card is upgraded.|}",
   "HINAMORIMOD-ITTO_KASO_MOMO.title": "Ittō Kasō",
-  "HINAMORIMOD-ITTO_KASO_MOMO.description": "Deal {Damage:diff()} damage to ALL enemies.\nApply {Burn:diff()} [gold]Burn[/gold] to ALL enemies.\nGain {Ember:diff()} [gold]Ember[/gold].\nLose {SelfHpLoss} HP."
+  "HINAMORIMOD-ITTO_KASO_MOMO.description": "Deal {Damage:diff()} damage to ALL enemies.\nApply {Burn:diff()} [gold]Burn[/gold] to ALL enemies.\nGain {Ember:diff()} [gold]Ember[/gold].\nTake {SelfHpLoss} damage (can be blocked)."
 ,
   "HINAMORIMOD-RESOLUTE_ACTION_MOMO.title": "Resolute Action",
   "HINAMORIMOD-RESOLUTE_ACTION_MOMO.selectionScreenPrompt": "Choose a card to add to your hand.",
