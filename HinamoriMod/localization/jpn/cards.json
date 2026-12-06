@@ -33,7 +33,7 @@
   "HINAMORIMOD-SENJU_KOTEN_TAIHO_MOMO.title": "破道の九十一・千手皎天汰炮",
   "HINAMORIMOD-SENJU_KOTEN_TAIHO_MOMO.description": "この戦闘で使用した[gold]破道[/gold]の回数分、{Damage:diff()}ダメージを与える。\n（攻撃回数は{CalculatedHits:diff()}回）",
   "HINAMORIMOD-ITTO_KASO_MOMO.title": "破道の九十六・一刀火葬",
-  "HINAMORIMOD-ITTO_KASO_MOMO.description": "敵全体に{Damage:diff()}ダメージを与える。\n敵全体に[gold]火傷[/gold]{Burn:diff()}を付与する。\n[gold]火種[/gold]{Forge:diff()}を得る。\nHPを{SelfHpLoss}失う。",
+  "HINAMORIMOD-ITTO_KASO_MOMO.description": "敵全体に{Damage:diff()}ダメージを与える。\n敵全体に[gold]火傷[/gold]{Burn:diff()}を付与する。\n[gold]火種[/gold]{Forge:diff()}を得る。\n自分に{SelfHpLoss}ダメージを与える（ブロック可能）。",
   "HINAMORIMOD-BLACK_COFFIN_MOMO.title": "破道の九十・黒棺",
   "HINAMORIMOD-BLACK_COFFIN_MOMO.description": "所持している[gold]詠唱[/gold]をすべて消費する。\n消費した詠唱1につき{Damage:diff()}ダメージを与える。",
   "HINAMORIMOD-RESTRAIN_MOMO.title": "縛道の一・塞",
