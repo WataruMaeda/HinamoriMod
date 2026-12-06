@@ -64,13 +64,9 @@ public static class AncientBonusRelicPatch
         if (selectedOption.Relic != null)
             ownedIds.Add(selectedOption.Relic.Id);
 
-        // Dusty Tome normally excludes Archaic Tooth's transcendence cards.
-        // Hinamori's only Ancient card is Itto Kaso, so the shared fallback
-        // allows her tome to grant it. Keep vanilla restrictions for others.
-        // Check eligibility without consuming reward RNG or mutating event options.
+        // 本体と同じ条件で昇華先を除外する。
         bool CanGrant(RelicModel relic) =>
             relic is not DustyTome ||
-            HinamoriDustyTomeSupport.CanUseIttoKaso(player) ||
             player.Character.CardPool.GetUnlockedCards(
                 player.UnlockState, player.RunState.CardMultiplayerConstraint)
                 .Any(c => c.Rarity == CardRarity.Ancient &&
