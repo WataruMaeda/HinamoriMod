@@ -14,7 +14,7 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 /// <summary>
 /// 破道の九十六・一刀火葬
 /// コスト：0EN＋詠唱2。
-/// 通常：敵全体に20ダメージと火傷5を与え、火種10を得て、HPを5失う。
+/// 通常：敵全体に20ダメージと火傷5を与え、火種10を得て、自分にブロック可能な5ダメージを与える。
 /// 強化：25ダメージ。
 /// </summary>
 public class IttoKasoMomo : HinamoriModCard
@@ -67,12 +67,12 @@ public class IttoKasoMomo : HinamoriModCard
 
         await EmberCmd.GainEmber(DynamicVars.Forge.IntValue, Owner);
 
-        // ブロックを無視してHPを直接失う（非攻撃ダメージ）。
+        // ブロック可能な非攻撃ダメージ。
         await CreatureCmd.Damage(
             choiceContext,
             Owner.Creature,
             DynamicVars["SelfHpLoss"].IntValue,
-            ValueProp.Unblockable | ValueProp.Unpowered,
+            ValueProp.Unpowered,
             null,
             null);
     }
