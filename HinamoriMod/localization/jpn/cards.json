@@ -137,5 +137,7 @@
   "HINAMORIMOD-TENTEIKURA_MOMO.description": "毎ターン開始時、ランダムなパワーカードを1枚生成する。このターン、それはコストを支払わずにプレイできる。{IfUpgraded:show:\n生成するカードはアップグレード済み。|}",
   "HINAMORIMOD-RESOLUTE_ACTION_MOMO.title": "決意の行動",
   "HINAMORIMOD-RESOLUTE_ACTION_MOMO.selectionScreenPrompt": "手札に加えるカードを1枚選択してください。",
-  "HINAMORIMOD-RESOLUTE_ACTION_MOMO.description": "山札{IfUpgraded:show:と捨て札|}からカードを1枚{IfUpgraded:show:ずつ|}選び、手札に加える。\n手札のカードを1枚選び、[gold]廃棄[/gold]する。"
+  "HINAMORIMOD-RESOLUTE_ACTION_MOMO.description": "山札{IfUpgraded:show:と捨て札|}からカードを1枚{IfUpgraded:show:ずつ|}選び、手札に加える。\n手札のカードを1枚選び、[gold]廃棄[/gold]する。",
+  "HINAMORIMOD-BEYOND_THE_PAIN_MOMO.title": "痛みを越えて",
+  "HINAMORIMOD-BEYOND_THE_PAIN_MOMO.description": "最大HPを{MaxHpGain}増やす。\n自分に{SelfDamage}ダメージを与える（ブロック可能）。"
 }
