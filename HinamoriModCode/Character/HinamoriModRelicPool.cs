@@ -4,6 +4,9 @@ using Godot;
 
 namespace HinamoriMod.HinamoriModCode.Character;
 
+/// <summary>
+/// 雛森専用レリックを登録するプール。レリックプールの表示色を指定する。
+/// </summary>
 public class HinamoriModRelicPool : CustomRelicPoolModel
 {
     public override Color LabOutlineColor => HinamoriMod.Color;

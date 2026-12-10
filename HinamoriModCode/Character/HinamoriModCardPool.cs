@@ -4,6 +4,9 @@ using Godot;
 
 namespace HinamoriMod.HinamoriModCode.Character;
 
+/// <summary>
+/// 雛森専用カードを登録するプール。カード枠の素材と色を指定する。
+/// </summary>
 public class HinamoriModCardPool : CustomCardPoolModel
 {
     public override string Title => HinamoriMod.CharacterId; //This is not a display name.

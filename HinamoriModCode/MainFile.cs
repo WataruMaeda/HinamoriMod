@@ -5,7 +5,9 @@ using MegaCrit.Sts2.Core.Modding;
 
 namespace HinamoriMod.HinamoriModCode;
 
-//You're recommended but not required to keep all your code in this package and all your assets in the HinamoriMod folder.
+/// <summary>
+/// MOD初期化の入口。Initialize で Harmony パッチをアセンブリから登録する。
+/// </summary>
 [ModInitializer(nameof(Initialize))]
 public partial class MainFile : Node
 {
@@ -18,8 +20,6 @@ public partial class MainFile : Node
     {
         var assembly = Assembly.GetExecutingAssembly();
 
-        //If you want to use scripts defined in your mod for Godot scenes, uncomment the following line.
-        //Godot.Bridge.ScriptManagerBridge.LookupScriptsInAssembly(assembly);
      
         Harmony harmony = new(ModId);
 

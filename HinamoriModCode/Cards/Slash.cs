@@ -12,7 +12,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 斬撃
-/// 1コスト 6ダメージ
+/// コスト：1EN。
+/// 通常：6ダメージを与える。
+/// 強化：9ダメージ。
 /// </summary>
 public class SlashMomo : HinamoriModCard
 {
@@ -20,11 +22,9 @@ public class SlashMomo : HinamoriModCard
     protected override HashSet<CardTag> CanonicalTags =>
         new() { CardTag.Strike };
 
-    // 基本ダメージ：6
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(6m, ValueProp.Move)];
 
-    // コスト1、アタック、ベーシック、敵1体
     public SlashMomo() : base(
         1,
         CardType.Attack,
@@ -38,8 +38,10 @@ public class SlashMomo : HinamoriModCard
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
+        // 敵1体への攻撃なので、対象未指定のまま攻撃しない。
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
 
+        // FromCardでカード由来のダメージ補正を適用し、選択した敵を攻撃する。
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
@@ -47,7 +49,6 @@ public class SlashMomo : HinamoriModCard
             .Execute(choiceContext);
     }
 
-    // 強化後：6 → 9
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(3m);

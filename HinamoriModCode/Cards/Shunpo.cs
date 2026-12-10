@@ -1,6 +1,7 @@
 ﻿
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using HinamoriMod.HinamoriModCode.Character;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -11,7 +12,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 瞬歩
-/// 1コスト 5ブロック
+/// コスト：1EN。
+/// 通常：5ブロックを得る。
+/// 強化：8ブロック。
 /// </summary>
 public class ShunpoMomo : HinamoriModCard
 {
@@ -26,7 +29,6 @@ public class ShunpoMomo : HinamoriModCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new BlockVar(5m, ValueProp.Move)];
 
-    // コスト1、スキル、ベーシック、自分対象
     public ShunpoMomo() : base(
         1,
         CardType.Skill,
@@ -40,13 +42,20 @@ public class ShunpoMomo : HinamoriModCard
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
+        await CreatureCmd.TriggerAnim(
+            Owner.Creature,
+            "Block",
+            0.5f);
+
+        // Owner.Creature（雛森本人）にBlockVarのブロックを付与する。
+        // cardPlayを渡してカード使用によるブロック獲得として扱う。
         await CreatureCmd.GainBlock(
             Owner.Creature,
             DynamicVars.Block,
+
             cardPlay);
     }
 
-    // 強化後：5 → 8
     protected override void OnUpgrade()
     {
         DynamicVars.Block.UpgradeValueBy(3m);

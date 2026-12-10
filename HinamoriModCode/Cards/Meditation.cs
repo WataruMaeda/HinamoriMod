@@ -9,10 +9,14 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 
+/// 精神統一
+/// コスト：1EN。
+/// 通常：詠唱2を得る。
+/// 強化：詠唱3。
 /// </summary>
 public class MeditationMomo : HinamoriModCard
 {
+    // カード説明文と詠唱獲得処理で共通して使う数値。
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DynamicVar("Chant", 2)];
 
@@ -25,6 +29,10 @@ public class MeditationMomo : HinamoriModCard
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
+        // 精神統一では祈りモーションを一度再生する。
+        await CreatureCmd.TriggerAnim(Owner.Creature, "Prayer", 0f);
+
+        // 自分自身に詠唱パワーを付与する。現在の獲得量はDynamicVarsから取得する。
         await PowerCmd.Apply<ChantPower>(
             choiceContext,
             Owner.Creature,
@@ -36,6 +44,7 @@ public class MeditationMomo : HinamoriModCard
 
     protected override void OnUpgrade()
     {
+        // 強化時は詠唱の獲得量を2→3に変更する。
         DynamicVars["Chant"].UpgradeValueBy(1m);
     }
 }

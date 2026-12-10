@@ -10,12 +10,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 破道「闐嵐」
-/// 敵全体にダメージを与え、カードを2枚引く。
+/// 破道の五十八・闐嵐
+/// コスト：2EN＋詠唱2。
+/// 通常：敵全体に15ダメージを与え、カードを2枚引く。
+/// 強化：19ダメージ。
 /// </summary>
 public class RagingStormMomo : HinamoriModCard
 {
-    // 詠唱コスト
     public override int ChantCost => 2;
 
     // 破道・鬼道
@@ -49,6 +50,7 @@ public class RagingStormMomo : HinamoriModCard
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this, cardPlay)
             .TargetingAllOpponents(CombatState)
+            .WithAttackerAnim("Cast", 0.5f)
             .WithHitFx("vfx/vfx_giant_horizontal_slash")
             .Execute(choiceContext);
 

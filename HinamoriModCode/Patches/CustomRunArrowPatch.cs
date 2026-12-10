@@ -8,7 +8,9 @@ using MegaCrit.Sts2.Core.Nodes.Screens.CustomRun;
 
 namespace HinamoriMod.HinamoriModCode.Patches;
 
-// Keep the existing CustomRunCharacterPatch and CustomRunScrollPatch.
+/// <summary>
+/// NCustomRunScreen.OnSubmenuOpened の完了後、カスタムランのサブメニューで矢印の状態を補正する。
+/// </summary>
 [HarmonyPatch(typeof(NCustomRunScreen), "OnSubmenuOpened")]
 public static class CustomRunArrowPatch
 {

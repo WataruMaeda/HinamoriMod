@@ -4,6 +4,9 @@ using Godot;
 
 namespace HinamoriMod.HinamoriModCode.Character;
 
+/// <summary>
+/// 雛森専用ポーションを登録するプール。ポーションプールの表示色を指定する。
+/// </summary>
 public class HinamoriModPotionPool : CustomPotionPoolModel
 {
     public override Color LabOutlineColor => HinamoriMod.Color;

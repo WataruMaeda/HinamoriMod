@@ -12,11 +12,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 廃炎
+/// 破道の五十四・廃炎
+/// コスト：1EN＋詠唱3。
+/// 通常：15ダメージを与え、火傷5を付与する。
+/// 強化：18ダメージ。
 /// </summary>
 public class AbolishingFlamesMomo : HinamoriModCard
 {
-    // 詠唱コスト
     public override int ChantCost => 3;
 
     // カードのタグ
@@ -52,6 +54,7 @@ public class AbolishingFlamesMomo : HinamoriModCard
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
+            .WithAttackerAnim("Cast", 0.5f)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
 
