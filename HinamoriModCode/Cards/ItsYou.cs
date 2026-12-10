@@ -9,8 +9,10 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// お前か！！：筋力を獲得し、カードを1枚引く。廃棄しない。
-/// 通常：1EN、筋力+1、1ドロー。強化：筋力+2、1ドロー。
+/// お前か！！
+/// コスト：1EN。
+/// 通常：筋力1を得て、カードを1枚引く。
+/// 強化：0EN。
 /// </summary>
 public class ItsYouMomo : HinamoriModCard
 {
@@ -44,6 +46,6 @@ public class ItsYouMomo : HinamoriModCard
 
     protected override void OnUpgrade()
     {
-        DynamicVars["StrengthPower"].UpgradeValueBy(1m);
+        EnergyCost.UpgradeBy(-1);
     }
 }

@@ -11,13 +11,16 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// ‰©‰Î‘M
+/// 破道の三十二・黄火閃
+/// コスト：1EN＋詠唱1。
+/// 通常：8ダメージを与え、次の破道のEN・詠唱コストを各1減らす。
+/// 強化：11ダメージ。
 /// </summary>
 public class YellowFireFlashMomo : HinamoriModCard
 {
     public override int ChantCost => 1;
 
-    // ƒJ[ƒh‚Ìƒ^ƒO
+    // カードのタグ
     public override HinamoriCardTag HinamoriTags =>
         HinamoriCardTag.Hado | HinamoriCardTag.Kido;
 

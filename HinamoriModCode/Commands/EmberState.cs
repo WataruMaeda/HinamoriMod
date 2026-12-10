@@ -7,8 +7,14 @@ using System.Runtime.CompilerServices;
 
 namespace HinamoriMod.HinamoriModCode.Commands;
 
+/// <summary>
+/// 戦闘状態とプレイヤーごとに火種を保持する。残量変更時は所有者の飛梅のカード表示を同期する。
+/// </summary>
 public static class EmberState
 {
+    /// <summary>
+    /// 同じ戦闘内でプレイヤーごとの火種残量を保持する。
+    /// </summary>
     private sealed class CombatEmber
     {
         public Dictionary<Player, decimal> Amounts { get; } = new();

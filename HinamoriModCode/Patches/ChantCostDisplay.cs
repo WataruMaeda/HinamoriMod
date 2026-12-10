@@ -6,6 +6,9 @@ using MegaCrit.Sts2.Core.Nodes.Cards;
 
 namespace HinamoriMod.HinamoriModCode.UI;
 
+/// <summary>
+/// カード表示に詠唱アイコンと実効コストを描画する Godot コントロール。
+/// </summary>
 public partial class ChantCostDisplay : ResourceCostDisplay
 {
     private NCard? _card;

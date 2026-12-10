@@ -8,7 +8,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace HinamoriMod.HinamoriModCode.Powers;
 
-/// <summary>鬼道の結晶：使用ターン中、全ての鬼道の詠唱コストを0にする。</summary>
+/// <summary>
+/// 鬼道の結晶。戦闘中に使用すると破道・縛道の詠唱コストを0にし、所有者側のターン終了時に解除する。
+/// </summary>
 public class PotionFreeKidoChantPower : HinamoriModPower
 {
     public override PowerType Type => PowerType.Buff;

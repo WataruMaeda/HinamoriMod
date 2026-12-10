@@ -10,9 +10,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「赤煙遁」
-/// 1EN、8ブロック、1ドロー
-/// 強化後：11ブロック、1ドロー
+/// 縛道の二十一・赤煙遁
+/// コスト：1EN。
+/// 通常：8ブロックを得て、カードを1枚引く。
+/// 強化：11ブロック。
 /// </summary>
 public class RedSmokeEscapeMomo : HinamoriModCard
 {

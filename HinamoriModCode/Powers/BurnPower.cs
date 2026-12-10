@@ -14,10 +14,7 @@ using System.Threading.Tasks;
 namespace HinamoriMod.HinamoriModCode.Powers;
 
 /// <summary>
-/// 火傷
-/// ・攻撃ダメージを25%減少
-/// ・ターン開始時に火傷の数値と同じダメージ
-/// ・火傷の所有者のターン終了時に火傷を1減少
+/// 火傷。攻撃ダメージを25%軽減する。対象のターン開始時にスタック数分のHPダメージを与え、ターン終了時に1減らす。攻撃ダメージ軽減は脱力と乗算する。
 /// </summary>
 public class BurnPower : HinamoriModPower
 {

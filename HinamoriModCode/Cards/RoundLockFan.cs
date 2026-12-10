@@ -10,13 +10,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「円閘扇」
-/// 1EN＋詠唱2、18ブロック
-/// 強化後：24ブロック
+/// 縛道の三十九・円閘扇
+/// コスト：2EN＋詠唱1。
+/// 通常：18ブロックを得る。
+/// 強化：24ブロック。
 /// </summary>
 public class RoundLockFanMomo : HinamoriModCard
 {
-    // 詠唱コスト
     public override int ChantCost => 1;
 
     // 鬼道タグ

@@ -4,6 +4,10 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using Godot;
+using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Models.Relics;
+using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Models;
@@ -11,6 +15,9 @@ using MegaCrit.Sts2.Core.Nodes.Cards;
 
 namespace HinamoriMod.HinamoriModCode.Debug;
 
+/// <summary>
+/// 戦闘デバッグ用のカード選択メニュー。Godot UI で候補を表示して追加操作を受け付ける。
+/// </summary>
 public partial class DebugCardMenu : Control
 {
     private readonly Player _player;
@@ -140,17 +147,114 @@ public partial class DebugCardMenu : Control
 
         root.AddChild(tabs);
 
-        BuildCardsTab(tabs);
-        BuildEffectsTab(tabs);
-        BuildResourcesTab(tabs);
-        BuildEnemiesTab(tabs);
+        bool combat = CombatManager.Instance.IsInProgress;
+        if (combat)
+        {
+            BuildCardsTab(tabs);
+            BuildEffectsTab(tabs);
+            BuildResourcesTab(tabs);
+            BuildEnemiesTab(tabs);
+        }
+        BuildRelicsTab(tabs);
 
         _status = new Label { Text = "準備完了" };
         root.AddChild(_status);
 
-        RefreshCards();
-        RefreshHandCards();
-        UpdateResourceStatus();
+        if (combat)
+        {
+            RefreshCards();
+            RefreshHandCards();
+            UpdateResourceStatus();
+        }
+    }
+
+    private void BuildRelicsTab(TabContainer tabs)
+    {
+        var tab = new VBoxContainer { Name = "レリック管理" };
+        tabs.AddChild(tab);
+        if (!RunManager.Instance.IsSingleplayerOrFakeMultiplayer)
+        {
+            tab.AddChild(new Label { Text = "同期ずれ防止のためソロ専用です。" });
+            return;
+        }
+        var search = new LineEdit { PlaceholderText = "レリック名・IDで検索" };
+        tab.AddChild(search);
+        var ownedOnly = new CheckBox { Text = "所持中のみ表示" };
+        tab.AddChild(ownedOnly);
+        var scroll = new ScrollContainer
+        {
+            CustomMinimumSize = new Vector2(620, 380),
+            SizeFlagsVertical = SizeFlags.ExpandFill
+        };
+        tab.AddChild(scroll);
+        var list = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill };
+        scroll.AddChild(list);
+        void Refresh()
+        {
+            foreach (var child in list.GetChildren())
+            {
+                list.RemoveChild(child);
+                child.QueueFree();
+            }
+            var owned = _player.Relics.ToList();
+            var models = ModelDb.AllRelics.Concat(ModelDb.All.OfType<RelicModel>()
+                .Where(r => r.GetType().Assembly == typeof(DebugCardMenu).Assembly))
+                .Concat(owned).DistinctBy(r => r.Id).OrderBy(r => r.Id.Entry);
+            foreach (var model in models)
+            {
+                var held = owned.FirstOrDefault(r => r.Id == model.Id);
+                if (ownedOnly.ButtonPressed && held == null) continue;
+                string name;
+                try { name = model.Title.GetFormattedText() ?? model.Id.Entry; } catch { name = model.Id.Entry; }
+                if (!name.Contains(search.Text, StringComparison.OrdinalIgnoreCase) &&
+                    !model.Id.Entry.Contains(search.Text, StringComparison.OrdinalIgnoreCase)) continue;
+                var row = new HBoxContainer();
+                list.AddChild(row);
+                row.AddChild(new Label { Text = name, SizeFlagsHorizontal = SizeFlags.ExpandFill });
+                var button = new Button { Text = held == null ? "追加" : "削除" };
+                row.AddChild(button);
+                button.Pressed += async () =>
+                {
+                    if (_busy || RunManager.Instance.IsChangingRooms || RunManager.Instance.HasRunEnded) return;
+                    _busy = true;
+                    try
+                    {
+                        if (held != null)
+                            await RelicCmd.Remove(held);
+                        else
+                        {
+                            var relic = model.ToMutable();
+                            if (relic is DustyTome tome)
+                            {
+                                tome.SetupForPlayer(_player);
+                                if (tome.AncientCard == null) throw new InvalidOperationException("対象カードなし");
+                            }
+                            if (relic is ArchaicTooth tooth && !tooth.SetupForPlayer(_player))
+                                throw new InvalidOperationException("変化対象カードなし");
+                            await RelicCmd.Obtain(relic, _player);
+                        }
+                        if (GodotObject.IsInstanceValid(this) && !IsQueuedForDeletion())
+                        {
+                            _status.Text = name + (held == null ? " を追加しました" : " を削除しました");
+                            Refresh();
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        GD.PushError($"[Hinamori Debug] レリック操作失敗: {ex}");
+                        if (GodotObject.IsInstanceValid(this) && !IsQueuedForDeletion())
+                        {
+                            _status.Text = ex.GetBaseException().Message;
+                            Refresh();
+                        }
+                    }
+                    finally { _busy = false; }
+                };
+            }
+        }
+        search.TextChanged += _ => Refresh();
+        ownedOnly.Toggled += _ => Refresh();
+        Refresh();
     }
 
     private void BuildCardsTab(TabContainer tabs)

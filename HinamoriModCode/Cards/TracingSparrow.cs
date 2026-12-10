@@ -12,12 +12,10 @@ using System.Threading.Tasks;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「掴趾追雀」
-/// 2EN＋詠唱2
-/// 雛森専用カード3枚から1枚を選び、手札に加える。
-/// 生成カードはこのターンのみEN・詠唱コスト0。
-/// 生成カードに戦闘中持続するリプレイ2を付与する。
-/// 強化後：リプレイ3。
+/// 縛道の五十八・掴趾追雀
+/// コスト：2EN＋詠唱2。
+/// 通常：雛森専用カードの候補から1枚を手札に生成し、このターンのコストを無料にする。生成カードに戦闘中持続するリプレイ2を付与する。
+/// 強化：リプレイ3。
 /// </summary>
 public class TracingSparrowMomo : HinamoriModCard
 {

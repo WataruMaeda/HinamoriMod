@@ -35,7 +35,7 @@ BLEACHの雛森桃をモチーフにした **Slay the Spire 2** 用MODの開発�
 
 ## ブランチについて
 
-本書作成時の継続開発ブランチは `feature/ongoing-fixes` です。基準版 `Ver.1.0.0` を変更・マージする際は、必ずユーザーの明示的な指示を確認してください。
+現在の継続開発ブランチは `fix/incantation-abandonment-upgrade-cost` です。基準版 `Ver.1.0.0` を変更・マージする際は、必ずユーザーの明示的な指示を確認してください。
 
 ## 注意
 

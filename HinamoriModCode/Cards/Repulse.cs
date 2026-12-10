@@ -11,10 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「斥」
-/// 1EN、5ブロック
-/// このターン、ブロックで防いだ攻撃ダメージを攻撃者に反射する。
-/// 強化後：8ブロック
+/// 縛道の八・斥
+/// コスト：1EN。
+/// 通常：5ブロックを得る。このターン、ブロックで防いだ攻撃ダメージを攻撃者に反射する。
+/// 強化：8ブロック。
 /// </summary>
 public class RepulseMomo : HinamoriModCard
 {

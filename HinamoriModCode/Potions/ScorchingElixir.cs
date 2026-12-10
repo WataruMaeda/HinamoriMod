@@ -13,9 +13,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace HinamoriMod.HinamoriModCode.Potions;
 
-/// <summary>灼熱の霊薬。画像・ビルド・ゲーム内動作は要検証。</summary>
-[Pool(typeof(HinamoriModPotionPool))]
-public class ScorchingElixir : CustomPotionModel
+/// <summary>
+/// 灼熱の霊薬。戦闘中に使用し、選んだ敵1体に火傷10を付与する。
+/// </summary>
+public class ScorchingElixir : HinamoriModPotion
 {
     public const int PrimaryAmount = 10;
     public override PotionRarity Rarity => PotionRarity.Uncommon;

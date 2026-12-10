@@ -7,8 +7,7 @@ using MegaCrit.Sts2.Core.Models.Relics;
 namespace HinamoriMod.HinamoriModCode.Patches;
 
 /// <summary>
-/// Extend the vanilla transcendence mapping without replacing its existing entries.
-/// The getter creates a new dictionary each time, so extend each returned dictionary.
+/// ArchaicTooth.TranscendenceUpgrades の取得時に雛森の昇華候補を補正する。
 /// </summary>
 [HarmonyPatch(typeof(ArchaicTooth), "get_TranscendenceUpgrades")]
 public static class HinamoriArchaicToothPatch
@@ -16,6 +15,6 @@ public static class HinamoriArchaicToothPatch
     [HarmonyPostfix]
     private static void AddHinamoriUpgrade(Dictionary<ModelId, CardModel> __result)
     {
-        __result[ModelDb.Card<RedFrameCannonMomo>().Id] = ModelDb.Card<IttoKasoMomo>();
+        __result[ModelDb.Card<RedFlameCannonMomo>().Id] = ModelDb.Card<IttoKasoMomo>();
     }
 }

@@ -6,6 +6,9 @@ using HinamoriMod.HinamoriModCode.Extensions;
 
 namespace HinamoriMod.HinamoriModCode.Potions;
 
+/// <summary>
+/// 雛森専用ポーションの基底クラス。モデルIDから通常画像と outline フォルダ内のアウトライン画像を解決する。
+/// </summary>
 [Pool(typeof(HinamoriModPotionPool))]
 public abstract class HinamoriModPotion : CustomPotionModel
 {

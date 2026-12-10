@@ -15,6 +15,9 @@ using HinamoriCharacter =
 
 namespace HinamoriMod.HinamoriModCode.Patches;
 
+/// <summary>
+/// NCustomRunScreen.InitCharacterButtons の完了後、重複を避けて雛森の選択ボタンを追加し、フォーカスの移動先を設定する。
+/// </summary>
 [HarmonyPatch]
 public static class CustomRunCharacterPatch
 {

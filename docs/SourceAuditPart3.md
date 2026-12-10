@@ -9,9 +9,9 @@
 | [`Shunpo.cs`](../HinamoriModCode/Cards/Shunpo.cs) | ShunpoMomo | `CreatureCmd.GainBlock`、`DynamicVars.Block.UpgradeValueBy` | 10 |
 | [`SixRodLightPrison.cs`](../HinamoriModCode/Cards/SixRodLightPrison.cs) | SixRodLightPrisonMomo | `CreatureCmd.GainBlock`、`DynamicVars.Block.UpgradeValueBy`、`PowerCmd.Apply<FreeChantPowerCardPower>`、`PowerCmd.Apply<WeakPower>` | 10 |
 | [`Slash.cs`](../HinamoriModCode/Cards/Slash.cs) | SlashMomo | `ArgumentNullException.ThrowIfNull`、`DamageCmd.Attack`、`DynamicVars.Damage.UpgradeValueBy` | 9 |
-| [`SpiritualEnergyConversion.cs`](../HinamoriModCode/Cards/SpiritualEnergyConversion.cs) | SpiritualEnergyConversionMomo | `DynamicVars.Energy.UpgradeValueBy`、`PlayerCmd.GainEnergy` | 11 |
-| [`SpiritualPressureFocus.cs`](../HinamoriModCode/Cards/SpiritualPressureFocus.cs) | SpiritualPressureFocusMomo | `CardPileCmd.Draw`、`DynamicVars.Cards.UpgradeValueBy`、`PowerCmd.Apply<ChantPower>` | 11 |
-| [`SpiritualPressureRelease.cs`](../HinamoriModCode/Cards/SpiritualPressureRelease.cs) | SpiritualPressureReleaseMomo | `CardCmd.Exhaust`、`CardSelectCmd.FromHand`、`PileType.Hand.GetPile`、`PowerCmd.Apply<ChantPower>` | 16 |
+| [`InnerConflict.cs`](../HinamoriModCode/Cards/InnerConflict.cs) | InnerConflictMomo | `DynamicVars.Energy.UpgradeValueBy`、`PlayerCmd.GainEnergy` | 11 |
+| [`Reassurance.cs`](../HinamoriModCode/Cards/Reassurance.cs) | ReassuranceMomo | `CardPileCmd.Draw`、`DynamicVars.Cards.UpgradeValueBy`、`PowerCmd.Apply<ChantPower>` | 11 |
+| [`Lie.cs`](../HinamoriModCode/Cards/Lie.cs) | LieMomo | `CardCmd.Exhaust`、`CardSelectCmd.FromHand`、`PileType.Hand.GetPile`、`PowerCmd.Apply<ChantPower>` | 16 |
 | [`SplittingVoid.cs`](../HinamoriModCode/Cards/SplittingVoid.cs) | SplittingVoidMomo | `PowerCmd.Apply<BufferPower>` | 7 |
 | [`Thrust.cs`](../HinamoriModCode/Cards/Thrust.cs) | ThrustMomo | `ArgumentNullException.ThrowIfNull`、`DamageCmd.Attack`、`DynamicVars.Damage.UpgradeValueBy` | 5 |
 | [`ThunderRoarCannon.cs`](../HinamoriModCode/Cards/ThunderRoarCannon.cs) | ThunderRoarCannonMomo | `ArgumentNullException.ThrowIfNull`、`DamageCmd.Attack`、`DynamicVars.Damage.UpgradeValueBy` | 9 |

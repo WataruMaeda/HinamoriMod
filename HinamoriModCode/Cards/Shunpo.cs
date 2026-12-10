@@ -12,7 +12,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 瞬歩
-/// 1コスト 5ブロック
+/// コスト：1EN。
+/// 通常：5ブロックを得る。
+/// 強化：8ブロック。
 /// </summary>
 public class ShunpoMomo : HinamoriModCard
 {
@@ -27,7 +29,6 @@ public class ShunpoMomo : HinamoriModCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new BlockVar(5m, ValueProp.Move)];
 
-    // コスト1、スキル、ベーシック、自分対象
     public ShunpoMomo() : base(
         1,
         CardType.Skill,
@@ -55,7 +56,6 @@ public class ShunpoMomo : HinamoriModCard
             cardPlay);
     }
 
-    // 強化後：5 → 8
     protected override void OnUpgrade()
     {
         DynamicVars.Block.UpgradeValueBy(3m);

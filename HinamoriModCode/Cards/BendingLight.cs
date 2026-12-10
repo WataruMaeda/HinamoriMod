@@ -10,13 +10,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「曲光」
-/// 0EN＋詠唱1、8ブロック
-/// 強化後：11ブロック
+/// 縛道の二十六・曲光
+/// コスト：0EN＋詠唱1。
+/// 通常：8ブロックを得る。
+/// 強化：11ブロック。
 /// </summary>
 public class BendingLightMomo : HinamoriModCard
 {
-    // 詠唱コスト
     public override int ChantCost => 1;
 
     // 鬼道タグ

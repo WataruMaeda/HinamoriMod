@@ -11,6 +11,9 @@ using MegaCrit.Sts2.Core.Entities.Players;
 
 namespace HinamoriMod.HinamoriModCode.Debug;
 
+/// <summary>
+/// 戦闘デバッグで詠唱・火種などのリソースを操作する処理を提供する。
+/// </summary>
 internal static class DebugResourceHelper
 {
     public static int Energy(Player player) =>

@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 飛梅の炎撃：2ENで敵1体に12ダメージを与え、火傷5を付与するコモンアタック。
-/// 強化後はダメージ12を維持し、付与する火傷を5から7に増やす。
+/// 飛梅の炎撃
+/// コスト：2EN。
+/// 通常：12ダメージを与え、火傷5を付与する。
+/// 強化：火傷7。
 /// </summary>
 public class TobiumesFlameStrikeMomo : HinamoriModCard
 {

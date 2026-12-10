@@ -8,6 +8,9 @@ using MegaCrit.Sts2.Core.Nodes.Combat;
 
 namespace HinamoriMod.HinamoriModCode.Patches;
 
+/// <summary>
+/// NCombatUi.Activate の完了後、所有者の火種残量を表示する専用カウンターを戦闘UIに追加する。
+/// </summary>
 [HarmonyPatch(typeof(NCombatUi), nameof(NCombatUi.Activate))]
 public static class EmberCounterPatch
 {

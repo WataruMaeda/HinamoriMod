@@ -11,9 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「這縄」
-/// 1EN、8ブロック、詠唱+1
-/// 強化後：10ブロック、詠唱+2
+/// 縛道の四・這縄
+/// コスト：1EN。
+/// 通常：8ブロックと詠唱1を得る。
+/// 強化：10ブロック、詠唱2。
 /// </summary>
 public class CrawlingRopeMomo : HinamoriModCard
 {

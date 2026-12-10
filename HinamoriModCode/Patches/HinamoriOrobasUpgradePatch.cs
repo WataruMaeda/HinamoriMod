@@ -7,8 +7,7 @@ using MegaCrit.Sts2.Core.Models.Relics;
 namespace HinamoriMod.HinamoriModCode.Patches;
 
 /// <summary>
-/// Orobas upgrades Hinamori's starter relic instead of giving a Circlet.
-/// Preserve the per-Act Ancient reward counter when replacing the relic.
+/// TouchOfOrobas.GetUpgradedStarterRelic と RelicCmd.Replace に介入する。雛森の初期レリックを鬼道の教本へ置き換え、五番隊副官章のActごとの追加報酬状態を引き継ぐ。
 /// </summary>
 [HarmonyPatch]
 public static class HinamoriOrobasUpgradePatch
@@ -17,15 +16,15 @@ public static class HinamoriOrobasUpgradePatch
     [HarmonyPostfix]
     private static void UpgradeStarterRelic(RelicModel starterRelic, ref RelicModel __result)
     {
-        if (starterRelic is KidoFundamentals && starterRelic is not KidoEssence)
-            __result = ModelDb.Relic<KidoEssence>().ToMutable();
+        if (starterRelic is KidoGuide && starterRelic is not KidoTextbook)
+            __result = ModelDb.Relic<KidoTextbook>().ToMutable();
     }
 
     [HarmonyPatch(typeof(RelicCmd), nameof(RelicCmd.Replace))]
     [HarmonyPrefix]
     private static void PreserveAncientRewardCounter(RelicModel original, RelicModel replace)
     {
-        if (original is KidoFundamentals oldRelic && replace is KidoEssence upgraded)
+        if (original is KidoGuide oldRelic && replace is KidoTextbook upgraded)
         {
             upgraded.AncientBonusCount = oldRelic.AncientBonusCount;
             upgraded.HasReceivedNeowRelic = oldRelic.HasReceivedNeowRelic;

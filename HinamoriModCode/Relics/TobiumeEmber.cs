@@ -5,7 +5,9 @@ using MegaCrit.Sts2.Core.Entities.Relics;
 
 namespace HinamoriMod.HinamoriModCode.Relics;
 
-/// <summary>飛梅の火種：毎ターン開始時に火種3。</summary>
+/// <summary>
+/// 飛梅の火種。所有者のエナジーリセット後に火種3を得る。
+/// </summary>
 public class TobiumeEmber : HinamoriModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Uncommon;

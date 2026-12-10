@@ -12,9 +12,11 @@ using System.Threading.Tasks;
 
 namespace HinamoriMod.HinamoriModCode.Powers;
 
+/// <summary>
+/// 完全詠唱。次に使う破道・縛道のダメージとブロックを1.5倍（強化時は2倍）にする。対象カードの使用後に解除する。
+/// </summary>
 public class FullIncantationPower : HinamoriModPower
 {
-    // 雛森専用のパワーアイコン。
     public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/FullIncantationPower.png";
     public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/FullIncantationPower.png";
 

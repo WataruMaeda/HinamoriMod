@@ -13,9 +13,10 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace HinamoriMod.HinamoriModCode.Potions;
 
-/// <summary>鬼道の結晶。画像・ビルド・ゲーム内動作は要検証。</summary>
-[Pool(typeof(HinamoriModPotionPool))]
-public class KidoCrystal : CustomPotionModel
+/// <summary>
+/// 鬼道の結晶。戦闘中に使用すると、ターン終了まで破道・縛道の詠唱コストを0にする。
+/// </summary>
+public class KidoCrystal : HinamoriModPotion
 {
     public const int PrimaryAmount = 0;
     public override PotionRarity Rarity => PotionRarity.Uncommon;

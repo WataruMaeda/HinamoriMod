@@ -1,14 +1,17 @@
 using HarmonyLib;
 using HinamoriMod.HinamoriModCode.Debug;
-using MegaCrit.Sts2.Core.Nodes.Rooms;
+using MegaCrit.Sts2.Core.Nodes;
 
 namespace HinamoriMod.HinamoriModCode.Debug;
 
-[HarmonyPatch(typeof(NCombatRoom), nameof(NCombatRoom._Ready))]
+/// <summary>
+/// NRun._Ready の完了後、ランに戦闘デバッグ用の入力ハンドラーを登録する。
+/// </summary>
+[HarmonyPatch(typeof(NRun), nameof(NRun._Ready))]
 internal static class CombatDebugPatch
 {
     [HarmonyPostfix]
-    private static void Postfix(NCombatRoom __instance)
+    private static void Postfix(NRun __instance)
     {
         var handler = new DebugInputHandler { Name = "HinamoriCardDebugger" };
         __instance.AddChild(handler);

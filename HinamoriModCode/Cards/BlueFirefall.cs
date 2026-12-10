@@ -11,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 破道「蒼火墜」：敵全体を攻撃し、火種を獲得する。
-/// 通常：1EN＋詠唱1、全体8ダメージ、火種10。強化：全体10ダメージ、火種12。
+/// 破道の三十三・蒼火墜
+/// コスト：1EN＋詠唱1。
+/// 通常：敵全体に8ダメージを与え、火種10を得る。
+/// 強化：10ダメージ、火種12。
 /// </summary>
 public class BlueFirefallMomo : HinamoriModCard
 {

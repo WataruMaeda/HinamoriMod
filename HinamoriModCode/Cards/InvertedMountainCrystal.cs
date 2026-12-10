@@ -11,10 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 縛道「倒山晶」
-/// 通常：0EN＋詠唱4、25ブロック
-/// 強化：30ブロック
-/// 現在のブロックを次のターンまで維持する
+/// 縛道の七十三・倒山晶
+/// コスト：0EN＋詠唱4。
+/// 通常：25ブロックを得て、現在のブロックを次のターンまで維持する。
+/// 強化：30ブロック。
 /// </summary>
 public class InvertedMountainCrystalMomo : HinamoriModCard
 {

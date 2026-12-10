@@ -18,6 +18,9 @@ using System.Threading.Tasks;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
+/// <summary>
+/// 雛森専用カードの基底クラス。破道・縛道の分類、詠唱の使用可否・支払い、カード画像の解決を共通化する。リプレイや自動プレイでは通常の詠唱支払いを省略し、虚無化などの無料化を個別に判定する。
+/// </summary>
 [Pool(typeof(HinamoriModCardPool))]
 public abstract class HinamoriModCard(
     int cost,
@@ -36,6 +39,15 @@ public abstract class HinamoriModCard(
     /// <summary>
     /// 掴趾追雀による一時的な詠唱無料化
     /// </summary>
+    // 錯乱で生成されたカードの固定詠唱コストを戦闘中免除する。
+    public bool FreeChantThisCombat { get; private set; }
+
+    public void SetChantFreeThisCombat()
+    {
+        AssertMutable();
+        FreeChantThisCombat = true;
+    }
+
     public bool FreeChantThisTurn { get; private set; }
 
     public void SetChantFreeThisTurn()
@@ -74,14 +86,14 @@ public abstract class HinamoriModCard(
         (HinamoriTags & tag) == tag;
 
     /// <summary>
-    /// 鬼道の極意による自動使用中だけ、詠唱を免除する。
+    /// 仲間の救援による自動使用中だけ、詠唱を免除する。
     /// 黒棺は独自の全詠唱消費処理を維持する。
     /// </summary>
     private bool IsPinnacleAutoPlay =>
         IsMutable &&
         CombatState != null &&
         this is not BlackCoffinMomo &&
-        Owner.Creature.GetPower<PinnacleOfHadoPower>()?.IsAutoPlaying(this) == true;
+        Owner.Creature.GetPower<AlliedRescuePower>()?.IsAutoPlaying(this) == true;
 
     /// <summary>
     /// 記憶リキッド・各種ポーション等の SetToFreeThisTurn による一時的な無料化。
@@ -119,11 +131,14 @@ public abstract class HinamoriModCard(
             if (ChantCost < 0)
                 return -1;
 
+            if (FreeChantThisCombat)
+                return 0;
+
             // 記憶リキッド・各種ポーション等による一時的な無料化
             if (IsTemporarilyFreeCard)
                 return 0;
 
-            // 鬼道の極意による自動使用
+            // 仲間の救援による自動使用
             if (IsPinnacleAutoPlay)
                 return 0;
 
@@ -131,10 +146,10 @@ public abstract class HinamoriModCard(
             if (FreeChantThisTurn)
                 return 0;
 
-            // 鬼道の秘伝書：そのターン最初の破道・縛道は詠唱0。
+            // 義魂丸：そのターン最初の破道・縛道は詠唱0。
             if (HasHinamoriTag(HinamoriCardTag.Kido) &&
                 IsMutable && CombatState != null &&
-                Owner.Relics.OfType<KidoSecretManual>().Any(r => r.IsDiscountAvailable))
+                Owner.Relics.OfType<SoulCandy>().Any(r => r.IsDiscountAvailable))
                 return 0;
 
         // 鬼道の結晶：このターン中、鬼道の詠唱コスト0
@@ -143,7 +158,7 @@ public abstract class HinamoriModCard(
                 Owner.Creature.GetPower<PotionFreeKidoChantPower>() != null)
                 return 0;
 
-            // 旧詠唱破棄による鬼道の詠唱無料化
+            // 破道・縛道の詠唱無料化パワー
             if (HasHinamoriTag(HinamoriCardTag.Kido) &&
                 IsMutable &&
                 CombatState != null &&
@@ -191,14 +206,14 @@ public abstract class HinamoriModCard(
                         ?.Amount ?? 0;
             }
 
-            // 詠唱破棄は破道・縛道の両方に適用する。
+            // 勇気ある一歩の軽減は破道・縛道の両方に適用する。
             // 既存の破道専用軽減とは加算し、詠唱コストは0未満にしない。
             if (HasHinamoriTag(HinamoriCardTag.Kido) &&
                 IsMutable &&
                 CombatState != null)
             {
                 discount += Owner.Creature
-                    .GetPower<KidoDisciplinePower>()?.Amount ?? 0;
+                    .GetPower<CourageousStepPower>()?.Amount ?? 0;
             }
 
             return Math.Max(0, ChantCost - discount);
@@ -211,7 +226,7 @@ public abstract class HinamoriModCard(
         get
         {
             if (ChantCost <= 0 || IsVoidFormFreeNow || IsTemporarilyFreeCard ||
-                IsPinnacleAutoPlay || FreeChantThisTurn)
+                IsPinnacleAutoPlay || FreeChantThisTurn || FreeChantThisCombat)
                 return 0;
             if (!IsMutable || CombatState == null)
                 return ChantCost;
@@ -222,7 +237,7 @@ public abstract class HinamoriModCard(
             if (HasHinamoriTag(HinamoriCardTag.Hado))
                 discount += Owner.Creature.GetPower<HadoChantDiscountPower>()?.Amount ?? 0;
             if (HasHinamoriTag(HinamoriCardTag.Kido))
-                discount += Owner.Creature.GetPower<KidoDisciplinePower>()?.Amount ?? 0;
+                discount += Owner.Creature.GetPower<CourageousStepPower>()?.Amount ?? 0;
             return Math.Max(0, ChantCost - discount);
         }
     }
@@ -234,7 +249,7 @@ public abstract class HinamoriModCard(
 
     internal bool HasSecretManualDiscount =>
         HasHinamoriTag(HinamoriCardTag.Kido) &&
-        Owner.Relics.OfType<KidoSecretManual>().Any(r => r.IsDiscountAvailable);
+        Owner.Relics.OfType<SoulCandy>().Any(r => r.IsDiscountAvailable);
 
     protected override bool IsPlayable =>
         base.IsPlayable &&
@@ -273,11 +288,15 @@ public abstract class HinamoriModCard(
             return true;
         }
 
+        // 錯乱による固定詠唱無料化（黒棺の固有処理は別）。
+        if (FreeChantThisCombat)
+            return true;
+
         // 記憶リキッド・各種ポーション等による一時的な無料化
         if (IsTemporarilyFreeCard)
             return true;
 
-        // 鬼道の極意で自動使用された鬼道は詠唱を消費しない
+        // 仲間の救援で自動使用された鬼道は詠唱を消費しない
         if (IsPinnacleAutoPlay)
             return true;
 
@@ -291,7 +310,7 @@ public abstract class HinamoriModCard(
             Owner.Creature.GetPower<PotionFreeKidoChantPower>() != null)
             return true;
 
-        // 旧詠唱破棄による無料化
+        // 破道・縛道の詠唱無料化パワー
         if (HasHinamoriTag(HinamoriCardTag.Kido) &&
             IsMutable &&
             CombatState != null &&
@@ -327,12 +346,12 @@ public abstract class HinamoriModCard(
             return true;
         }
 
-        // 鬼道の秘伝書：最初に実際に使用した鬼道の詠唱を無料化する。
+        // 義魂丸：最初に実際に使用した鬼道の詠唱を無料化する。
         // コスト表示時には状態を変更せず、使用確定時のみ消費する。
         if (ChantCostBeforeSingleUseFree > 0 &&
             (HasHinamoriTag(HinamoriCardTag.Hado) ||
              HasHinamoriTag(HinamoriCardTag.Bakudo)) &&
-            Owner.Relics.OfType<KidoSecretManual>()
+            Owner.Relics.OfType<SoulCandy>()
                 .FirstOrDefault(r => r.IsDiscountAvailable) is { } secretManual)
         {
             secretManual.MarkKidoPlayed();

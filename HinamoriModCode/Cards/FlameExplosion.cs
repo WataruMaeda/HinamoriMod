@@ -11,8 +11,11 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 炎の爆発：敵1体に6ダメージを与え、火傷ダメージを即座に1回発動して火傷を1減らす。
-/// 強化後は火傷ダメージを2回発動する。各回で現在の火傷数を参照する。
+/// 飛梅の爆発
+/// コスト：1EN。
+/// 通常：6ダメージを与え、火傷ダメージを即座に1回発動する。
+/// 強化：火傷ダメージを2回発動する。
+/// 特殊仕様：各回で現在の火傷数を参照し、発動後に火傷を1減らす。
 /// </summary>
 public class FlameExplosionMomo : HinamoriModCard
 {

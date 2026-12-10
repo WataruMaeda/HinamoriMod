@@ -14,8 +14,9 @@ namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
 /// 鬼道の才
-/// 通常：1EN、詠唱+1、手札1枚を戦闘中強化
-/// 強化：1EN、詠唱+1、手札すべてを戦闘中強化
+/// コスト：1EN。
+/// 通常：詠唱1を得て、手札の強化可能なカードをすべて戦闘中強化する。
+/// 強化：自身に保留を追加する。
 /// </summary>
 public class KidoProdigyMomo : HinamoriModCard
 {
@@ -47,31 +48,17 @@ public class KidoProdigyMomo : HinamoriModCard
             Owner.Creature,
             this);
 
-        // 強化版：手札の強化可能なカードをすべて強化する。
-        if (IsUpgraded)
+        // 手札の強化可能なカードをすべて戦闘中強化する。
+        foreach (CardModel card in PileType.Hand.GetPile(Owner).Cards
+                     .Where(c => c.IsUpgradable).ToList())
         {
-            // 列挙中に手札の状態が変わっても安全なようにスナップショット化する。
-            foreach (CardModel card in PileType.Hand.GetPile(Owner).Cards
-                         .Where(c => c.IsUpgradable).ToList())
-            {
-                CardCmd.Upgrade(card);
-            }
-
-            return;
-        }
-
-        // 通常版：手札から強化可能なカードを1枚選択して強化する。
-        CardModel selectedCard = await CardSelectCmd.FromHandForUpgrade(
-            choiceContext, Owner, this);
-
-        if (selectedCard != null)
-        {
-            CardCmd.Upgrade(selectedCard);
+            CardCmd.Upgrade(card);
         }
     }
 
     protected override void OnUpgrade()
     {
-        // 強化後は対象を1枚から手札全体へ変更
+        // 強化後は鬼道の才自身に保留を付与する。
+        AddKeyword(CardKeyword.Retain);
     }
 }

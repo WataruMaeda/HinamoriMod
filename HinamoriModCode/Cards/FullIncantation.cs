@@ -9,6 +9,12 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace HinamoriMod.HinamoriModCode.Cards;
 
+/// <summary>
+/// 完全詠唱
+/// コスト：2EN。
+/// 通常：詠唱2を得て、次の破道・縛道のダメージとブロックを1.5倍にする。
+/// 強化：倍率2倍。
+/// </summary>
 public class FullIncantationMomo : HinamoriModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>

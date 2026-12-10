@@ -12,10 +12,11 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace HinamoriMod.HinamoriModCode.Cards;
 
 /// <summary>
-/// 破道「黒棺」
-/// 現在の詠唱をすべて消費し、
-/// 消費した詠唱×6（強化後×8）のダメージ。
-/// リプレイ時は初回の消費詠唱量を再利用する。
+/// 破道の九十・黒棺
+/// コスト：0EN。効果で詠唱を全消費する。
+/// 通常：詠唱を全消費し、消費量の6倍のダメージを与える。
+/// 強化：消費量の8倍のダメージ。
+/// 特殊仕様：自動使用でも詠唱を全消費する。リプレイでは初回の消費量を再利用する。
 /// </summary>
 public class BlackCoffinMomo : HinamoriModCard
 {

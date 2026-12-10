@@ -3,6 +3,9 @@
 namespace HinamoriMod.HinamoriModCode.Extensions;
 
 //Mostly utilities to get asset paths.
+/// <summary>
+/// モデルIDの接頭辞除去と雛森MODの画像リソースパス組み立てに使用する文字列拡張。
+/// </summary>
 public static class StringExtensions
 {
     public static string ImagePath(this string path)
@@ -75,7 +78,7 @@ public static class StringExtensions
 
     public static string PotionOutlineImagePath(this string path)
     {
-        path = Path.Join(MainFile.ResPath, "images", "potions", path);
+        path = Path.Join(MainFile.ResPath, "images", "potions", "outline", path);
         if (ResourceLoader.Exists(path)) return path;
 
         MainFile.Logger.Info("Could not find potion image path: " + path);

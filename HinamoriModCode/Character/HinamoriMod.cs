@@ -11,6 +11,9 @@ using MegaCrit.Sts2.Core.Models.Relics;
 
 namespace HinamoriMod.HinamoriModCode.Character;
 
+/// <summary>
+/// 雛森桃のキャラクターモデル。初期デッキ・レリック、各抽選プール、Godot の画面・戦闘リソースを指定する。
+/// </summary>
 public class HinamoriMod : PlaceholderCharacterModel
 {
     public const string CharacterId = "HinamoriMod";
@@ -35,13 +38,13 @@ public class HinamoriMod : PlaceholderCharacterModel
         ModelDb.Card<ShunpoMomo>(),
         ModelDb.Card<ShunpoMomo>(),
         ModelDb.Card<MeditationMomo>(),
-        ModelDb.Card<RedFrameCannonMomo>()
+        ModelDb.Card<RedFlameCannonMomo>()
     ];
 
     /// <summary>初期レリック</summary>
     public override IReadOnlyList<RelicModel> StartingRelics =>
     [
-        ModelDb.Relic<KidoFundamentals>(),
+        ModelDb.Relic<KidoGuide>(),
         ModelDb.Relic<SquadFiveLieutenantBadge>()
     ];
     

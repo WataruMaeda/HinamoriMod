@@ -3,8 +3,7 @@ using Godot;
 namespace HinamoriMod.HinamoriModCode.Character;
 
 /// <summary>
-/// 戦闘用の待機・攻撃スプライトを制御する。
-/// 攻撃終了時のシグナルに加え、再生状態も監視して待機へ復帰する。
+/// Godot の AnimatedSprite2D で雛森の戦闘アニメーションを再生する。
 /// </summary>
 public partial class HinamoriCombatSprite : AnimatedSprite2D
 {

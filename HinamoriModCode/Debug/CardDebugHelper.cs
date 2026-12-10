@@ -12,8 +12,14 @@ using MegaCrit.Sts2.Core.Models;
 
 namespace HinamoriMod.HinamoriModCode.Debug;
 
+/// <summary>
+/// 戦闘デバッグ用に分類別のカード候補を収集し、選択されたカードを戦闘中の指定された札置き場に追加する処理を提供する。
+/// </summary>
 internal static class CardDebugHelper
 {
+    /// <summary>
+    /// デバッグメニューで追加できるカードを、雛森専用・状態異常・呪いに分類する。
+    /// </summary>
     public enum DebugCardCategory { Hinamori, Status, Curse }
 
     public static IReadOnlyList<Type> GetCards(DebugCardCategory category)

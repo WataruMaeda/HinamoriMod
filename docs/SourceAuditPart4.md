@@ -6,7 +6,7 @@
 |---|---|---|---:|
 | [`WhiteLightning.cs`](../HinamoriModCode/Cards/WhiteLightning.cs) | WhiteLightningMomo | `ArgumentNullException.ThrowIfNull`、`CardPileCmd.Draw`、`DamageCmd.Attack`、`DynamicVars.Cards.UpgradeValueBy`、`DynamicVars.Damage.UpgradeValueBy` | 10 |
 | [`YellowFireFlash.cs`](../HinamoriModCode/Cards/YellowFireFlash.cs) | YellowFireFlashMomo | `ArgumentNullException.ThrowIfNull`、`DamageCmd.Attack`、`DynamicVars.Damage.UpgradeValueBy`、`PowerCmd.Apply<HadoChantDiscountPower>` | 4 |
-| [`HinamoriMod.cs`](../HinamoriModCode/Character/HinamoriMod.cs) | HinamoriMod | `ModelDb.Card<MeditationMomo>`、`ModelDb.Card<RedFrameCannonMomo>`、`ModelDb.Card<ShunpoMomo>`、`ModelDb.Card<SlashMomo>`、`ModelDb.CardPool<HinamoriModCardPool>`、`ModelDb.PotionPool<HinamoriModPotionPool>`、`ModelDb.Relic<KidoFundamentals>`、`ModelDb.RelicPool<HinamoriModRelicPool>`、`icon.SetAnchorsAndOffsetsPreset` | 6 |
+| [`HinamoriMod.cs`](../HinamoriModCode/Character/HinamoriMod.cs) | HinamoriMod | `ModelDb.Card<MeditationMomo>`、`ModelDb.Card<RedFlameCannonMomo>`、`ModelDb.Card<ShunpoMomo>`、`ModelDb.Card<SlashMomo>`、`ModelDb.CardPool<HinamoriModCardPool>`、`ModelDb.PotionPool<HinamoriModPotionPool>`、`ModelDb.Relic<KidoGuide>`、`ModelDb.RelicPool<HinamoriModRelicPool>`、`icon.SetAnchorsAndOffsetsPreset` | 6 |
 | [`HinamoriModCardPool.cs`](../HinamoriModCode/Character/HinamoriModCardPool.cs) | HinamoriModCardPool | `PreloadManager.Cache.GetTexture2D` | 3 |
 | [`HinamoriModPotionPool.cs`](../HinamoriModCode/Character/HinamoriModPotionPool.cs) | HinamoriModPotionPool |  | 0 |
 | [`HinamoriModRelicPool.cs`](../HinamoriModCode/Character/HinamoriModRelicPool.cs) | HinamoriModRelicPool |  | 0 |
