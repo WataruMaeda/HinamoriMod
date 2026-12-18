@@ -176,3 +176,8 @@ HinamoriMod/
 ## 12. 日番谷冬獅郎の設計資料管理
 
 日番谷の作業前に `docs/HitsugayaSpec.md`、`docs/HitsugayaCardList.md`、`docs/HitsugayaRelicList.md`、`docs/HitsugayaPotionList.md` を対象作業ブランチから確認する。仕様確定・変更の都度、該当資料を更新してコミットする。確定・検討中・未実装・検証済みを区別し、未確定事項を推測で確定しない。設計段階ではこれらを仕様の参照先とし、実装後はコード・ローカライズとの整合を確認する。既存雛森の仕様は維持する。
+
+
+## 13. キャラクター追加の進捗管理
+
+新規キャラクターの開発は `docs/CharacterDevelopmentFlow.md` に従い、キャラクター別進捗表を作成する。日番谷は `docs/HitsugayaProgress.md` を作業前に確認し、実装・検証の都度同じ作業ブランチで更新する。「次へ」等の指示では進捗表の次の作業を参照する。未検証を完了扱いしない。
