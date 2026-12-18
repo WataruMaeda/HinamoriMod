@@ -1,5 +1,5 @@
 # 日番谷冬獅郎の実装
 
-既存の雛森のフォルダ・名前空間・リソースパスは維持する。日番谷専用の C# はこのディレクトリ以下の Character、Cards、Powers、Relics、Potions、Patches に配置する。専用画像は `HinamoriMod/images/hitsugaya/`、専用シーンは `HinamoriMod/scenes/hitsugaya/` に配置する。ローカライズは既存の言語別 JSON に追加する。
+日番谷専用キャラクター・プール・斬撃・瞬歩の初期実装。暫定デッキは斬撃5枚、瞬歩5枚、初期レリックなし。専用画像未作成のため PlaceholderCharacterModel の既定素材を利用する設計。氷・氷結・初期レリック・通常報酬カード・ポーションは未実装。ビルド・実機未検証。
 
-仕様は [基本仕様](../../../docs/HitsugayaSpec.md) と関連一覧を参照。キャラクター登録・初期デッキ・レリック・画像は未実装。
+仕様: [基本仕様](../../../docs/HitsugayaSpec.md)。既存雛森のフォルダは維持する。

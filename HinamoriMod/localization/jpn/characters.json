@@ -12,5 +12,19 @@
   "HINAMORIMOD-HINAMORI_MOD.cardsModifierTitle": "雛森桃のカード",
   "HINAMORIMOD-HINAMORI_MOD.cardsModifierDescription": "雛森桃専用のカードを使用します。",
   "HINAMORIMOD-HINAMORI_MOD.banter.alive.endTurnPing": "次の一手を考えないと……。",
-  "HINAMORIMOD-HINAMORI_MOD.banter.dead.endTurnPing": "みんな……ごめんなさい……。"
+  "HINAMORIMOD-HINAMORI_MOD.banter.dead.endTurnPing": "みんな……ごめんなさい……。",
+  "HINAMORIMOD-HITSUGAYA_MOD.title": "日番谷冬獅郎",
+  "HINAMORIMOD-HITSUGAYA_MOD.titleObject": "日番谷冬獅郎",
+  "HINAMORIMOD-HITSUGAYA_MOD.description": "護廷十三隊十番隊隊長。氷雪系斬魄刀・氷輪丸を操る死神。",
+  "HINAMORIMOD-HITSUGAYA_MOD.pronounObject": "him",
+  "HINAMORIMOD-HITSUGAYA_MOD.possessiveAdjective": "his",
+  "HINAMORIMOD-HITSUGAYA_MOD.pronounPossessive": "his",
+  "HINAMORIMOD-HITSUGAYA_MOD.pronounSubject": "he",
+  "HINAMORIMOD-HITSUGAYA_MOD.goldMonologue": "使えるものは使う。",
+  "HINAMORIMOD-HITSUGAYA_MOD.eventDeathPrevention": "まだ終わっちゃいねえ。",
+  "HINAMORIMOD-HITSUGAYA_MOD.aromaPrinciple": "俺は隊長だ。",
+  "HINAMORIMOD-HITSUGAYA_MOD.cardsModifierTitle": "日番谷冬獅郎のカード",
+  "HINAMORIMOD-HITSUGAYA_MOD.cardsModifierDescription": "日番谷冬獅郎専用のカードを使用します。",
+  "HINAMORIMOD-HITSUGAYA_MOD.banter.alive.endTurnPing": "次の手だ。",
+  "HINAMORIMOD-HITSUGAYA_MOD.banter.dead.endTurnPing": "くそ……。"
 }

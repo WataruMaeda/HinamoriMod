@@ -12,5 +12,19 @@
   "HINAMORIMOD-HINAMORI_MOD.cardsModifierTitle": "Momo Hinamori's Cards",
   "HINAMORIMOD-HINAMORI_MOD.cardsModifierDescription": "Use cards exclusive to Momo Hinamori.",
   "HINAMORIMOD-HINAMORI_MOD.banter.alive.endTurnPing": "I need to think carefully about my next move...",
-  "HINAMORIMOD-HINAMORI_MOD.banter.dead.endTurnPing": "Everyone... I'm sorry..."
+  "HINAMORIMOD-HINAMORI_MOD.banter.dead.endTurnPing": "Everyone... I'm sorry...",
+  "HINAMORIMOD-HITSUGAYA_MOD.title": "Toshiro Hitsugaya",
+  "HINAMORIMOD-HITSUGAYA_MOD.titleObject": "Toshiro Hitsugaya",
+  "HINAMORIMOD-HITSUGAYA_MOD.description": "Captain of Squad Ten of the Gotei 13, wielder of Hyorinmaru.",
+  "HINAMORIMOD-HITSUGAYA_MOD.pronounObject": "him",
+  "HINAMORIMOD-HITSUGAYA_MOD.possessiveAdjective": "his",
+  "HINAMORIMOD-HITSUGAYA_MOD.pronounPossessive": "his",
+  "HINAMORIMOD-HITSUGAYA_MOD.pronounSubject": "he",
+  "HINAMORIMOD-HITSUGAYA_MOD.goldMonologue": "This may be useful.",
+  "HINAMORIMOD-HITSUGAYA_MOD.eventDeathPrevention": "I'm not finished yet.",
+  "HINAMORIMOD-HITSUGAYA_MOD.aromaPrinciple": "I am a captain.",
+  "HINAMORIMOD-HITSUGAYA_MOD.cardsModifierTitle": "Toshiro Hitsugaya's Cards",
+  "HINAMORIMOD-HITSUGAYA_MOD.cardsModifierDescription": "Use cards exclusive to Toshiro Hitsugaya.",
+  "HINAMORIMOD-HITSUGAYA_MOD.banter.alive.endTurnPing": "Next move.",
+  "HINAMORIMOD-HITSUGAYA_MOD.banter.dead.endTurnPing": "Damn..."
 }
