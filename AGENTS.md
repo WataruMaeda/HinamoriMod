@@ -180,4 +180,4 @@ HinamoriMod/
 
 ## 13. キャラクター追加の進捗管理
 
-新規キャラクターの開発は `docs/CharacterDevelopmentFlow.md` に従い、キャラクター別進捗表を作成する。日番谷は `docs/HitsugayaProgress.md` を作業前に確認し、実装・検証の都度同じ作業ブランチで更新する。「次へ」等の指示では進捗表の次の作業を参照する。未検証を完了扱いしない。
+新規キャラクターの開発は `docs/CharacterDevelopmentFlow.md` に従い、キャラクター別進捗表を作成する。雛森は `docs/HinamoriProgress.md`、日番谷は `docs/HitsugayaProgress.md` を作業前に確認し、実装・検証の都度同じ作業ブランチで更新する。「次へ」等の指示では進捗表の次の作業を参照する。未検証を完了扱いしない。

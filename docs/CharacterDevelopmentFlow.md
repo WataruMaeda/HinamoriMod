@@ -26,3 +26,5 @@
 | 20 | リリース準備 | ビルド・配布・変更履歴 |
 
 日番谷の進捗: [HitsugayaProgress.md](HitsugayaProgress.md)
+
+雛森の進捗: [HinamoriProgress.md](HinamoriProgress.md)
