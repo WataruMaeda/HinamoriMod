@@ -152,5 +152,7 @@
   "HINAMORIMOD-ICE_SHIELD_TOSHIRO.title": "氷の盾",
   "HINAMORIMOD-ICE_SHIELD_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n氷{Ice}を生成する。",
   "HINAMORIMOD-ICE_WALL_TOSHIRO.title": "氷の壁",
-  "HINAMORIMOD-ICE_WALL_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n氷{Ice}を生成する。"
+  "HINAMORIMOD-ICE_WALL_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n氷{Ice}を生成する。",
+  "HINAMORIMOD-GUNCHO_TSURARA_TOSHIRO.title": "群鳥氷柱",
+  "HINAMORIMOD-GUNCHO_TSURARA_TOSHIRO.description": "ランダムな敵に{Damage:diff()}ダメージを{HitCount:diff()}回与える。"
 }

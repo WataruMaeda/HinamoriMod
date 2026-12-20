@@ -152,5 +152,7 @@
   "HINAMORIMOD-ICE_SHIELD_TOSHIRO.title": "Ice Shield",
   "HINAMORIMOD-ICE_SHIELD_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nGenerate {Ice} Ice.",
   "HINAMORIMOD-ICE_WALL_TOSHIRO.title": "Ice Wall",
-  "HINAMORIMOD-ICE_WALL_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nGenerate {Ice} Ice."
+  "HINAMORIMOD-ICE_WALL_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nGenerate {Ice} Ice.",
+  "HINAMORIMOD-GUNCHO_TSURARA_TOSHIRO.title": "Guncho Tsurara",
+  "HINAMORIMOD-GUNCHO_TSURARA_TOSHIRO.description": "Deal {Damage:diff()} damage to a random enemy {HitCount:diff()} times."
 }
