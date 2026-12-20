@@ -26,7 +26,7 @@
 | 竜閃花 | Attack | 1 | 10ダメージ、氷結10 | 15ダメージ、氷結15 |
 | 群鳥氷柱 | Attack | 1 | ランダムな敵に3ダメージ×6 | 同×8 |
 
-群鳥氷柱: `GunchoTsuraraToshiro` の抽象クラス・日英翻訳を先行追加。攻撃処理・特殊登録はTODO、未使用可能。画像 `guncho_tsurara_toshiro.png` はDrive確定済み。
+群鳥氷柱: `GunchoTsuraraToshiro` の抽象クラス・日英翻訳を先行追加。ランダム攻撃処理追加済み（未検証）。特殊登録はTODO、未使用可能。画像 `guncho_tsurara_toshiro.png` はDrive確定済み。
 | 氷竜旋尾 | Attack | 1 | 敵全体12ダメージ | 敵全体16ダメージ |
 | 氷竜旋尾・絶空 | Attack | 2 | 敵全体15ダメージ、氷結10 | 敵全体18ダメージ、氷結15 |
 | 千年氷牢 | Skill | 1 | 12ブロック、敵全体氷結5 | 16ブロック、敵全体氷結8 |
