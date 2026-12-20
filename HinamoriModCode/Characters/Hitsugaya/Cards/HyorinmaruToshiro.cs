@@ -24,6 +24,7 @@ public class HyorinmaruToshiro : HitsugayaModCard
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
+        // TODO: 自動使用・リプレイ・無料化時の氷コストの扱いを本体APIと照合する。
         if (cardPlay.IsFirstInSeries && !cardPlay.IsAutoPlay &&
             !await IceCmd.Spend(choiceContext, Owner, 1, cardPlay))
             return;

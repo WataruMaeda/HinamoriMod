@@ -17,6 +17,8 @@ namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
 /// <summary>氷結。1スタックにつき攻撃ダメージ2%減少、最大100%。凍結抽選は未実装。</summary>
 public class ChillPower : CustomPowerModel
 {
+    // TODO: 本体の同期乱数・プレイヤー側ターン開始フックを確認し、敵ごとに氷結×2%（最大100%）で抽選する。
+    // TODO: 成功時に全氷結を除去し凍結を付与する。敵行動全体の停止・解除APIとマルチでの重複防止を確認する。
     public override string CustomPackedIconPath => "power.png".PowerImagePath();
     public override string CustomBigIconPath => "power.png".BigPowerImagePath();
 
