@@ -142,5 +142,7 @@
   "HINAMORIMOD-SLASH_TOSHIRO.title": "Slash",
   "HINAMORIMOD-SLASH_TOSHIRO.description": "{Damage:diff()} damage.",
   "HINAMORIMOD-SHUNPO_TOSHIRO.title": "Shunpo",
-  "HINAMORIMOD-SHUNPO_TOSHIRO.description": "Gain {Block:diff()} Block."
+  "HINAMORIMOD-SHUNPO_TOSHIRO.description": "Gain {Block:diff()} Block.",
+  "HINAMORIMOD-ICE_BLADE_TOSHIRO.title": "Ice Blade",
+  "HINAMORIMOD-ICE_BLADE_TOSHIRO.description": "Deal {Damage:diff()} damage.\nGenerate {Ice:diff()} [gold]Ice[/gold]."
 }

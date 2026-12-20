@@ -73,5 +73,8 @@
   "HINAMORIMOD-UPGRADED_TENTEIKURA_POWER.smartDescription": "毎ターン開始時、アップグレード済みのパワーカードを{Amount}枚生成し、生成ターンのみEN・詠唱コストを0にする。",
   "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.title": "鬼道の結晶",
   "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.description": "このターン、破道・縛道の詠唱コストを0にする。",
-  "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.smartDescription": "このターン、破道・縛道の詠唱コストを0にする。"
+  "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.smartDescription": "このターン、破道・縛道の詠唱コストを0にする。",
+  "HINAMORIMOD-ICE_POWER.title": "氷",
+  "HINAMORIMOD-ICE_POWER.description": "ターン終了時、氷1個につき2ブロックを得る。",
+  "HINAMORIMOD-ICE_POWER.smartDescription": "ターン終了時、氷1個につき2ブロックを得る。"
 }

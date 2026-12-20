@@ -73,5 +73,8 @@
   "HINAMORIMOD-UPGRADED_TENTEIKURA_POWER.smartDescription": "At the start of each turn, create {Amount} upgraded Power cards with zero Energy and Chant costs this turn.",
   "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.title": "Kido Crystal",
   "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.description": "Hado and Bakudo cost 0 Chant this turn.",
-  "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.smartDescription": "Hado and Bakudo cost 0 Chant this turn."
+  "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.smartDescription": "Hado and Bakudo cost 0 Chant this turn.",
+  "HINAMORIMOD-ICE_POWER.title": "Ice",
+  "HINAMORIMOD-ICE_POWER.description": "At the end of your turn, gain 2 Block per Ice.",
+  "HINAMORIMOD-ICE_POWER.smartDescription": "At the end of your turn, gain 2 Block per Ice."
 }
