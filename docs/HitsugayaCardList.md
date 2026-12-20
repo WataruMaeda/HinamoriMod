@@ -37,6 +37,8 @@
 
 氷天百華葬: `HyotenHyakkasoToshiro`（Token）、英語名 Hyoten Hyakkaso。C#・日英翻訳追加済み（未検証）。画像 `hyoten_hyakkaso_toshiro.png` はDrive保存済み。卍解生成経路は未実装。
 
+千年氷牢: `SennenHyoroToshiro`（Token）、英語名 Sennen Hyoro。C#・日英翻訳追加済み（未検証）。画像 `sennen_hyoro_toshiro.png` はDrive保存済み。卍解生成経路は未実装。
+
 ## 完成した卍解専用カード（3枚、確定）
 通常報酬なし（CardRarity.Token）。手動使用ではなく指定ターン終了時に順番に自動使用。EN支払いなし。
 | 順番 | 名前 | 効果 |

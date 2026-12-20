@@ -158,5 +158,7 @@
   "HINAMORIMOD-RYUSENKA_TOSHIRO.title": "竜霰架",
   "HINAMORIMOD-RYUSENKA_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷結[/gold]{Chill:diff()}を与える。",
   "HINAMORIMOD-HYOTEN_HYAKKASO_TOSHIRO.title": "氷天百華葬",
-  "HINAMORIMOD-HYOTEN_HYAKKASO_TOSHIRO.description": "敵全体に[gold]氷結[/gold]{Chill:diff()}を与える。"
+  "HINAMORIMOD-HYOTEN_HYAKKASO_TOSHIRO.description": "敵全体に[gold]氷結[/gold]{Chill:diff()}を与える。",
+  "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.title": "千年氷牢",
+  "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n敵全体に[gold]氷結[/gold]{Chill:diff()}を与える。"
 }

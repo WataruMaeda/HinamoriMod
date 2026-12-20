@@ -158,5 +158,7 @@
   "HINAMORIMOD-RYUSENKA_TOSHIRO.title": "Ryusenka",
   "HINAMORIMOD-RYUSENKA_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold].",
   "HINAMORIMOD-HYOTEN_HYAKKASO_TOSHIRO.title": "Hyoten Hyakkaso",
-  "HINAMORIMOD-HYOTEN_HYAKKASO_TOSHIRO.description": "Apply {Chill:diff()} [gold]Chill[/gold] to ALL enemies."
+  "HINAMORIMOD-HYOTEN_HYAKKASO_TOSHIRO.description": "Apply {Chill:diff()} [gold]Chill[/gold] to ALL enemies.",
+  "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.title": "Sennen Hyoro",
+  "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply {Chill:diff()} [gold]Chill[/gold] to ALL enemies."
 }
