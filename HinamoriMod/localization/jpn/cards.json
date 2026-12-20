@@ -148,5 +148,9 @@
   "HINAMORIMOD-SOTEN_NI_ZASE_TOSHIRO.title": "霜天に坐せ",
   "HINAMORIMOD-SOTEN_NI_ZASE_TOSHIRO.description": "氷{Ice:diff()}を生成する。",
   "HINAMORIMOD-HYORINMARU_TOSHIRO.title": "氷輪丸",
-  "HINAMORIMOD-HYORINMARU_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Damage:diff()}ダメージを与える。\n氷結{Chill:diff()}を付与する。"
+  "HINAMORIMOD-HYORINMARU_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Damage:diff()}ダメージを与える。\n氷結{Chill:diff()}を付与する。",
+  "HINAMORIMOD-ICE_SHIELD_TOSHIRO.title": "氷の盾",
+  "HINAMORIMOD-ICE_SHIELD_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n氷{Ice}を生成する。",
+  "HINAMORIMOD-ICE_WALL_TOSHIRO.title": "氷の壁",
+  "HINAMORIMOD-ICE_WALL_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n氷{Ice}を生成する。"
 }

@@ -148,5 +148,9 @@
   "HINAMORIMOD-SOTEN_NI_ZASE_TOSHIRO.title": "Reign over the Frosted Heavens",
   "HINAMORIMOD-SOTEN_NI_ZASE_TOSHIRO.description": "Generate {Ice:diff()} Ice.",
   "HINAMORIMOD-HYORINMARU_TOSHIRO.title": "Hyorinmaru",
-  "HINAMORIMOD-HYORINMARU_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nDeal {Damage:diff()} damage.\nApply {Chill:diff()} Chill."
+  "HINAMORIMOD-HYORINMARU_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nDeal {Damage:diff()} damage.\nApply {Chill:diff()} Chill.",
+  "HINAMORIMOD-ICE_SHIELD_TOSHIRO.title": "Ice Shield",
+  "HINAMORIMOD-ICE_SHIELD_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nGenerate {Ice} Ice.",
+  "HINAMORIMOD-ICE_WALL_TOSHIRO.title": "Ice Wall",
+  "HINAMORIMOD-ICE_WALL_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nGenerate {Ice} Ice."
 }
