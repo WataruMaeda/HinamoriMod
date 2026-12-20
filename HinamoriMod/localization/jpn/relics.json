@@ -43,8 +43,5 @@
   "HINAMORIMOD-GLASSES_COOKIES.flavor": "隊長に喜んでもらいたくて焼いたクッキー。",
   "HINAMORIMOD-HYORINMARU_GUARD.title": "氷輪丸の鍔",
   "HINAMORIMOD-HYORINMARU_GUARD.description": "毎ターン、氷1を生成する。",
-  "HINAMORIMOD-HYORINMARU_GUARD.flavor": "氷雪系斬魄刀の鍔。",
-  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.title": "十番隊隊長羽織",
-  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.description": "各Act開始時、選択したエンシェントと同じエンシェントのレリックを、所持済みを除いてランダムに1個追加獲得する。",
-  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.flavor": "十番隊隊長の証。"
+  "HINAMORIMOD-HYORINMARU_GUARD.flavor": "氷雪系斬魄刀の鍔。"
 }

@@ -42,7 +42,7 @@ public class HitsugayaMod : PlaceholderCharacterModel
     ];
 
     /// <summary>初期レリック</summary>
-    public override IReadOnlyList<RelicModel> StartingRelics => [ModelDb.Relic<HyorinmaruGuard>(), ModelDb.Relic<SquadTenCaptainHaori>()];
+    public override IReadOnlyList<RelicModel> StartingRelics => [ModelDb.Relic<HyorinmaruGuard>()];
     public override CardPoolModel CardPool => ModelDb.CardPool<HitsugayaModCardPool>();
     public override RelicPoolModel RelicPool => ModelDb.RelicPool<HitsugayaModRelicPool>();
     public override PotionPoolModel PotionPool => ModelDb.PotionPool<HitsugayaModPotionPool>();

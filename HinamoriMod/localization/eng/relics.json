@@ -43,8 +43,5 @@
   "HINAMORIMOD-GLASSES_COOKIES.flavor": "Cookies baked to please her captain.",
   "HINAMORIMOD-HYORINMARU_GUARD.title": "Hyorinmaru's Guard",
   "HINAMORIMOD-HYORINMARU_GUARD.description": "Each turn, generate 1 Ice.",
-  "HINAMORIMOD-HYORINMARU_GUARD.flavor": "The guard of an ice-type Zanpakuto.",
-  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.title": "Squad Ten Captain's Haori",
-  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.description": "At the start of each Act, after choosing an Ancient relic, gain 1 additional random relic from the same Ancient, excluding relics you already own.",
-  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.flavor": "The mark of Squad Ten's captain."
+  "HINAMORIMOD-HYORINMARU_GUARD.flavor": "The guard of an ice-type Zanpakuto."
 }
