@@ -48,3 +48,5 @@
 
 ## 群鳥氷柱 TODO
 - 飛梅と同じTokenで具体クラス化済み。通常報酬・一般生成からの除外、AllEnemiesによる手動対象選択なしのUI・自動使用を検証する。OnPlayはEmberCmdのCombatTargets.NextItemとIsHittableを用いて各ヒットで再抽選する実装を追加済み。複数攻撃コマンドのフック・演出・同期を実機検証する。卍解中の生成経路も未実装。ビルド・実機未検証。
+
+- 竜霰架のカード画像確定・日番谷Drive保存済み（`ryusenka_toshiro.png`、668×508 RGBA）。カード本体は未実装。
