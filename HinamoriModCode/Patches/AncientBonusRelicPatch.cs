@@ -5,6 +5,7 @@ using System.Reflection;
 using System.Threading.Tasks;
 using HarmonyLib;
 using HinamoriMod.HinamoriModCode.Relics;
+using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Relics;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
@@ -47,14 +48,15 @@ public static class AncientBonusRelicPatch
             return;
 
         var starter = player.Relics.OfType<SquadFiveLieutenantBadge>().FirstOrDefault();
-        if (starter == null)
+        var haori = player.Relics.OfType<SquadTenCaptainHaori>().FirstOrDefault();
+        if (starter == null && haori == null)
         {
             Godot.GD.Print("[HinamoriMod] Ancient bonus skipped: lieutenant badge missing");
             return;
         }
 
         int currentAct = player.RunState.CurrentActIndex;
-        if (starter.AncientBonusCount > currentAct)
+        if (Math.Max(starter?.AncientBonusCount ?? 0, haori?.AncientBonusCount ?? 0) > currentAct)
         {
             Godot.GD.Print("[HinamoriMod] Ancient bonus skipped: already granted for act " + currentAct);
             return;
@@ -122,8 +124,16 @@ public static class AncientBonusRelicPatch
 
         Godot.GD.Print("[HinamoriMod] Ancient bonus selected: " + bonus.Id);
         await RelicCmd.Obtain(bonus, player);
-        starter.AncientBonusCount = currentAct + 1;
-        starter.Flash();
+        if (starter != null)
+        {
+            starter.AncientBonusCount = currentAct + 1;
+            starter.Flash();
+        }
+        if (haori != null)
+        {
+            haori.AncientBonusCount = currentAct + 1;
+            haori.Flash();
+        }
         Godot.GD.Print("[HinamoriMod] Ancient bonus granted: " + bonus.Id);
     }
 }

@@ -6,6 +6,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
 using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Relics;
 
 namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Commands;
 
@@ -27,7 +28,8 @@ public static class IceCmd
         return true;
     }
 
-    public static int Capacity(Player player) => 1;
+    public static int Capacity(Player player) => 1 +
+        (player.Relics.OfType<HyorinmaruGuard>().Any() ? HyorinmaruGuard.ExtraCapacity : 0);
 
     public static async Task Generate(PlayerChoiceContext context, Player player, int amount, CardPlay cardPlay)
     {

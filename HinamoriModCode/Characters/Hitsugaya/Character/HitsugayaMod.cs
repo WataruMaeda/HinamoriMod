@@ -3,7 +3,7 @@ using BaseLib.Utils.NodeFactories;
 using Godot;
 using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Cards;
 using HinamoriMod.HinamoriModCode.Extensions;
-using HinamoriMod.HinamoriModCode.Relics;
+using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Relics;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
@@ -42,7 +42,7 @@ public class HitsugayaMod : PlaceholderCharacterModel
     ];
 
     /// <summary>初期レリック</summary>
-    public override IReadOnlyList<RelicModel> StartingRelics => [];
+    public override IReadOnlyList<RelicModel> StartingRelics => [ModelDb.Relic<HyorinmaruGuard>(), ModelDb.Relic<SquadTenCaptainHaori>()];
     public override CardPoolModel CardPool => ModelDb.CardPool<HitsugayaModCardPool>();
     public override RelicPoolModel RelicPool => ModelDb.RelicPool<HitsugayaModRelicPool>();
     public override PotionPoolModel PotionPool => ModelDb.PotionPool<HitsugayaModPotionPool>();
