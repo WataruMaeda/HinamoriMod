@@ -29,11 +29,13 @@
 | 氷竜旋尾 | Attack | 1 | 敵全体12ダメージ | 敵全体16ダメージ |
 | 氷竜旋尾・絶空 | Attack | 2 | 敵全体15ダメージ、氷結10 | 敵全体18ダメージ、氷結15 |
 | 千年氷牢 | Skill | 1 | 12ブロック、敵全体氷結5 | 16ブロック、敵全体氷結8 |
-| 氷天百花葬 | Skill | 2 | 敵全体氷結20 | 敵全体氷結30 |
+| 氷天百華葬 | Skill | 2 | 敵全体氷結20 | 敵全体氷結30 |
 
 群鳥氷柱: `GunchoTsuraraToshiro` の具体クラス（Token）・日英翻訳・ランダム攻撃処理追加済み（未検証）。卍解生成経路は未実装。画像 `guncho_tsurara_toshiro.png` はDrive確定済み。
 
 竜霰架: `RyusenkaToshiro`（Token）、英語名 Ryusenka。C#・日英翻訳追加済み（未検証）。画像 `ryusenka_toshiro.png` はDrive確定済み。卍解生成経路は未実装。
+
+氷天百華葬: `HyotenHyakkasoToshiro`（Token）、英語名 Hyoten Hyakkaso。C#・日英翻訳追加済み（未検証）。画像 `hyoten_hyakkaso_toshiro.png` はDrive保存済み。卍解生成経路は未実装。
 
 ## 完成した卍解専用カード（3枚、確定）
 通常報酬なし（CardRarity.Token）。手動使用ではなく指定ターン終了時に順番に自動使用。EN支払いなし。
