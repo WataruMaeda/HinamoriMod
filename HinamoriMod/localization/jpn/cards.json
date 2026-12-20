@@ -168,5 +168,7 @@
   "HINAMORIMOD-SHINKU_TASO_HYOHEKI_TOSHIRO.title": "真空多層氷壁",
   "HINAMORIMOD-SHINKU_TASO_HYOHEKI_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Block:diff()}[gold]ブロック[/gold]を得る。",
   "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.title": "真空の氷刃",
-  "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Damage:diff()}ダメージを与える。"
+  "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Damage:diff()}ダメージを与える。",
+  "HINAMORIMOD-ICE_MIST_TOSHIRO.title": "氷の霧",
+  "HINAMORIMOD-ICE_MIST_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n次のターン開始時に[gold]ブロック[/gold]を失わない。"
 }

@@ -168,5 +168,7 @@
   "HINAMORIMOD-SHINKU_TASO_HYOHEKI_TOSHIRO.title": "Shinku Taso Hyoheki",
   "HINAMORIMOD-SHINKU_TASO_HYOHEKI_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nGain {Block:diff()} [gold]Block[/gold].",
   "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.title": "Shinku no Hyojin",
-  "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nDeal {Damage:diff()} damage."
+  "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nDeal {Damage:diff()} damage.",
+  "HINAMORIMOD-ICE_MIST_TOSHIRO.title": "Ice Mist",
+  "HINAMORIMOD-ICE_MIST_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nBlock is not removed at the start of your next turn."
 }
