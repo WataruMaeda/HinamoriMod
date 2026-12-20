@@ -18,6 +18,7 @@
 | 氷の盾 | Skill | Common | 1→1 | 6→8ブロック、氷1生成 | C#・日英翻訳追加済・未検証（IceShieldToshiro、Ice Shield） |
 | 氷の壁 | Skill | Uncommon | 2→2 | 10→12ブロック、氷2生成 | C#・日英翻訳追加済・未検証（IceWallToshiro、Ice Wall） |
 | 真空多層氷壁 | Skill | Uncommon | 1→1 | 氷2消費、18→24ブロック | C#・日英翻訳追加済・未検証（ShinkuTasoHyohekiToshiro、Shinku Taso Hyoheki、画像 shinku_taso_hyoheki_toshiro.png はDrive保存済） |
+| 真空の氷刃 | Attack | Uncommon | 1→1 | 氷2消費、20→26ダメージ | C#・日英翻訳追加済・未検証（ShinkuNoHyojinToshiro、Shinku no Hyojin、画像 shinku_no_hyojin_toshiro.png はDrive保存済） |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。 | 確定 |
 
 ## 卍解専用カード（6枚、暫定確定）

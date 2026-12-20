@@ -166,5 +166,7 @@
   "HINAMORIMOD-HYORYU_SENBI_ZEKU_TOSHIRO.title": "氷竜旋尾・絶空",
   "HINAMORIMOD-HYORYU_SENBI_ZEKU_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。\n敵全体に[gold]氷結[/gold]{Chill:diff()}を与える。",
   "HINAMORIMOD-SHINKU_TASO_HYOHEKI_TOSHIRO.title": "真空多層氷壁",
-  "HINAMORIMOD-SHINKU_TASO_HYOHEKI_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Block:diff()}[gold]ブロック[/gold]を得る。"
+  "HINAMORIMOD-SHINKU_TASO_HYOHEKI_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Block:diff()}[gold]ブロック[/gold]を得る。",
+  "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.title": "真空の氷刃",
+  "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Damage:diff()}ダメージを与える。"
 }
