@@ -76,5 +76,8 @@
   "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.smartDescription": "このターン、破道・縛道の詠唱コストを0にする。",
   "HINAMORIMOD-ICE_POWER.title": "氷",
   "HINAMORIMOD-ICE_POWER.description": "ターン終了時、氷1個につき2ブロックを得る。",
-  "HINAMORIMOD-ICE_POWER.smartDescription": "ターン終了時、氷1個につき2ブロックを得る。"
+  "HINAMORIMOD-ICE_POWER.smartDescription": "ターン終了時、氷1個につき2ブロックを得る。",
+  "HINAMORIMOD-CHILL_POWER.title": "氷結",
+  "HINAMORIMOD-CHILL_POWER.description": "1スタックにつき攻撃ダメージが2%減少する（最大100%）。",
+  "HINAMORIMOD-CHILL_POWER.smartDescription": "1スタックにつき攻撃ダメージが2%減少する（最大100%）。"
 }

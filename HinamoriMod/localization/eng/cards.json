@@ -144,5 +144,9 @@
   "HINAMORIMOD-SHUNPO_TOSHIRO.title": "Shunpo",
   "HINAMORIMOD-SHUNPO_TOSHIRO.description": "Gain {Block:diff()} Block.",
   "HINAMORIMOD-ICE_BLADE_TOSHIRO.title": "Ice Blade",
-  "HINAMORIMOD-ICE_BLADE_TOSHIRO.description": "Deal {Damage:diff()} damage.\nGenerate {Ice:diff()} [gold]Ice[/gold]."
+  "HINAMORIMOD-ICE_BLADE_TOSHIRO.description": "Deal {Damage:diff()} damage.\nGenerate {Ice:diff()} [gold]Ice[/gold].",
+  "HINAMORIMOD-SOTEN_NI_ZASE_TOSHIRO.title": "Reign over the Frosted Heavens",
+  "HINAMORIMOD-SOTEN_NI_ZASE_TOSHIRO.description": "Generate {Ice:diff()} Ice.",
+  "HINAMORIMOD-HYORINMARU_TOSHIRO.title": "Hyorinmaru",
+  "HINAMORIMOD-HYORINMARU_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nDeal {Damage:diff()} damage.\nApply {Chill:diff()} Chill."
 }

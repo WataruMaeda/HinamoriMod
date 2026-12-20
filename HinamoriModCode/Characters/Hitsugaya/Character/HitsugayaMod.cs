@@ -37,8 +37,8 @@ public class HitsugayaMod : PlaceholderCharacterModel
         ModelDb.Card<ShunpoToshiro>(),
         ModelDb.Card<ShunpoToshiro>(),
         ModelDb.Card<ShunpoToshiro>(),
-        ModelDb.Card<ShunpoToshiro>(),
-        ModelDb.Card<SlashToshiro>()
+        ModelDb.Card<SotenNiZaseToshiro>(),
+        ModelDb.Card<HyorinmaruToshiro>()
     ];
 
     /// <summary>初期レリック</summary>

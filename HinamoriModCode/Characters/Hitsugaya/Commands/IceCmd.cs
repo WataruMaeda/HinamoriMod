@@ -15,6 +15,18 @@ namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Commands;
 /// </summary>
 public static class IceCmd
 {
+    public static int Count(Player player) => player.Creature.GetPower<IcePower>()?.Amount ?? 0;
+
+    /// <summary>氷をコストとして消費する。解放ブロックは発生しない。</summary>
+    public static async Task<bool> Spend(PlayerChoiceContext context, Player player, int amount, CardPlay play)
+    {
+        if (amount <= 0) return true;
+        var power = player.Creature.GetPower<IcePower>();
+        if (power == null || power.Amount < amount) return false;
+        await PowerCmd.ModifyAmount(context, power, -amount, player.Creature, play.Card);
+        return true;
+    }
+
     public static int Capacity(Player player) => 1;
 
     public static async Task Generate(PlayerChoiceContext context, Player player, int amount, CardPlay cardPlay)

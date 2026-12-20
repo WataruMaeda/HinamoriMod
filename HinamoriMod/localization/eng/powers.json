@@ -76,5 +76,8 @@
   "HINAMORIMOD-POTION_FREE_KIDO_CHANT_POWER.smartDescription": "Hado and Bakudo cost 0 Chant this turn.",
   "HINAMORIMOD-ICE_POWER.title": "Ice",
   "HINAMORIMOD-ICE_POWER.description": "At the end of your turn, gain 2 Block per Ice.",
-  "HINAMORIMOD-ICE_POWER.smartDescription": "At the end of your turn, gain 2 Block per Ice."
+  "HINAMORIMOD-ICE_POWER.smartDescription": "At the end of your turn, gain 2 Block per Ice.",
+  "HINAMORIMOD-CHILL_POWER.title": "Chill",
+  "HINAMORIMOD-CHILL_POWER.description": "Attack damage is reduced by 2% per stack (maximum 100%).",
+  "HINAMORIMOD-CHILL_POWER.smartDescription": "Attack damage is reduced by 2% per stack (maximum 100%)."
 }
