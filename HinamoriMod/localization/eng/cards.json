@@ -164,5 +164,7 @@
   "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.title": "Hyoryu Senbi",
   "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies.",
   "HINAMORIMOD-HYORYU_SENBI_ZEKU_TOSHIRO.title": "Hyoryu Senbi Zeku",
-  "HINAMORIMOD-HYORYU_SENBI_ZEKU_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies.\nApply {Chill:diff()} [gold]Chill[/gold] to ALL enemies."
+  "HINAMORIMOD-HYORYU_SENBI_ZEKU_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies.\nApply {Chill:diff()} [gold]Chill[/gold] to ALL enemies.",
+  "HINAMORIMOD-SHINKU_TASO_HYOHEKI_TOSHIRO.title": "Shinku Taso Hyoheki",
+  "HINAMORIMOD-SHINKU_TASO_HYOHEKI_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nGain {Block:diff()} [gold]Block[/gold]."
 }
