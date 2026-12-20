@@ -162,5 +162,7 @@
   "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.title": "Sennen Hyoro",
   "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply {Chill:diff()} [gold]Chill[/gold] to ALL enemies.",
   "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.title": "Hyoryu Senbi",
-  "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies."
+  "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies.",
+  "HINAMORIMOD-HYORYU_SENBI_ZEKU_TOSHIRO.title": "Hyoryu Senbi Zeku",
+  "HINAMORIMOD-HYORYU_SENBI_ZEKU_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies.\nApply {Chill:diff()} [gold]Chill[/gold] to ALL enemies."
 }

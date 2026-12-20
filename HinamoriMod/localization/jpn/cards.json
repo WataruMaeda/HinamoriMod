@@ -162,5 +162,7 @@
   "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.title": "千年氷牢",
   "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n敵全体に[gold]氷結[/gold]{Chill:diff()}を与える。",
   "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.title": "氷竜旋尾",
-  "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。"
+  "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。",
+  "HINAMORIMOD-HYORYU_SENBI_ZEKU_TOSHIRO.title": "氷竜旋尾・絶空",
+  "HINAMORIMOD-HYORYU_SENBI_ZEKU_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。\n敵全体に[gold]氷結[/gold]{Chill:diff()}を与える。"
 }

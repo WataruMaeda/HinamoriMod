@@ -40,6 +40,8 @@
 
 氷竜旋尾: `HyoryuSenbiToshiro`（Token）、英語名 Hyoryu Senbi。C#・日英翻訳追加済み（未検証）。画像 `hyoryu_senbi_toshiro.png` はDrive保存済み。卍解生成経路は未実装。
 
+氷竜旋尾・絶空: `HyoryuSenbiZekuToshiro`（Token）、英語名 Hyoryu Senbi Zeku。C#・日英翻訳追加済み（未検証）。画像 `hyoryu_senbi_zeku_toshiro.png` はDrive保存済み。卍解生成経路は未実装。
+
 ## 完成した卍解専用カード（3枚、確定）
 通常報酬なし（CardRarity.Token）。手動使用ではなく指定ターン終了時に順番に自動使用。EN支払いなし。
 | 順番 | 名前 | 効果 |
