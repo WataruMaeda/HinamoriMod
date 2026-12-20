@@ -160,5 +160,7 @@
   "HINAMORIMOD-HYOTEN_HYAKKASO_TOSHIRO.title": "氷天百華葬",
   "HINAMORIMOD-HYOTEN_HYAKKASO_TOSHIRO.description": "敵全体に[gold]氷結[/gold]{Chill:diff()}を与える。",
   "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.title": "千年氷牢",
-  "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n敵全体に[gold]氷結[/gold]{Chill:diff()}を与える。"
+  "HINAMORIMOD-SENNEN_HYORO_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n敵全体に[gold]氷結[/gold]{Chill:diff()}を与える。",
+  "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.title": "氷竜旋尾",
+  "HINAMORIMOD-HYORYU_SENBI_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。"
 }
