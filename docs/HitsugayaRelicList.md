@@ -9,4 +9,4 @@
 
 氷輪丸の鍔の説明文にはスロット数を記載しない。クラス名: HyorinmaruGuard。英語名: Hyorinmaru's Guard。画像は仮素材。卍解時の自動生成停止はTODO。強化版・追加レリック未設定。
 
-羽織の説明文は本体 PHYLACTERY_UNBOUND（解き放たれし霊箱）の文型を参考にする。上記は表示文案であり、実際の変数・キーワード登録は実装時に確認する。
+羽織の説明文は本体 PHYLACTERY_UNBOUND（解き放たれし霊箱）の文型を参考にする。上記は表示文案であり、日英ローカライズを先行追加済み。ID: SQUAD_TEN_CAPTAIN_HAORI。変数 StartOfCombat=10、StartOfTurn=1 のC#登録とキーワード表示は実装時に確認する。

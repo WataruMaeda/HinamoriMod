@@ -43,5 +43,7 @@
   "HINAMORIMOD-GLASSES_COOKIES.flavor": "Cookies baked to please her captain.",
   "HINAMORIMOD-HYORINMARU_GUARD.title": "Hyorinmaru's Guard",
   "HINAMORIMOD-HYORINMARU_GUARD.description": "Each turn, generate 1 Ice.",
-  "HINAMORIMOD-HYORINMARU_GUARD.flavor": "The guard of an ice-type Zanpakuto."
+  "HINAMORIMOD-HYORINMARU_GUARD.flavor": "The guard of an ice-type Zanpakuto.",
+  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.title": "Squad Ten Captain's Haori",
+  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.description": "At the start of combat, [gold]Ice Doll[/gold] [blue]{StartOfCombat}[/blue]. At the start of your turn, [gold]Ice Doll[/gold] [blue]{StartOfTurn}[/blue]."
 }

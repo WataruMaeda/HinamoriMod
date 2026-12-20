@@ -43,5 +43,7 @@
   "HINAMORIMOD-GLASSES_COOKIES.flavor": "隊長に喜んでもらいたくて焼いたクッキー。",
   "HINAMORIMOD-HYORINMARU_GUARD.title": "氷輪丸の鍔",
   "HINAMORIMOD-HYORINMARU_GUARD.description": "毎ターン、氷1を生成する。",
-  "HINAMORIMOD-HYORINMARU_GUARD.flavor": "氷雪系斬魄刀の鍔。"
+  "HINAMORIMOD-HYORINMARU_GUARD.flavor": "氷雪系斬魄刀の鍔。",
+  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.title": "十番隊隊長羽織",
+  "HINAMORIMOD-SQUAD_TEN_CAPTAIN_HAORI.description": "戦闘開始時、[gold]氷の人形[/gold][blue]{StartOfCombat}[/blue]。ターン開始時、[gold]氷の人形[/gold][blue]{StartOfTurn}[/blue]"
 }
