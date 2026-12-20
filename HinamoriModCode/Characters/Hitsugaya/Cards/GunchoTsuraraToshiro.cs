@@ -14,9 +14,8 @@ namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Cards;
 /// 群鳥氷柱。1EN。ランダムな敵に3ダメージを6回与える。
 /// 強化で8回。エセリアル・廃棄。卍解専用。
 /// </summary>
-// TODO: 特殊カードの登録・報酬除外用レアリティと対象指定を本体APIで確認する。
-// 未完成カードを通常プールに登録しないため、確認完了までは抽象クラスとする。
-public abstract class GunchoTsuraraToshiro : HitsugayaModCard
+// TODO: Tokenの一般生成除外と対象指定のUI・自動使用時の挙動を実機確認する。
+public class GunchoTsuraraToshiro : HitsugayaModCard
 {
     public override IEnumerable<CardKeyword> CanonicalKeywords =>
         [CardKeyword.Ethereal, CardKeyword.Exhaust];
@@ -24,8 +23,8 @@ public abstract class GunchoTsuraraToshiro : HitsugayaModCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(3m, ValueProp.Move), new HitCountVar(6)];
 
-    protected GunchoTsuraraToshiro(CardRarity rarity, TargetType target)
-        : base(1, CardType.Attack, rarity, target) { }
+    public GunchoTsuraraToshiro()
+        : base(1, CardType.Attack, CardRarity.Token, TargetType.AllEnemies) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
