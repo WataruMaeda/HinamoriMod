@@ -172,5 +172,8 @@
   "HINAMORIMOD-ICE_MIST_TOSHIRO.title": "氷の霧",
   "HINAMORIMOD-ICE_MIST_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n次のターン開始時に[gold]ブロック[/gold]を失わない。",
   "HINAMORIMOD-MEDIATION_TOSHIRO.title": "仲裁",
-  "HINAMORIMOD-MEDIATION_TOSHIRO.description": "毎ターン、最初に受ける攻撃ダメージを半減する。"
+  "HINAMORIMOD-MEDIATION_TOSHIRO.description": "毎ターン、最初に受ける攻撃ダメージを半減する。",
+  "HINAMORIMOD-NIGHTMARE_TOSHIRO.title": "悪夢",
+  "HINAMORIMOD-NIGHTMARE_TOSHIRO.description": "カードを1枚選ぶ。\n次のターン、そのカードのコピーを3枚[gold]手札[/gold]に加える。",
+  "HINAMORIMOD-NIGHTMARE_TOSHIRO.selectionScreenPrompt": "カードを1枚選ぶ。"
 }

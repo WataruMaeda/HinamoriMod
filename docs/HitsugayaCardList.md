@@ -21,6 +21,7 @@
 | 真空の氷刃 | Attack | Uncommon | 1→1 | 氷2消費、20→26ダメージ | C#・日英翻訳追加済・未検証（ShinkuNoHyojinToshiro、Shinku no Hyojin、画像 shinku_no_hyojin_toshiro.png はDrive保存済） |
 | 氷の霧 | Skill | Uncommon | 1→1 | 7→10ブロック、次のターン開始時にブロックを失わない | C#・日英翻訳追加済・未検証（IceMistToshiro、Ice Mist、画像 ice_mist_toshiro.png はDrive保存済） |
 | 仲裁 | Power | Rare | 2→1 | 毎ターン最初の攻撃ヒットをブロック前に半減、重複で回数増加 | カード・パワー枠・日英翻訳追加、効果接続TODO（MediationToshiro、Mediation） |
+| 悪夢 | Skill | Rare | 3→2 | 手札1枚を選択、次ターンにコピー3枚を手札に加える。廃棄 | カード枠・選択・日英翻訳追加、複製TODO（NightmareToshiro、Nightmare） |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。 | 確定 |
 
 ## 卍解専用カード（6枚、暫定確定）

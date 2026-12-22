@@ -172,5 +172,8 @@
   "HINAMORIMOD-ICE_MIST_TOSHIRO.title": "Ice Mist",
   "HINAMORIMOD-ICE_MIST_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nBlock is not removed at the start of your next turn.",
   "HINAMORIMOD-MEDIATION_TOSHIRO.title": "Mediation",
-  "HINAMORIMOD-MEDIATION_TOSHIRO.description": "Each turn, halve the damage of the first attack hit you receive."
+  "HINAMORIMOD-MEDIATION_TOSHIRO.description": "Each turn, halve the damage of the first attack hit you receive.",
+  "HINAMORIMOD-NIGHTMARE_TOSHIRO.title": "Nightmare",
+  "HINAMORIMOD-NIGHTMARE_TOSHIRO.description": "Choose a card in your hand.\nNext turn, add 3 copies of that card into your hand.",
+  "HINAMORIMOD-NIGHTMARE_TOSHIRO.selectionScreenPrompt": "Choose a card."
 }
