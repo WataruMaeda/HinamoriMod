@@ -79,5 +79,8 @@
   "HINAMORIMOD-ICE_POWER.smartDescription": "At the end of your turn, gain 2 Block per Ice.",
   "HINAMORIMOD-CHILL_POWER.title": "Chill",
   "HINAMORIMOD-CHILL_POWER.description": "Attack damage is reduced by 2% per stack (maximum 100%).",
-  "HINAMORIMOD-CHILL_POWER.smartDescription": "Attack damage is reduced by 2% per stack (maximum 100%)."
+  "HINAMORIMOD-CHILL_POWER.smartDescription": "Attack damage is reduced by 2% per stack (maximum 100%).",
+  "HINAMORIMOD-MEDIATION_POWER.title": "Mediation",
+  "HINAMORIMOD-MEDIATION_POWER.description": "Each turn, halve the damage of the first {Amount} attack hits you receive before Block.",
+  "HINAMORIMOD-MEDIATION_POWER.smartDescription": "Each turn, halve the damage of the first {Amount} attack hits you receive before Block."
 }

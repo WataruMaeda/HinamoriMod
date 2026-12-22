@@ -170,5 +170,7 @@
   "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.title": "真空の氷刃",
   "HINAMORIMOD-SHINKU_NO_HYOJIN_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Damage:diff()}ダメージを与える。",
   "HINAMORIMOD-ICE_MIST_TOSHIRO.title": "氷の霧",
-  "HINAMORIMOD-ICE_MIST_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n次のターン開始時に[gold]ブロック[/gold]を失わない。"
+  "HINAMORIMOD-ICE_MIST_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n次のターン開始時に[gold]ブロック[/gold]を失わない。",
+  "HINAMORIMOD-MEDIATION_TOSHIRO.title": "仲裁",
+  "HINAMORIMOD-MEDIATION_TOSHIRO.description": "毎ターン、最初に受ける攻撃ダメージを半減する。"
 }
