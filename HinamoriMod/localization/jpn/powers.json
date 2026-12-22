@@ -82,5 +82,11 @@
   "HINAMORIMOD-CHILL_POWER.smartDescription": "1スタックにつき攻撃ダメージが2%減少する（最大100%）。",
   "HINAMORIMOD-MEDIATION_POWER.title": "仲裁",
   "HINAMORIMOD-MEDIATION_POWER.description": "毎ターン、最初の{Amount}回の攻撃ダメージをブロック計算前に半減する。",
-  "HINAMORIMOD-MEDIATION_POWER.smartDescription": "毎ターン、最初の{Amount}回の攻撃ダメージをブロック計算前に半減する。"
+  "HINAMORIMOD-MEDIATION_POWER.smartDescription": "毎ターン、最初の{Amount}回の攻撃ダメージをブロック計算前に半減する。",
+  "HINAMORIMOD-RAGE_PENDING_POWER.title": "激昂の予兆",
+  "HINAMORIMOD-RAGE_PENDING_POWER.description": "次のターン、激昂する。",
+  "HINAMORIMOD-RAGE_PENDING_POWER.smartDescription": "次のターン、激昂する。",
+  "HINAMORIMOD-RAGE_ACTIVE_POWER.title": "激昂",
+  "HINAMORIMOD-RAGE_ACTIVE_POWER.description": "このターン、アタックのダメージが2倍になり、ブロックを得られない。",
+  "HINAMORIMOD-RAGE_ACTIVE_POWER.smartDescription": "このターン、アタックのダメージが2倍になり、ブロックを得られない。"
 }

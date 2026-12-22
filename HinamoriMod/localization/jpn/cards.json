@@ -175,5 +175,7 @@
   "HINAMORIMOD-MEDIATION_TOSHIRO.description": "毎ターン、最初に受ける攻撃ダメージを半減する。",
   "HINAMORIMOD-NIGHTMARE_TOSHIRO.title": "悪夢",
   "HINAMORIMOD-NIGHTMARE_TOSHIRO.description": "カードを1枚選ぶ。\n次のターン、そのカードのコピーを3枚[gold]手札[/gold]に加える。",
-  "HINAMORIMOD-NIGHTMARE_TOSHIRO.selectionScreenPrompt": "カードを1枚選ぶ。"
+  "HINAMORIMOD-NIGHTMARE_TOSHIRO.selectionScreenPrompt": "カードを1枚選ぶ。",
+  "HINAMORIMOD-RAGE_TOSHIRO.title": "激昂",
+  "HINAMORIMOD-RAGE_TOSHIRO.description": "次のターン、アタックで与えるダメージが2倍になるが、[gold]ブロック[/gold]を得られない。"
 }

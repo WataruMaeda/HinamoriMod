@@ -82,5 +82,11 @@
   "HINAMORIMOD-CHILL_POWER.smartDescription": "Attack damage is reduced by 2% per stack (maximum 100%).",
   "HINAMORIMOD-MEDIATION_POWER.title": "Mediation",
   "HINAMORIMOD-MEDIATION_POWER.description": "Each turn, halve the damage of the first {Amount} attack hits you receive before Block.",
-  "HINAMORIMOD-MEDIATION_POWER.smartDescription": "Each turn, halve the damage of the first {Amount} attack hits you receive before Block."
+  "HINAMORIMOD-MEDIATION_POWER.smartDescription": "Each turn, halve the damage of the first {Amount} attack hits you receive before Block.",
+  "HINAMORIMOD-RAGE_PENDING_POWER.title": "Impending Rage",
+  "HINAMORIMOD-RAGE_PENDING_POWER.description": "Become enraged next turn.",
+  "HINAMORIMOD-RAGE_PENDING_POWER.smartDescription": "Become enraged next turn.",
+  "HINAMORIMOD-RAGE_ACTIVE_POWER.title": "Rage",
+  "HINAMORIMOD-RAGE_ACTIVE_POWER.description": "This turn, your Attacks deal double damage and you cannot gain Block.",
+  "HINAMORIMOD-RAGE_ACTIVE_POWER.smartDescription": "This turn, your Attacks deal double damage and you cannot gain Block."
 }

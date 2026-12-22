@@ -175,5 +175,7 @@
   "HINAMORIMOD-MEDIATION_TOSHIRO.description": "Each turn, halve the damage of the first attack hit you receive.",
   "HINAMORIMOD-NIGHTMARE_TOSHIRO.title": "Nightmare",
   "HINAMORIMOD-NIGHTMARE_TOSHIRO.description": "Choose a card in your hand.\nNext turn, add 3 copies of that card into your hand.",
-  "HINAMORIMOD-NIGHTMARE_TOSHIRO.selectionScreenPrompt": "Choose a card."
+  "HINAMORIMOD-NIGHTMARE_TOSHIRO.selectionScreenPrompt": "Choose a card.",
+  "HINAMORIMOD-RAGE_TOSHIRO.title": "Rage",
+  "HINAMORIMOD-RAGE_TOSHIRO.description": "Next turn, your Attacks deal double damage, but you cannot gain [gold]Block[/gold]."
 }
