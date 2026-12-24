@@ -179,5 +179,7 @@
   "HINAMORIMOD-RAGE_TOSHIRO.title": "Rage",
   "HINAMORIMOD-RAGE_TOSHIRO.description": "Next turn, your Attacks deal double damage, but you cannot gain [gold]Block[/gold].",
   "HINAMORIMOD-FINISHING_BLOW_TOSHIRO.title": "Finishing Blow",
-  "HINAMORIMOD-FINISHING_BLOW_TOSHIRO.description": "Deal {Damage:diff()} damage.\n[gold]Fatal[/gold]: Gain an additional card reward."
+  "HINAMORIMOD-FINISHING_BLOW_TOSHIRO.description": "Deal {Damage:diff()} damage.\n[gold]Fatal[/gold]: Gain an additional card reward.",
+  "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.title": "Winter Fireworks",
+  "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.description": "Reduce damage you receive by 1."
 }

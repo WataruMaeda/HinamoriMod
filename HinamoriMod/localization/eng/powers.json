@@ -88,5 +88,8 @@
   "HINAMORIMOD-RAGE_PENDING_POWER.smartDescription": "Become enraged next turn.",
   "HINAMORIMOD-RAGE_ACTIVE_POWER.title": "Rage",
   "HINAMORIMOD-RAGE_ACTIVE_POWER.description": "This turn, your Attacks deal double damage and you cannot gain Block.",
-  "HINAMORIMOD-RAGE_ACTIVE_POWER.smartDescription": "This turn, your Attacks deal double damage and you cannot gain Block."
+  "HINAMORIMOD-RAGE_ACTIVE_POWER.smartDescription": "This turn, your Attacks deal double damage and you cannot gain Block.",
+  "HINAMORIMOD-WINTER_FIREWORKS_POWER.title": "Winter Fireworks",
+  "HINAMORIMOD-WINTER_FIREWORKS_POWER.description": "Reduce damage you receive by {Amount}.",
+  "HINAMORIMOD-WINTER_FIREWORKS_POWER.smartDescription": "Reduce damage you receive by {Amount}."
 }

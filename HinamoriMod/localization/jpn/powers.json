@@ -88,5 +88,8 @@
   "HINAMORIMOD-RAGE_PENDING_POWER.smartDescription": "次のターン、激昂する。",
   "HINAMORIMOD-RAGE_ACTIVE_POWER.title": "激昂",
   "HINAMORIMOD-RAGE_ACTIVE_POWER.description": "このターン、アタックのダメージが2倍になり、ブロックを得られない。",
-  "HINAMORIMOD-RAGE_ACTIVE_POWER.smartDescription": "このターン、アタックのダメージが2倍になり、ブロックを得られない。"
+  "HINAMORIMOD-RAGE_ACTIVE_POWER.smartDescription": "このターン、アタックのダメージが2倍になり、ブロックを得られない。",
+  "HINAMORIMOD-WINTER_FIREWORKS_POWER.title": "冬の花火",
+  "HINAMORIMOD-WINTER_FIREWORKS_POWER.description": "受けるダメージを{Amount}減らす。",
+  "HINAMORIMOD-WINTER_FIREWORKS_POWER.smartDescription": "受けるダメージを{Amount}減らす。"
 }

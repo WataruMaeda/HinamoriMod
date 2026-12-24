@@ -24,6 +24,7 @@
 | 悪夢 | Skill | Rare | 3→2 | 手札1枚を選択、次ターンにコピー3枚を手札に加える。廃棄 | カード枠・選択・日英翻訳追加、複製TODO（NightmareToshiro、Nightmare） |
 | 激昂 | Skill | Rare | 1→0 | 次ターンのアタックダメージ2倍、ブロック獲得不可。廃棄 | 予約・倍率追加、ブロック禁止TODO（RageToshiro、Rage） |
 | とどめの一撃 | Attack | Rare（暫定） | 2→2（暫定） | 15→20ダメージ、リーサル時追加カード報酬。廃棄（暫定） | 攻撃・日英翻訳追加、狩猟準拠のリーサル・報酬TODO（FinishingBlowToshiro、Finishing Blow） |
+| 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷含む） | カード・パワー枠・日英翻訳追加、軽減接続TODO（WinterFireworksToshiro、Winter Fireworks） |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。 | 確定 |
 
 ## 卍解専用カード（6枚、暫定確定）
