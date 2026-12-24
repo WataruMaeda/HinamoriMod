@@ -177,5 +177,7 @@
   "HINAMORIMOD-NIGHTMARE_TOSHIRO.description": "カードを1枚選ぶ。\n次のターン、そのカードのコピーを3枚[gold]手札[/gold]に加える。",
   "HINAMORIMOD-NIGHTMARE_TOSHIRO.selectionScreenPrompt": "カードを1枚選ぶ。",
   "HINAMORIMOD-RAGE_TOSHIRO.title": "激昂",
-  "HINAMORIMOD-RAGE_TOSHIRO.description": "次のターン、アタックで与えるダメージが2倍になるが、[gold]ブロック[/gold]を得られない。"
+  "HINAMORIMOD-RAGE_TOSHIRO.description": "次のターン、アタックで与えるダメージが2倍になるが、[gold]ブロック[/gold]を得られない。",
+  "HINAMORIMOD-FINISHING_BLOW_TOSHIRO.title": "とどめの一撃",
+  "HINAMORIMOD-FINISHING_BLOW_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]リーサル[/gold]時、追加のカード報酬を獲得する。"
 }
