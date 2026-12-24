@@ -26,6 +26,8 @@
 | とどめの一撃 | Attack | Rare（暫定） | 2→2（暫定） | 15→20ダメージ、リーサル時追加カード報酬。廃棄（暫定） | 攻撃・日英翻訳追加、狩猟準拠のリーサル・報酬TODO（FinishingBlowToshiro、Finishing Blow） |
 | 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷含む） | カード・パワー枠・日英翻訳追加、軽減接続TODO（WinterFireworksToshiro、Winter Fireworks） |
 | 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
+| 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | C#・日英翻訳追加、人形生成TODO |
+| 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | C#・日英翻訳追加、人形生成TODO |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。 | 確定 |
 
 ## 卍解専用カード（6枚、暫定確定）
@@ -60,3 +62,5 @@
 | 3 | 四界氷結 | 敵全体20ダメージ、氷結100 |
 
 タイプ・強化仕様は未設定。通常カードの追加設計、古代カードは未着手。
+
+虚像（IllusionToshiro、Illusion）：Common、Skill、1EN、氷の人形5→8。奇襲（AmbushToshiro、Ambush）：Common、Attack、1EN、氷の人形3→5、単体7→10ダメージ。両カードのC#・日英翻訳追加。人形生成・HP増加・肩代わり等の共通処理は本体オスティAPI確認待ちTODO。現状、虚像は効果未接続、奇襲は攻撃のみ実行。ビルド・実機未検証。虚像画像Drive保存済み、奇襲画像未作成。
