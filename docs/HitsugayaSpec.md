@@ -66,3 +66,5 @@
 とどめの一撃（FinishingBlowToshiro、Finishing Blow、Attack、15→20ダメージ、氷消費なし）：リーサル時の追加カード報酬は本体の狩猟（THE_HUNT）に準拠する。2EN・Rare・廃棄は従前案の暫定値で、本体確認後に調整。攻撃・強化・日英翻訳追加済み（未検証）。リーサル判定・報酬登録は未実装TODO。召喚敵除外や複数報酬等を独自確定せず本体に合わせる。
 
 冬の花火（WinterFireworksToshiro、Winter Fireworks、Uncommon、Power、2→1EN、氷消費なし）：戦闘終了まで受けるダメージを1軽減。自傷含む、各ヒット、重複加算、下限0、割合補正後・ブロック前。直接HP喪失・状態異常ダメージの扱いは未確定。カード・パワー枠・軽減計算・日英翻訳追加、実ダメージ接続はTODO。今後は自傷系カードを増やす方針（個別効果未確定）。
+
+綾陣氷壁（RyojinHyohekiToshiro、Ryojin Hyoheki）：Common、Skill、1EN、氷消費なし、5→8ブロック、敵1体に脱力1。既存の塞・氷の霧のAPIを参照してC#・日英翻訳追加。ビルド・実機未検証。画像未確定。

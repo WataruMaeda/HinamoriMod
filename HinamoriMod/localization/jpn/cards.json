@@ -181,5 +181,7 @@
   "HINAMORIMOD-FINISHING_BLOW_TOSHIRO.title": "とどめの一撃",
   "HINAMORIMOD-FINISHING_BLOW_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]リーサル[/gold]時、追加のカード報酬を獲得する。",
   "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.title": "冬の花火",
-  "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.description": "受けるダメージを1減らす。"
+  "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.description": "受けるダメージを1減らす。",
+  "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.title": "綾陣氷壁",
+  "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n[gold]脱力[/gold]{Weak:diff()}を与える。"
 }

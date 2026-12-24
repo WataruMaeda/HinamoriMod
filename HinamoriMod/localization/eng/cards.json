@@ -181,5 +181,7 @@
   "HINAMORIMOD-FINISHING_BLOW_TOSHIRO.title": "Finishing Blow",
   "HINAMORIMOD-FINISHING_BLOW_TOSHIRO.description": "Deal {Damage:diff()} damage.\n[gold]Fatal[/gold]: Gain an additional card reward.",
   "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.title": "Winter Fireworks",
-  "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.description": "Reduce damage you receive by 1."
+  "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.description": "Reduce damage you receive by 1.",
+  "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.title": "Ryojin Hyoheki",
+  "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply {Weak:diff()} [gold]Weak[/gold]."
 }

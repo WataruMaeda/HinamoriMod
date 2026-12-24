@@ -25,6 +25,7 @@
 | 激昂 | Skill | Rare | 1→0 | 次ターンのアタックダメージ2倍、ブロック獲得不可。廃棄 | 予約・倍率追加、ブロック禁止TODO（RageToshiro、Rage） |
 | とどめの一撃 | Attack | Rare（暫定） | 2→2（暫定） | 15→20ダメージ、リーサル時追加カード報酬。廃棄（暫定） | 攻撃・日英翻訳追加、狩猟準拠のリーサル・報酬TODO（FinishingBlowToshiro、Finishing Blow） |
 | 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷含む） | カード・パワー枠・日英翻訳追加、軽減接続TODO（WinterFireworksToshiro、Winter Fireworks） |
+| 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。 | 確定 |
 
 ## 卍解専用カード（6枚、暫定確定）
