@@ -183,5 +183,9 @@
   "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.title": "Winter Fireworks",
   "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.description": "Reduce damage you receive by 1.",
   "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.title": "Ryojin Hyoheki",
-  "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply {Weak:diff()} [gold]Weak[/gold]."
+  "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply {Weak:diff()} [gold]Weak[/gold].",
+  "HINAMORIMOD-ILLUSION_TOSHIRO.title": "Illusion",
+  "HINAMORIMOD-ILLUSION_TOSHIRO.description": "[gold]Ice Doll[/gold] {IceDoll:diff()}.",
+  "HINAMORIMOD-AMBUSH_TOSHIRO.title": "Ambush",
+  "HINAMORIMOD-AMBUSH_TOSHIRO.description": "[gold]Ice Doll[/gold] {IceDoll:diff()}.\nDeal {Damage:diff()} damage."
 }
