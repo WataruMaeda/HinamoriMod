@@ -183,5 +183,9 @@
   "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.title": "冬の花火",
   "HINAMORIMOD-WINTER_FIREWORKS_TOSHIRO.description": "受けるダメージを1減らす。",
   "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.title": "綾陣氷壁",
-  "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n[gold]脱力[/gold]{Weak:diff()}を与える。"
+  "HINAMORIMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n[gold]脱力[/gold]{Weak:diff()}を与える。",
+  "HINAMORIMOD-ILLUSION_TOSHIRO.title": "虚像",
+  "HINAMORIMOD-ILLUSION_TOSHIRO.description": "[gold]氷の人形[/gold]{IceDoll:diff()}。",
+  "HINAMORIMOD-AMBUSH_TOSHIRO.title": "奇襲",
+  "HINAMORIMOD-AMBUSH_TOSHIRO.description": "[gold]氷の人形[/gold]{IceDoll:diff()}。\n{Damage:diff()}ダメージを与える。"
 }
