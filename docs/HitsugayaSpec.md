@@ -68,3 +68,5 @@
 冬の花火（WinterFireworksToshiro、Winter Fireworks、Uncommon、Power、2→1EN、氷消費なし）：戦闘終了まで受けるダメージを1軽減。自傷含む、各ヒット、重複加算、下限0、割合補正後・ブロック前。直接HP喪失・状態異常ダメージの扱いは未確定。カード・パワー枠・軽減計算・日英翻訳追加、実ダメージ接続はTODO。今後は自傷系カードを増やす方針（個別効果未確定）。
 
 綾陣氷壁（RyojinHyohekiToshiro、Ryojin Hyoheki）：Common、Skill、1EN、氷消費なし、5→8ブロック、敵1体に脱力1。既存の塞・氷の霧のAPIを参照してC#・日英翻訳追加。ビルド・実機未検証。画像未確定。
+
+虚像（IllusionToshiro、Illusion）：Common、Skill、1EN、氷の人形5→8。奇襲（AmbushToshiro、Ambush）：Common、Attack、1EN、氷の人形3→5、単体7→10ダメージ。両カードのC#・日英翻訳追加。人形生成・HP増加・肩代わり等の共通処理は本体オスティAPI確認待ちTODO。現状、虚像は効果未接続、奇襲は攻撃のみ実行。ビルド・実機未検証。虚像画像Drive保存済み、奇襲画像未作成。
