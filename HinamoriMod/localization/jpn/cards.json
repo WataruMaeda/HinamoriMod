@@ -189,5 +189,7 @@
   "HINAMORIMOD-AMBUSH_TOSHIRO.title": "奇襲",
   "HINAMORIMOD-AMBUSH_TOSHIRO.description": "[gold]氷の人形[/gold]{IceDoll:diff()}。\n{Damage:diff()}ダメージを与える。",
   "HINAMORIMOD-ROKUI_HYOKETSUJIN_TOSHIRO.title": "六衣氷結陣",
-  "HINAMORIMOD-ROKUI_HYOKETSUJIN_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷結[/gold]{Chill:diff()}を与える。"
+  "HINAMORIMOD-ROKUI_HYOKETSUJIN_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷結[/gold]{Chill:diff()}を与える。",
+  "HINAMORIMOD-RETURNED_POWER_TOSHIRO.title": "帰ってきた力",
+  "HINAMORIMOD-RETURNED_POWER_TOSHIRO.description": "[gold]氷[/gold]を上限まで生成する。\nカードを{Cards:diff()}枚引く。"
 }
