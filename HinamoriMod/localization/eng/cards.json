@@ -187,5 +187,7 @@
   "HINAMORIMOD-ILLUSION_TOSHIRO.title": "Illusion",
   "HINAMORIMOD-ILLUSION_TOSHIRO.description": "[gold]Ice Doll[/gold] {IceDoll:diff()}.",
   "HINAMORIMOD-AMBUSH_TOSHIRO.title": "Ambush",
-  "HINAMORIMOD-AMBUSH_TOSHIRO.description": "[gold]Ice Doll[/gold] {IceDoll:diff()}.\nDeal {Damage:diff()} damage."
+  "HINAMORIMOD-AMBUSH_TOSHIRO.description": "[gold]Ice Doll[/gold] {IceDoll:diff()}.\nDeal {Damage:diff()} damage.",
+  "HINAMORIMOD-ROKUI_HYOKETSUJIN_TOSHIRO.title": "Rokui Hyoketsujin",
+  "HINAMORIMOD-ROKUI_HYOKETSUJIN_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold]."
 }
