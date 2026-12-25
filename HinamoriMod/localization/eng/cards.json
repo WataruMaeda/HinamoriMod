@@ -189,5 +189,7 @@
   "HINAMORIMOD-AMBUSH_TOSHIRO.title": "Ambush",
   "HINAMORIMOD-AMBUSH_TOSHIRO.description": "[gold]Ice Doll[/gold] {IceDoll:diff()}.\nDeal {Damage:diff()} damage.",
   "HINAMORIMOD-ROKUI_HYOKETSUJIN_TOSHIRO.title": "Rokui Hyoketsujin",
-  "HINAMORIMOD-ROKUI_HYOKETSUJIN_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold]."
+  "HINAMORIMOD-ROKUI_HYOKETSUJIN_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold].",
+  "HINAMORIMOD-RETURNED_POWER_TOSHIRO.title": "Returned Power",
+  "HINAMORIMOD-RETURNED_POWER_TOSHIRO.description": "Generate [gold]Ice[/gold] up to capacity.\nDraw {Cards:diff()} cards."
 }
