@@ -74,3 +74,5 @@
 六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体10→14ダメージ、氷結10→15、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選は既存TODO、ビルド・実機未検証。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
 
 帰ってきた力（ReturnedPowerToshiro、Returned Power）：Uncommon、Skill、2→1EN、氷を上限まで生成、1→2枚ドロー、廃棄なし。通常時は max(0, 最大容量−現在の氷) を生成。卍解・完成した卍解中は同じ差分を即時解放（1個7.5ブロック、保持氷不変、端数処理は共通仕様）。通常生成・ドロー・強化・日英翻訳追加済み。卍解共通処理への接続、端数処理、リプレイ・同期・ビルド・実機確認はTODO。画像未作成・未保存。
+
+氷輪丸の真の力（TrueHyorinmaruToshiro、True Power of Hyorinmaru）：Ancient、Attack、1EN、単体15→20ダメージ、氷2→3生成、氷結5→8。氷消費・廃棄・天賦なし。氷輪丸からの超越先として日番谷専用 ArchaicTooth パッチを追加。通常生成・超過解放は既存 IceCmd.Generate を使用。卍解・完成した卍解中の即時解放（1個7.5ブロック）・端数処理、凍結抽選、超越パッチの共存・報酬除外・リプレイ・同期・ビルド・実機確認はTODO。画像 `true_hyorinmaru_toshiro.png` は日番谷Drive保存済み、GitHub画像未反映。
