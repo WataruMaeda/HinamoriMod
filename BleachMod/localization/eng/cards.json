@@ -183,7 +183,7 @@
   "BLEACHMOD-WINTER_FIREWORKS_TOSHIRO.title": "Winter Fireworks",
   "BLEACHMOD-WINTER_FIREWORKS_TOSHIRO.description": "Reduce damage you receive by 1.",
   "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.title": "Ryojin Hyoheki",
-  "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply {Weak:diff()} [gold]Weak[/gold].",
+  "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply 1 [gold]Weak[/gold].",
   "BLEACHMOD-ILLUSION_TOSHIRO.title": "Illusion",
   "BLEACHMOD-ILLUSION_TOSHIRO.description": "[gold]Ice Doll[/gold] {IceDoll:diff()}.",
   "BLEACHMOD-AMBUSH_TOSHIRO.title": "Ambush",

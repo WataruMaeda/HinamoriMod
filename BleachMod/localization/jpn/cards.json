@@ -183,7 +183,7 @@
   "BLEACHMOD-WINTER_FIREWORKS_TOSHIRO.title": "冬の花火",
   "BLEACHMOD-WINTER_FIREWORKS_TOSHIRO.description": "受けるダメージを1減らす。",
   "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.title": "綾陣氷壁",
-  "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n[gold]脱力[/gold]{Weak:diff()}を与える。",
+  "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n[gold]脱力[/gold]1を付与する。",
   "BLEACHMOD-ILLUSION_TOSHIRO.title": "虚像",
   "BLEACHMOD-ILLUSION_TOSHIRO.description": "[gold]氷の人形[/gold]{IceDoll:diff()}。",
   "BLEACHMOD-AMBUSH_TOSHIRO.title": "奇襲",
