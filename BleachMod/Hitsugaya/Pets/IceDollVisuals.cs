@@ -23,6 +23,27 @@ internal static class IceDollVisuals
         }
         scene.Free();
 
+        // 初期配置後に一度だけ、HPバーと当たり判定を含む人形全体を前方へ移す。
+        // 復活時は同じノードを使うため、Revived では加算しない。
+        visuals.Ready += () => Callable.From(() =>
+        {
+            if (!GodotObject.IsInstanceValid(visuals) || !visuals.IsInsideTree())
+                return;
+
+            for (Node? node = visuals.GetParent(); node != null; node = node.GetParent())
+            {
+                if (node is not NCreature creature || creature.Entity != doll)
+                    continue;
+
+                var offset = new Vector2(200f, 0f);
+                if (node is Control control)
+                    control.Position += offset;
+                else if (node is Node2D root)
+                    root.Position += offset;
+                break;
+            }
+        }).CallDeferred();
+
         var body = visuals.GetNode<Node2D>("%Visuals");
         void UpdateBody(Creature creature) => body.Visible = creature.IsAlive;
         UpdateBody(doll);
