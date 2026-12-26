@@ -41,7 +41,7 @@ public static class IceCmd
         if (stored > 0)
             await PowerCmd.Apply<IcePower>(context, creature, stored, creature, cardPlay.Card);
         var overflow = amount - stored;
-        if (overflow > 0)
+        if (overflow > 0 && !RageActivePower.PreventsBlock(creature))
             await CreatureCmd.GainBlock(creature, new BlockVar(overflow * 5m, ValueProp.Unpowered), cardPlay);
     }
 }

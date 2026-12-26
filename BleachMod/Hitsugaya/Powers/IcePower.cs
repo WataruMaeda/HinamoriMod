@@ -24,6 +24,8 @@ public class IcePower : CustomPowerModel
     {
         if (!participants.Contains(Owner) || !Owner.IsAlive || Amount <= 0 || CombatManager.Instance.IsOverOrEnding)
             return;
+        if (RageActivePower.PreventsBlock(Owner))
+            return;
         await CreatureCmd.GainBlock(Owner, new BlockVar(Amount * 2m, ValueProp.Unpowered), null);
     }
 }

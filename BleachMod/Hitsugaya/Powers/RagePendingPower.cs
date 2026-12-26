@@ -27,6 +27,8 @@ public class RagePendingPower : CustomPowerModel
     {
         if (!participants.Contains(Owner) || !Owner.IsAlive || Amount <= 0)
             return;
+        // 追加ターンで旧激昂の解除フックより先に呼ばれた場合も、新しい激昂を独立させる。
+        await RageActivePower.RemoveExpired(Owner);
         await PowerCmd.Apply<RageActivePower>(choiceContext, Owner, 1m, Owner, null);
         await PowerCmd.Remove(this);
     }

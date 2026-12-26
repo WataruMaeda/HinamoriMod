@@ -14,13 +14,15 @@ using System.Threading.Tasks;
 
 namespace BleachMod.Hitsugaya.Powers;
 
-/// <summary>激昂の発動中。アタックダメージ2倍（重複不可）、ターン終了時解除。ブロック獲得禁止はTODO。</summary>
+/// <summary>激昂の発動中。アタックダメージ2倍（重複不可）、ブロック獲得禁止。所有者のターン終了処理がすべて終わった次のサイド開始時に解除する。</summary>
 public class RageActivePower : CustomPowerModel
 {
     public override string CustomPackedIconPath => "power.png".PowerImagePath();
     public override string CustomBigIconPath => "power.png".BigPowerImagePath();
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
+
+    private bool _ownerTurnEnded;
 
     public override decimal ModifyDamageMultiplicative(Creature? target, decimal amount,
         ValueProp props, Creature? dealer, CardModel? cardSource, CardPlay? cardPlay)
@@ -29,14 +31,36 @@ public class RageActivePower : CustomPowerModel
             cardSource?.Type == CardType.Attack ? 2m : 1m;
     }
 
-    // TODO: ブロック獲得の本体フックを確認し、氷の超過解放・終了時効果を含む
-    // 全獲得経路を0にする。既存ブロックは消去しない。
-    // TODO: ブロック禁止がターン終了時の氷処理より先に解除されないこと、
-    // 攻撃プレビュー、追加ターン、マルチ同期を検証する。
-    public override async Task AfterSideTurnEnd(PlayerChoiceContext choiceContext,
+    public override decimal ModifyBlockMultiplicative(Creature target, decimal block,
+        ValueProp props, CardModel? cardSource, CardPlay? cardPlay)
+    {
+        return Amount > 0 && target == Owner ? 0m : 1m;
+    }
+
+    // 氷など、同じ AfterSideTurnEnd の別フックが後から動いても禁止を維持する。
+    internal static bool PreventsBlock(Creature creature) =>
+        creature.GetPower<RageActivePower>() is { Amount: > 0 };
+
+    internal static async Task RemoveExpired(Creature creature)
+    {
+        var active = creature.GetPower<RageActivePower>();
+        if (active != null && active._ownerTurnEnded)
+            await PowerCmd.Remove(active);
+    }
+
+    public override Task AfterSideTurnEnd(PlayerChoiceContext choiceContext,
         CombatSide side, IEnumerable<Creature> participants)
     {
         if (participants.Contains(Owner))
+            _ownerTurnEnded = true;
+        return Task.CompletedTask;
+    }
+
+    public override async Task BeforeSideTurnStart(PlayerChoiceContext choiceContext,
+        CombatSide side, IReadOnlyList<Creature> participants, ICombatState combatState)
+    {
+        // 追加ターンなどで予約側が先に旧パワーを解除しても、新規パワーを解除しない。
+        if (_ownerTurnEnded && ReferenceEquals(Owner.GetPower<RageActivePower>(), this))
             await PowerCmd.Remove(this);
     }
 }
