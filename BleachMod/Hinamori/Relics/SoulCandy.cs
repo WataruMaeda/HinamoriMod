@@ -13,7 +13,7 @@ public class SoulCandy : HinamoriModRelic
     public override RelicRarity Rarity => RelicRarity.Rare;
     private bool _usedThisTurn;
 
-    // TODO: リプレイや詠唱0の鬼道での消費判定を検証する。
+    // SpendChant でリプレイ・自動使用を除外し、割引前の詠唱が正の場合だけ消費する。
     public override Task AfterRoomEntered(AbstractRoom room)
     {
         if (room is CombatRoom) ResetForTurn();

@@ -13,10 +13,6 @@ namespace BleachMod.Hinamori.Powers;
 /// <summary>
 /// 天挺空羅。所有者のエナジーリセット後、解放済みのキャラクター専用プールからスタック数分のパワーカードを生成する。生成ターンのみ無料化し、雛森のカードには詠唱無料化も適用する。抽選にはマルチプレイ制約を適用する。
 /// </summary>
-// TODO: スターコストの一時無料化。
-/// <summary>
-/// 天挺空羅。所有者のエナジーリセット後、解放済みのキャラクター専用プールからスタック数分のパワーカードを生成する。生成ターンのみ無料化し、雛森のカードには詠唱無料化も適用する。抽選にはマルチプレイ制約を適用する。
-/// </summary>
 public class TenteikuraPower : HinamoriModPower
 {
     public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/TenteikuraPower.png";
@@ -60,7 +56,7 @@ public class TenteikuraPower : HinamoriModPower
             if (UpgradeGeneratedCards && generated.IsUpgradable)
                 CardCmd.Upgrade(generated);
 
-            // 掴趾追雀と同じ、生成したターンのみの無料化。
+            // SetToFreeThisTurn はENとスターの両方を一時的に0にする。
             generated.SetToFreeThisTurn();
             if (generated is HinamoriModCard momoCard)
                 momoCard.SetChantFreeThisTurn();
