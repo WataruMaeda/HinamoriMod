@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[node name="IceDoll" type="Node2D"]
+
+[node name="Visuals" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Mantle" type="Polygon2D" parent="Visuals"]
+color = Color(0.07, 0.28, 0.49, 1)
+polygon = PackedVector2Array(-36, -6, -24, -41, -46, -30, -32, -72, -14, -82, -24, -102, -12, -126, 10, -135, 26, -107, 18, -83, 35, -72, 48, -33, 25, -43, 38, -6, 0, 0)
+
+[node name="Robe" type="Polygon2D" parent="Visuals"]
+color = Color(0.37, 0.82, 0.97, 1)
+polygon = PackedVector2Array(-31, -9, -19, -50, -40, -37, -29, -69, -10, -79, 14, -79, 32, -69, 42, -40, 19, -51, 32, -9, 0, -4)
+
+[node name="Facet" type="Polygon2D" parent="Visuals"]
+color = Color(0.14, 0.53, 0.82, 1)
+polygon = PackedVector2Array(-19, -50, -8, -66, 1, -52, 14, -76, 19, -51, 32, -9, 0, -4, 7, -44, -30, -9)
+
+[node name="Collar" type="Polygon2D" parent="Visuals"]
+color = Color(0.89, 1, 1, 1)
+polygon = PackedVector2Array(-28, -68, -12, -78, 0, -62, 15, -80, 27, -70, 0, -43)
+
+[node name="Crystal" type="Polygon2D" parent="Visuals"]
+color = Color(0.64, 0.94, 1, 1)
+polygon = PackedVector2Array(-20, -102, -10, -123, 9, -130, 22, -106, 15, -85, 0, -78, -11, -85)
+
+[node name="Crown" type="Polygon2D" parent="Visuals"]
+color = Color(0.98, 1, 1, 1)
+polygon = PackedVector2Array(-20, -102, -10, -123, 9, -130, 0, -108)
+
+[node name="Mask" type="Polygon2D" parent="Visuals"]
+color = Color(0.15, 0.56, 0.79, 1)
+polygon = PackedVector2Array(9, -130, 22, -106, 15, -85, 0, -78, 0, -108)
+
+[node name="Eyes" type="Polygon2D" parent="Visuals"]
+color = Color(0.02, 0.19, 0.34, 1)
+polygon = PackedVector2Array(-14, -103, 2, -99, 18, -104, 12, -95, 2, -94, -9, -96)
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+offset_left = -48.0
+offset_top = -135.0
+offset_right = 48.0
+mouse_filter = 2
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -68)
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -162)

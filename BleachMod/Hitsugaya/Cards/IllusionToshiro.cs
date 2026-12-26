@@ -1,3 +1,4 @@
+using BleachMod.Hitsugaya.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
@@ -5,7 +6,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 虚像。1EN、氷の人形5。強化で8。人形生成処理はTODO。
+/// 虚像。1EN、氷の人形5。強化で8。
 /// </summary>
 public class IllusionToshiro : HitsugayaModCard
 {
@@ -16,8 +17,7 @@ public class IllusionToshiro : HitsugayaModCard
 
     protected override Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        // TODO: オスティ準拠の独自人形生成・HP増加APIに接続する。
-        return Task.CompletedTask;
+        return IceDollCmd.Summon(choiceContext, Owner, DynamicVars["IceDoll"].BaseValue);
     }
 
     protected override void OnUpgrade() => DynamicVars["IceDoll"].UpgradeValueBy(3m);

@@ -26,8 +26,8 @@
 | とどめの一撃 | Attack | Rare | 1→1 | 15→20ダメージ、リーサル時追加カード報酬。廃棄 | 狩猟準拠の報酬実装済み・実機未確認（FinishingBlowToshiro、Finishing Blow） |
 | 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷含む） | カード・パワー枠・日英翻訳追加、軽減接続TODO（WinterFireworksToshiro、Winter Fireworks） |
 | 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
-| 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | C#・日英翻訳追加、人形生成TODO |
-| 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | C#・日英翻訳追加、人形生成TODO |
+| 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | 人形生成実装済み・実機未確認 |
+| 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | 人形生成実装済み・実機未確認 |
 | 六衣氷結陣 | Attack | Uncommon | 2→2 | 単体10→14ダメージ、氷結10→15 | C#・日英翻訳追加済・未検証 |
 | 帰ってきた力 | Skill | Uncommon | 2→1 | 氷を上限まで生成、1→2枚ドロー | 通常処理・卍解連携追加済・未検証 |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。強化時は生成専用カードも強化 | C#・日英翻訳追加済・未検証（DaigurenHyorinmaruToshiro） |
@@ -65,7 +65,7 @@
 
 3枚とも0EN・強化なし。完成した卍解（CompletedBankaiToshiro）と少し老ける（AgedToshiro）はSkill、四界氷結（ShikaiHyoketsuToshiro）はAttack。C#・日英翻訳・自動使用経路追加済み。ビルド・実機未検証、カード画像は未反映。
 
-虚像（IllusionToshiro、Illusion）：Common、Skill、1EN、氷の人形5→8。奇襲（AmbushToshiro、Ambush）：Common、Attack、1EN、氷の人形3→5、単体7→10ダメージ。両カードのC#・日英翻訳追加。人形生成・HP増加・肩代わり等の共通処理は本体オスティAPI確認待ちTODO。現状、虚像は効果未接続、奇襲は攻撃のみ実行。ビルド・実機未検証。虚像画像Drive保存済み、奇襲画像未作成。
+虚像（IllusionToshiro、Illusion）：Common、Skill、1EN、氷の人形5→8。奇襲（AmbushToshiro、Ambush）：Common、Attack、1EN、氷の人形3→5、単体7→10ダメージ。両カードのC#・日英翻訳追加。IceDollCmdで召喚・復活・HP増加を実装。奇襲は攻撃前に処理。ビルド成功、実機未確認。虚像画像Drive保存済み、奇襲画像未作成。
 
 六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体10→14ダメージ、氷結10→15、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選は既存TODO、ビルド・実機未検証。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
 

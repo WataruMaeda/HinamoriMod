@@ -44,6 +44,7 @@
   "BLEACHMOD-HYORINMARU_GUARD.title": "氷輪丸の鍔",
   "BLEACHMOD-HYORINMARU_GUARD.description": "毎ターン、氷1を生成する。",
   "BLEACHMOD-HYORINMARU_GUARD.flavor": "氷雪系斬魄刀の鍔。",
+  "BLEACHMOD-SQUAD_TEN_CAPTAIN_HAORI.flavor": "凍てつく風に、白い羽織がひるがえる。",
   "BLEACHMOD-SQUAD_TEN_CAPTAIN_HAORI.title": "十番隊隊長羽織",
   "BLEACHMOD-SQUAD_TEN_CAPTAIN_HAORI.description": "戦闘開始時、[gold]氷の人形[/gold][blue]{StartOfCombat}[/blue]。ターン開始時、[gold]氷の人形[/gold][blue]{StartOfTurn}[/blue]"
 }

@@ -1,3 +1,4 @@
+using BleachMod.Hitsugaya.Commands;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.ValueProps;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -8,7 +9,7 @@ namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 奇襲。1EN、氷の人形3、7ダメージ。強化で人形5、10ダメージ。
-/// 人形生成処理はTODO。
+/// 攻撃前に人形を召喚する。
 /// </summary>
 public class AmbushToshiro : HitsugayaModCard
 {
@@ -20,7 +21,7 @@ public class AmbushToshiro : HitsugayaModCard
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
-        // TODO: 攻撃前に虚像と共通の人形生成・HP増加APIを呼び出す。
+        await IceDollCmd.Summon(choiceContext, Owner, DynamicVars["IceDoll"].BaseValue);
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)

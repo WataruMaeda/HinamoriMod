@@ -44,6 +44,7 @@
   "BLEACHMOD-HYORINMARU_GUARD.title": "Hyorinmaru's Guard",
   "BLEACHMOD-HYORINMARU_GUARD.description": "Each turn, generate 1 Ice.",
   "BLEACHMOD-HYORINMARU_GUARD.flavor": "The guard of an ice-type Zanpakuto.",
+  "BLEACHMOD-SQUAD_TEN_CAPTAIN_HAORI.flavor": "A white haori flutters in the freezing wind.",
   "BLEACHMOD-SQUAD_TEN_CAPTAIN_HAORI.title": "Squad Ten Captain's Haori",
   "BLEACHMOD-SQUAD_TEN_CAPTAIN_HAORI.description": "At the start of combat, [gold]Ice Doll[/gold] [blue]{StartOfCombat}[/blue]. At the start of your turn, [gold]Ice Doll[/gold] [blue]{StartOfTurn}[/blue]."
 }
