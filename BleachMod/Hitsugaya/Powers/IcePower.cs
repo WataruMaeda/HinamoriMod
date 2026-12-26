@@ -15,6 +15,9 @@ namespace BleachMod.Hitsugaya.Powers;
 /// </summary>
 public class IcePower : CustomPowerModel
 {
+    // 保持数は頭上の氷スロットだけに表示する。
+    protected override bool IsVisibleInternal => false;
+
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
     public override string CustomPackedIconPath => "power.png".PowerImagePath();

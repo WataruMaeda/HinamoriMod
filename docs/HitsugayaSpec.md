@@ -80,3 +80,5 @@
 
 ## 卍解実装状況（2026-12-26）
 大紅蓮氷輪丸のカード、BankaiPower、CompletedBankaiPower、CompletedBankaiBoostPower、完成専用Token 3枚、氷共通処理、レリック停止条件、日英翻訳を追加。通常形態の氷保持・超過解放は維持。既存のModifyBlockMultiplicativeを利用するが、Unpoweredの氷解放経路に倍率が適用されるかも含め実機未検証。専用画像・キャラ形態切替演出・凍結抽選は未実装。
+
+氷の保持数は頭上の専用スロットに表示し、HPバー下のパワー欄には表示しない。
