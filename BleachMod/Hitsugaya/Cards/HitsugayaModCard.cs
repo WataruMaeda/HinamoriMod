@@ -10,6 +10,9 @@ namespace BleachMod.Hitsugaya.Cards;
 [Pool(typeof(HitsugayaModCardPool))]
 public abstract class HitsugayaModCard(int cost, CardType type, CardRarity rarity, TargetType target) : CustomCardModel(cost,type,rarity,target)
 {
+    // 卍解専用カードは専用処理から直接生成し、一般の戦闘中抽選には含めない。
+    public override bool CanBeGeneratedInCombat => Rarity != CardRarity.Token && base.CanBeGeneratedInCombat;
+
     private string ImageName => Id.Entry.RemovePrefix().ToLowerInvariant()+".png";
     private string Resolve(string folder, string fallback)
     {

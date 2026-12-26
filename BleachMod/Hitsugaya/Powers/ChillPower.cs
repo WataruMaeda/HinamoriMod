@@ -14,11 +14,33 @@ using System.Threading.Tasks;
 
 namespace BleachMod.Hitsugaya.Powers;
 
-/// <summary>氷結。1スタックにつき攻撃ダメージ2%減少、最大100%。凍結抽選は未実装。</summary>
+/// <summary>氷結。1スタックにつき攻撃ダメージ2%減少、最大100%。プレイヤー側のターン開始時に同じ確率で凍結を判定する。</summary>
 public class ChillPower : CustomPowerModel
 {
-    // TODO: 本体の同期乱数・プレイヤー側ターン開始フックを確認し、敵ごとに氷結×2%（最大100%）で抽選する。
-    // TODO: 成功時に全氷結を除去し凍結を付与する。敵行動全体の停止・解除APIとマルチでの重複防止を確認する。
+    // プレイヤー単位のフックではなく、氷結を持つ敵ごとにサイド開始時に一度だけ抽選する。
+    public override async Task AfterSideTurnStart(
+        CombatSide side, IReadOnlyList<Creature> participants, ICombatState combatState)
+    {
+        if (side != CombatSide.Player || Owner.Side != CombatSide.Enemy || !Owner.IsAlive ||
+            Amount <= 0 || Owner.Monster is not { } monster || Owner.GetPower<FrozenPower>() != null)
+            return;
+
+        if (!ChillChance.Succeeds(Amount, combatState.RunState.Rng.CombatTargets.NextInt(100)))
+            return;
+
+        // 本体のスタンが拒否される強制行動では、行動を壊したり氷結だけを失ったりしない。
+        // TODO: 強制行動も上書きするかは仕様確認待ち。
+        var machine = monster.MoveStateMachine;
+        if (!monster.NextMove.CanTransitionAway || machine == null || machine.StateLog.Count == 0 ||
+            !machine.States.ContainsKey(machine.StateLog[^1].Id))
+            return;
+
+        var target = Owner;
+        await CreatureCmd.Stun(target);
+        await PowerCmd.Remove(this);
+        await PowerCmd.Apply<FrozenPower>(new ThrowingPlayerChoiceContext(), target, 1m, null, null);
+    }
+
     public override string CustomPackedIconPath => "power.png".PowerImagePath();
     public override string CustomBigIconPath => "power.png".BigPowerImagePath();
 
@@ -47,7 +69,7 @@ public class ChillPower : CustomPowerModel
             return 1m;
 
         // 攻撃ダメージを氷結量に応じて減少
-        return Math.Max(0m, 1m - Amount * 0.02m);
+        return 1m - ChillChance.Percent(Amount) / 100m;
     }
 
 }

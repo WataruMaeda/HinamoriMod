@@ -10,7 +10,7 @@ namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 仲裁。2EN、毎ターン最初の攻撃ダメージをブロック前に半減する。強化で1EN。
-/// 重複で回数増加。0・1ダメージは消費しない。軽減フックはTODO。
+/// 重複で回数増加。0・1ダメージは消費しない。
 /// </summary>
 public class MediationToshiro : HitsugayaModCard
 {

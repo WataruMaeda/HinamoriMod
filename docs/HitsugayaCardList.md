@@ -1,5 +1,5 @@
 # 日番谷冬獅郎 — カード一覧
-更新日: 2026-12-26。初期4種類・氷の刃・氷の盾・氷の壁のコード追加（未検証）。氷結の凍結抽選は未実装。EN=エナジー。クラス名・英語名は未設定。[基本仕様](HitsugayaSpec.md)。
+更新日: 2026-12-26。初期4種類・氷の刃・氷の盾・氷の壁のコード追加（未検証）。凍結は本体スタン対応行動に実装済み。EN=エナジー。クラス名・英語名は未設定。[基本仕様](HitsugayaSpec.md)。
 
 ## 初期カード（4種類・10枚）
 | 名前 | 枚数 | タイプ | レアリティ | EN 通常→強化 | 通常 | 強化 | 状態 |
@@ -7,7 +7,7 @@
 | 斬撃 | 4 | Attack | Basic | 1→1 | 6ダメージ | 9ダメージ | 実装済・未検証 |
 | 瞬歩 | 4 | Skill | Basic | 1→1 | 5ブロック | 8ブロック | 実装済・未検証 |
 | 霜天に坐せ | 1 | Skill | Basic | 1→0 | 氷1生成 | 氷1生成 | 実装済・未検証 |
-| 氷輪丸 | 1 | Attack | Basic | 1→1 | 氷1消費、10ダメージ、氷結3 | 氷1消費、10ダメージ、氷結5 | 実装済・未検証（凍結抽選未実装） |
+| 氷輪丸 | 1 | Attack | Basic | 1→1 | 氷1消費、10ダメージ、氷結3 | 氷1消費、10ダメージ、氷結5 | 実装済・未検証（凍結抽選実装済み・実機未確認） |
 
 氷輪丸の氷消費ではブロックを獲得しない（確定）。旧候補名「氷竜旋尾」は卍解専用に移動済み。
 
@@ -20,11 +20,11 @@
 | 真空多層氷壁 | Skill | Uncommon | 1→1 | 氷2消費、18→24ブロック | C#・日英翻訳追加済・未検証（ShinkuTasoHyohekiToshiro、Shinku Taso Hyoheki、画像 shinku_taso_hyoheki_toshiro.png はDrive保存済） |
 | 真空の氷刃 | Attack | Uncommon | 1→1 | 氷2消費、20→26ダメージ | C#・日英翻訳追加済・未検証（ShinkuNoHyojinToshiro、Shinku no Hyojin、画像 shinku_no_hyojin_toshiro.png はDrive保存済） |
 | 氷の霧 | Skill | Uncommon | 1→1 | 7→10ブロック、次のターン開始時にブロックを失わない | C#・日英翻訳追加済・未検証（IceMistToshiro、Ice Mist、画像 ice_mist_toshiro.png はDrive保存済） |
-| 仲裁 | Power | Rare | 2→1 | 毎ターン最初の攻撃ヒットをブロック前に半減、重複で回数増加 | カード・パワー枠・日英翻訳追加、効果接続TODO（MediationToshiro、Mediation） |
+| 仲裁 | Power | Rare | 2→1 | 毎ターン最初の攻撃ヒットをブロック前に半減、重複で回数増加 | 軽減・回数管理実装済み・実機未確認（MediationToshiro、Mediation） |
 | 悪夢 | Skill | Rare | 3→2 | 手札1枚を選択、次ターンにコピー3枚を手札に加える。廃棄 | ドロー前の複製実装済み・実機未確認（NightmareToshiro、Nightmare） |
 | 激昂 | Skill | Rare | 1→0 | 次ターンのアタックダメージ2倍、ブロック獲得不可。廃棄 | 予約・倍率・ブロック禁止追加、未検証（RageToshiro、Rage） |
 | とどめの一撃 | Attack | Rare | 1→1 | 15→20ダメージ、リーサル時追加カード報酬。廃棄 | 狩猟準拠の報酬実装済み・実機未確認（FinishingBlowToshiro、Finishing Blow） |
-| 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷含む） | カード・パワー枠・日英翻訳追加、軽減接続TODO（WinterFireworksToshiro、Winter Fireworks） |
+| 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷含む） | 軽減実装済み・実機未確認（WinterFireworksToshiro、Winter Fireworks） |
 | 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
 | 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | 人形生成実装済み・実機未確認 |
 | 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | 人形生成実装済み・実機未確認 |
@@ -67,10 +67,10 @@
 
 虚像（IllusionToshiro、Illusion）：Common、Skill、1EN、氷の人形5→8。奇襲（AmbushToshiro、Ambush）：Common、Attack、1EN、氷の人形3→5、単体7→10ダメージ。両カードのC#・日英翻訳追加。IceDollCmdで召喚・復活・HP増加を実装。奇襲は攻撃前に処理。ビルド成功、実機未確認。虚像画像Drive保存済み、奇襲画像未作成。
 
-六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体10→14ダメージ、氷結10→15、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選は既存TODO、ビルド・実機未検証。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
+六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体10→14ダメージ、氷結10→15、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選実装済み・実機未確認。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
 
 帰ってきた力（ReturnedPowerToshiro、Returned Power）：Uncommon、Skill、2→1EN、氷を上限まで生成、1→2枚ドロー、廃棄なし。通常時は max(0, 最大容量−現在の氷) を生成。卍解・完成した卍解中は同じ差分を即時解放（1個7.5ブロック、保持氷不変、端数処理は共通仕様）。通常生成・ドロー・強化・日英翻訳、卍解・完成中の即時解放への接続を追加済み（合計後切り捨て）。リプレイ・同期・ビルド・実機確認はTODO。画像はGitHub通常・bigに配置済み。
 
 ## エンシェントカード
 
-氷輪丸の真の力（TrueHyorinmaruToshiro、True Power of Hyorinmaru）：Ancient、Attack、1EN、単体15→20ダメージ、氷2→3生成、氷結5→8。氷消費・廃棄・天賦なし。氷輪丸からの超越先として日番谷専用 ArchaicTooth パッチを追加。通常生成・超過解放は既存 IceCmd.Generate を使用。卍解・完成した卍解中の即時解放（1個7.5ブロック、合計後切り捨て）へ接続済み。凍結抽選、超越パッチの共存・報酬除外・リプレイ・同期・ビルド・実機確認はTODO。画像 `true_hyorinmaru_toshiro.png` はGitHub通常・bigに配置済み。
+氷輪丸の真の力（TrueHyorinmaruToshiro、True Power of Hyorinmaru）：Ancient、Attack、1EN、単体15→20ダメージ、氷2→3生成、氷結5→8。氷消費・廃棄・天賦なし。氷輪丸からの超越先として日番谷専用 ArchaicTooth パッチを追加。通常生成・超過解放は既存 IceCmd.Generate を使用。卍解・完成した卍解中の即時解放（1個7.5ブロック、合計後切り捨て）へ接続済み。凍結抽選は実装済み。超越パッチの共存・報酬除外・リプレイ・同期は実機未確認。画像 `true_hyorinmaru_toshiro.png` はGitHub通常・bigに配置済み。

@@ -14,7 +14,7 @@ namespace BleachMod.Hitsugaya.Cards;
 /// 群鳥氷柱。1EN。ランダムな敵に3ダメージを6回与える。
 /// 強化で8回。エセリアル・廃棄。卍解専用。
 /// </summary>
-// TODO: Tokenの一般生成除外と対象指定のUI・自動使用時の挙動を実機確認する。
+// TODO: 一般生成除外、対象指定UI、自動使用時の挙動を実機確認する。
 public class GunchoTsuraraToshiro : HitsugayaModCard
 {
     public override IEnumerable<CardKeyword> CanonicalKeywords =>
@@ -31,10 +31,11 @@ public class GunchoTsuraraToshiro : HitsugayaModCard
         // 副隊長として（EmberCmd）と同じ同期乱数・戦闘順の対象一覧を使う。
         for (int i = 0; i < DynamicVars.HitCount.IntValue; i++)
         {
-            if (CombatManager.Instance.IsOverOrEnding || !Owner.Creature.IsAlive)
+            if (CombatManager.Instance.IsOverOrEnding || !Owner.Creature.IsAlive ||
+                Owner.Creature.CombatState is not { } combat)
                 break;
 
-            var enemies = Owner.Creature.CombatState
+            var enemies = combat
                 .GetOpponentsOf(Owner.Creature)
                 .Where(enemy => enemy.IsHittable)
                 .ToList();

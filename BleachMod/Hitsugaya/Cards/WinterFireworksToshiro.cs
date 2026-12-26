@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>冬の花火。2EN、受けるダメージを1軽減（自傷含む）。強化で1EN。軽減フックはTODO。</summary>
+/// <summary>冬の花火。2EN、受けるダメージを1軽減（自傷含む）。強化で1EN。</summary>
 public class WinterFireworksToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
