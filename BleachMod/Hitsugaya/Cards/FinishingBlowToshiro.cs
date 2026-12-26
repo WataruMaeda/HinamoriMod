@@ -2,37 +2,50 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Models.Powers;
+using MegaCrit.Sts2.Core.Rewards;
+using MegaCrit.Sts2.Core.Rooms;
+using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.ValueProps;
 
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// とどめの一撃。暫定2EN・Rare・廃棄、15ダメージ。強化で20ダメージ。
-/// リーサル時の追加カード報酬は本体の狩猟に準拠する予定（未実装）。
+/// とどめの一撃。1EN・Rare・廃棄、15ダメージ。強化で20ダメージ。
+/// リーサル時の追加カード報酬は本体の狩猟に準拠する。
 /// </summary>
 public class FinishingBlowToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(15m, ValueProp.Move)];
 
-    // TODO: 本体 TheHunt のコスト・レアリティ・廃棄の有無を確認して合わせる。
+    public override bool CanBeGeneratedInCombat => false;
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.Static(StaticHoverTip.Fatal)];
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
-    public FinishingBlowToshiro() : base(2, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy) { }
+    public FinishingBlowToshiro() : base(1, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        if (CombatState?.RunState.CurrentRoom is not CombatRoom room)
+            return;
+
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
-        await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+        // 死亡でパワーが消える前にリーサルの対象かを判定する。
+        bool eligible = cardPlay.Target.Powers.All(power => power.ShouldOwnerDeathTriggerFatal());
+        var attack = await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
 
-        // TODO: TheHunt の実装を確認し、実際の攻撃結果に基づくリーサル判定と
-        // 追加カード報酬登録を接続する。召喚・復活・最終敵・複数発動・
-        // リプレイ・報酬抽選・所有者別マルチ同期は本体と同じ仕様にする。
-        // 単なる IsAlive 判定で代用しない。
+        if (!eligible || !attack.Results.SelectMany(hit => hit).Any(result => result.WasTargetKilled))
+            return;
+
+        var options = CardCreationOptions.ForRoom(Owner, room.RoomType);
+        room.AddExtraReward(Owner, new CardReward(options, 3, Owner));
+        await PowerCmd.Apply<TheHuntPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
     }
 
     protected override void OnUpgrade() => DynamicVars.Damage.UpgradeValueBy(5m);

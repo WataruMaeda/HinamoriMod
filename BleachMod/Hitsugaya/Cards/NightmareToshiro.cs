@@ -6,14 +6,18 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
+using MegaCrit.Sts2.Core.Models.Powers;
+
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 悪夢。3EN。手札1枚を選び、次のターンにコピー3枚を手札に加える。廃棄。
-/// 強化で2EN。複製予約・生成は本体API確認待ち。
+/// 強化で2EN。本体の悪夢と同じく、使用ごとに独立して複製を予約する。
 /// </summary>
 public class NightmareToshiro : HitsugayaModCard
 {
+    public override bool CanBeGeneratedInCombat => false;
+
     public override IEnumerable<CardKeyword> CanonicalKeywords =>
         [CardKeyword.Exhaust];
 
@@ -34,11 +38,8 @@ public class NightmareToshiro : HitsugayaModCard
         if (selected == null)
             return;
 
-        // TODO: 本体 Nightmare / NightmarePower の実装を確認し、
-        // 選択カードの複製状態を予約する。強化・一時コスト・付与効果の扱い、
-        // 複数回使用時の予約管理、次ターンのドローとの順序、マルチ同期を合わせる。
-        // 確認済みの CardPileCmd.AddGeneratedCardToCombat を用いる場合も、
-        // 正しい複製APIと生成タイミングを確認してから接続する。
+        var nightmare = await PowerCmd.Apply<NightmarePower>(choiceContext, Owner.Creature, 3m, Owner.Creature, this);
+        nightmare?.SetSelectedCard(selected);
     }
 
     protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);

@@ -21,9 +21,9 @@
 | 真空の氷刃 | Attack | Uncommon | 1→1 | 氷2消費、20→26ダメージ | C#・日英翻訳追加済・未検証（ShinkuNoHyojinToshiro、Shinku no Hyojin、画像 shinku_no_hyojin_toshiro.png はDrive保存済） |
 | 氷の霧 | Skill | Uncommon | 1→1 | 7→10ブロック、次のターン開始時にブロックを失わない | C#・日英翻訳追加済・未検証（IceMistToshiro、Ice Mist、画像 ice_mist_toshiro.png はDrive保存済） |
 | 仲裁 | Power | Rare | 2→1 | 毎ターン最初の攻撃ヒットをブロック前に半減、重複で回数増加 | カード・パワー枠・日英翻訳追加、効果接続TODO（MediationToshiro、Mediation） |
-| 悪夢 | Skill | Rare | 3→2 | 手札1枚を選択、次ターンにコピー3枚を手札に加える。廃棄 | カード枠・選択・日英翻訳追加、複製TODO（NightmareToshiro、Nightmare） |
+| 悪夢 | Skill | Rare | 3→2 | 手札1枚を選択、次ターンにコピー3枚を手札に加える。廃棄 | ドロー前の複製実装済み・実機未確認（NightmareToshiro、Nightmare） |
 | 激昂 | Skill | Rare | 1→0 | 次ターンのアタックダメージ2倍、ブロック獲得不可。廃棄 | 予約・倍率・ブロック禁止追加、未検証（RageToshiro、Rage） |
-| とどめの一撃 | Attack | Rare（暫定） | 2→2（暫定） | 15→20ダメージ、リーサル時追加カード報酬。廃棄（暫定） | 攻撃・日英翻訳追加、狩猟準拠のリーサル・報酬TODO（FinishingBlowToshiro、Finishing Blow） |
+| とどめの一撃 | Attack | Rare | 1→1 | 15→20ダメージ、リーサル時追加カード報酬。廃棄 | 狩猟準拠の報酬実装済み・実機未確認（FinishingBlowToshiro、Finishing Blow） |
 | 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷含む） | カード・パワー枠・日英翻訳追加、軽減接続TODO（WinterFireworksToshiro、Winter Fireworks） |
 | 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
 | 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | C#・日英翻訳追加、人形生成TODO |
