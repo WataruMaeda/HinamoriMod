@@ -28,7 +28,7 @@ public partial class NEmberCounter : Control
             StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered,
             MouseFilter = MouseFilterEnum.Ignore,
             Texture = ResourceLoader.Load<Texture2D>(
-                "res://BleachMod/images/icons/ember_icon.png")
+                "res://BleachMod/images/hinamori/icons/ember_icon.png")
         };
 
         AddChild(icon);

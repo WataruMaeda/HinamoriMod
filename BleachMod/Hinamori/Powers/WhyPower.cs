@@ -14,8 +14,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class WhyPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/WhyPower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/WhyPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/WhyPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/WhyPower.png";
 
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

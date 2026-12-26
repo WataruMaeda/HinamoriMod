@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://bylj3i8cxb416"]
 
-[ext_resource type="Texture2D" uid="uid://drowsj850qw8" path="res://BleachMod/images/character/hinamori_portrait.png" id="1_nf7q6"]
-[ext_resource type="Texture2D" uid="uid://cp6eqmm0rvof4" path="res://BleachMod/images/background/bg1.png" id="1_tacf2"]
+[ext_resource type="Texture2D" uid="uid://drowsj850qw8" path="res://BleachMod/images/hinamori/character/hinamori_portrait.png" id="1_nf7q6"]
+[ext_resource type="Texture2D" uid="uid://cp6eqmm0rvof4" path="res://BleachMod/images/hinamori/background/bg1.png" id="1_tacf2"]
 
 [node name="Control" type="Control"]
 layout_mode = 3

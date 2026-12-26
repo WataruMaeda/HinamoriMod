@@ -2,91 +2,43 @@
 
 namespace BleachMod.Shared.Extensions;
 
-//Mostly utilities to get asset paths.
 /// <summary>
-/// モデルIDの接頭辞除去と雛森MODの画像リソースパス組み立てに使用する文字列拡張。
+/// モデルIDの接頭辞除去と各キャラクターと共通の画像リソースパス組み立てに使用する文字列拡張。
 /// </summary>
 public static class StringExtensions
 {
-    public static string ImagePath(this string path)
+    public static string ImagePath(this string path) => $"{MainFile.ResPath}/images/{path}";
+
+    // キャラクター専用画像がない場合は、同じ表示サイズの共通画像を使う。
+    private static string ResolveImage(string owner, string folder, string file, string fallback)
     {
-        return Path.Join(MainFile.ResPath, "images", path);
+        var path = $"{owner}/{folder}/{file}".ImagePath();
+        return ResourceLoader.Exists(path) ? path : $"Common/{folder}/{fallback}".ImagePath();
     }
 
-    public static string CardImagePath(this string path)
-    {
-        path = Path.Join(MainFile.ResPath, "images", "card_portraits", path);
-        if (ResourceLoader.Exists(path)) return path;
-        
-        MainFile.Logger.Info("Could not find card image path: " + path);
-        return Path.Join(MainFile.ResPath, "images", "card_portraits", "card.png");
-    }
+    public static string CardImagePath(this string path) =>
+        ResolveImage("Common", "card_portraits", path, "card.png");
 
-    public static string BigCardImagePath(this string path)
-    {
-        path = Path.Join(MainFile.ResPath, "images", "card_portraits", "big", path);
-        if (ResourceLoader.Exists(path)) return path;
-        
-        MainFile.Logger.Info("Could not find big card image path: " + path);
-        return Path.Join(MainFile.ResPath, "images", "card_portraits", "big", "card.png");
-    }
+    public static string BigCardImagePath(this string path) =>
+        ResolveImage("Common", "card_portraits/big", path, "card.png");
 
-    public static string PowerImagePath(this string path)
-    {
-        path = Path.Join(MainFile.ResPath, "images", "powers", path);
-        if (ResourceLoader.Exists(path)) return path;
-        
-        MainFile.Logger.Info("Could not find power image path: " + path);
-        return Path.Join(MainFile.ResPath, "images", "powers", "power.png");
-    }
+    public static string PowerImagePath(this string path, string owner = "Common") =>
+        ResolveImage(owner, "powers", path, "power.png");
 
-    public static string BigPowerImagePath(this string path)
-    {
-        path = Path.Join(MainFile.ResPath, "images", "powers", "big", path);
-        if (ResourceLoader.Exists(path)) return path;
-        
-        MainFile.Logger.Info("Could not find big power image path: " + path);
-        return Path.Join(MainFile.ResPath, "images", "powers", "big", "power.png");
-    }
+    public static string BigPowerImagePath(this string path, string owner = "Common") =>
+        ResolveImage(owner, "powers/big", path, "power.png");
 
-    public static string RelicImagePath(this string path)
-    {
-        path = Path.Join(MainFile.ResPath, "images", "relics", path);
-        if (ResourceLoader.Exists(path)) return path;
-        
-        MainFile.Logger.Info("Could not find relic image path: " + path);
-        return Path.Join(MainFile.ResPath, "images", "relics", "relic.png");
-    }
+    public static string RelicImagePath(this string path, string owner) =>
+        ResolveImage(owner, "relics", path, path.EndsWith("_outline.png") ? "relic_outline.png" : "relic.png");
 
-    public static string BigRelicImagePath(this string path)
-    {
-        path = Path.Join(MainFile.ResPath, "images", "relics", "big", path);
-        if (ResourceLoader.Exists(path)) return path;
-        
-        MainFile.Logger.Info("Could not find big relic image path: " + path);
-        return Path.Join(MainFile.ResPath, "images", "relics", "big", "relic.png");
-    }
+    public static string BigRelicImagePath(this string path, string owner) =>
+        ResolveImage(owner, "relics/big", path, "relic.png");
 
-    public static string PotionImagePath(this string path)
-    {
-        path = Path.Join(MainFile.ResPath, "images", "potions", path);
-        if (ResourceLoader.Exists(path)) return path;
+    public static string PotionImagePath(this string path, string owner) =>
+        ResolveImage(owner, "potions", path, "potion.png");
 
-        MainFile.Logger.Info("Could not find potion image path: " + path);
-        return Path.Join(MainFile.ResPath, "images", "potions", "potion.png");
-    }
+    public static string PotionOutlineImagePath(this string path, string owner) =>
+        ResolveImage(owner, "potions/outline", path, "potion.png");
 
-    public static string PotionOutlineImagePath(this string path)
-    {
-        path = Path.Join(MainFile.ResPath, "images", "potions", "outline", path);
-        if (ResourceLoader.Exists(path)) return path;
-
-        MainFile.Logger.Info("Could not find potion image path: " + path);
-        return Path.Join(MainFile.ResPath, "images", "potions", "outline", "potion.png");
-    }
-
-    public static string CharacterUiPath(this string path)
-    {
-        return Path.Join(MainFile.ResPath, "images", "charui", path);
-    }
+    public static string CharacterUiPath(this string path) => $"Common/charui/{path}".ImagePath();
 }

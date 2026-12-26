@@ -14,7 +14,7 @@ public partial class ChantCostDisplay : ResourceCostDisplay
     private NCard? _card;
 
     protected override string IconPath =>
-        "res://BleachMod/images/icons/chant_icon.png";
+        "res://BleachMod/images/hinamori/icons/chant_icon.png";
 
     public void Initialize(NCard card)
     {

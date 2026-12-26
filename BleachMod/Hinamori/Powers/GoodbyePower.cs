@@ -12,8 +12,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class GoodbyePower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/GoodbyePower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/GoodbyePower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/GoodbyePower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/GoodbyePower.png";
 
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

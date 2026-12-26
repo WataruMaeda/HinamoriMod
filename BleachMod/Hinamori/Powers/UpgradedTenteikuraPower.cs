@@ -5,8 +5,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class UpgradedTenteikuraPower : TenteikuraPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/UpgradedTenteikuraPower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/UpgradedTenteikuraPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/UpgradedTenteikuraPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/UpgradedTenteikuraPower.png";
 
     protected override bool UpgradeGeneratedCards => true;
 }

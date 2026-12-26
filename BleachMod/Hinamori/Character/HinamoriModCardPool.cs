@@ -11,8 +11,8 @@ public class HinamoriModCardPool : CustomCardPoolModel
 {
     public override string Title => HinamoriMod.CharacterId; //This is not a display name.
     
-    public override string BigEnergyIconPath => "charui/big_energy.png".ImagePath();
-    public override string TextEnergyIconPath => "charui/text_energy.png".ImagePath();
+    public override string BigEnergyIconPath => "Common/charui/big_energy.png".ImagePath();
+    public override string TextEnergyIconPath => "Common/charui/text_energy.png".ImagePath();
 
 
     /* These HSV values will determine the color of your card back.
@@ -26,8 +26,8 @@ public class HinamoriModCardPool : CustomCardPoolModel
     //Alternatively, leave these values at 1 and provide a custom frame image.
     /*public override Texture2D CustomFrame(CustomCardModel card)
     {
-        //This will attempt to load BleachMod/images/cards/frame.png
-        return PreloadManager.Cache.GetTexture2D("cards/frame.png".ImagePath());
+        //This will attempt to load BleachMod/images/Common/cards/frame.png
+        return PreloadManager.Cache.GetTexture2D("Common/cards/frame.png".ImagePath());
     }*/
 
     //Color of small card icons

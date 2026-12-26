@@ -19,8 +19,8 @@ namespace BleachMod.Hinamori.Powers;
 public class BurnPower : HinamoriModPower
 {
     // 火傷専用の状態異常アイコン。共通のpower.pngへのフォールバックを使わない。
-    public override string CustomPackedIconPath => "res://BleachMod/images/icons/burn_icon.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/icons/burn_icon.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/icons/burn_icon.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/icons/burn_icon.png";
 
     public override PowerType Type => PowerType.Debuff;
 

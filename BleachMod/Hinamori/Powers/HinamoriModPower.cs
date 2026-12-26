@@ -10,9 +10,9 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public abstract class HinamoriModPower : CustomPowerModel
 {
-    //Loads from BleachMod/images/powers/your_power.png
-    public override string CustomPackedIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PowerImagePath();
-    public override string CustomBigIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigPowerImagePath();
+    //Loads from BleachMod/images/hinamori/powers/your_power.png
+    public override string CustomPackedIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PowerImagePath("hinamori");
+    public override string CustomBigIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigPowerImagePath("hinamori");
 
     /// <summary>
     /// Whether this power is a buff or debuff.

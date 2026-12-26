@@ -12,8 +12,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class UnhealedWoundsPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/UnhealedWoundsPower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/UnhealedWoundsPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/UnhealedWoundsPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/UnhealedWoundsPower.png";
 
     public override PowerType Type => PowerType.Buff;
 

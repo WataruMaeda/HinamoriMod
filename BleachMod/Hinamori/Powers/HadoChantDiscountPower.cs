@@ -11,8 +11,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class HadoChantDiscountPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/HadoChantDiscountPower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/HadoChantDiscountPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/HadoChantDiscountPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/HadoChantDiscountPower.png";
 
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

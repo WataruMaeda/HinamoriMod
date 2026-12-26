@@ -17,8 +17,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class FullIncantationPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/FullIncantationPower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/FullIncantationPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/FullIncantationPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/FullIncantationPower.png";
 
     private readonly HashSet<CardPlay> _eligiblePlays = new();
 

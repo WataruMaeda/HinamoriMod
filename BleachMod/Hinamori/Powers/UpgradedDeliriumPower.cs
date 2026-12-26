@@ -5,8 +5,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class UpgradedDeliriumPower : DeliriumPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/UpgradedDeliriumPower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/UpgradedDeliriumPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/UpgradedDeliriumPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/UpgradedDeliriumPower.png";
 
     protected override bool UpgradeGeneratedCards => true;
 }

@@ -14,8 +14,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class FreeKidoChantPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/FreeKidoChantPower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/FreeKidoChantPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/FreeKidoChantPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/FreeKidoChantPower.png";
 
     private readonly HashSet<CardPlay> _eligiblePlays = new();
 

@@ -73,11 +73,11 @@ public class HinamoriMod : PlaceholderCharacterModel
         }
     }
     /// <summary>戦闘画面左上のキャラクターアイコン</summary>
-    public override string CustomIconTexturePath => "res://BleachMod/images/icons/hinamori_icon.png";
+    public override string CustomIconTexturePath => "res://BleachMod/images/hinamori/icons/hinamori_icon.png";
     /// <summary>キャラクター選択画面のキャラクターアイコン</summary>
-    public override string CustomCharacterSelectIconPath => "res://BleachMod/images/character/hinamori_icon.png";
+    public override string CustomCharacterSelectIconPath => "res://BleachMod/images/hinamori/character/hinamori_icon.png";
     public override string CustomCharacterSelectLockedIconPath => "char_select_char_name_locked.png".CharacterUiPath();
-    public override string CustomMapMarkerPath => "res://BleachMod/images/icons/hinamori_icon.png";
+    public override string CustomMapMarkerPath => "res://BleachMod/images/hinamori/icons/hinamori_icon.png";
     /// <summary>キャラクター選択画面の画像</summary>
     public override string CustomCharacterSelectBg => "res://BleachMod/scenes/hinamori_select_bg.tscn";
 

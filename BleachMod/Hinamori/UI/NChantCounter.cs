@@ -28,7 +28,7 @@ public partial class NChantCounter : Control
             StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered,
             MouseFilter = MouseFilterEnum.Ignore,
             Texture = ResourceLoader.Load<Texture2D>(
-                "res://BleachMod/images/icons/chant_icon.png")
+                "res://BleachMod/images/hinamori/icons/chant_icon.png")
         };
 
         AddChild(icon);

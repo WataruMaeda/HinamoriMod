@@ -390,15 +390,16 @@ public abstract class HinamoriModCard(
         return true;
     }
 
-    public override string CustomPortraitPath =>
-        $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png"
-            .BigCardImagePath();
+    private string ResolvePortrait(string folder = "")
+    {
+        var imageName = $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png";
+        var path = $"hinamori/card_portraits/{folder}{imageName}".ImagePath();
+        if (Godot.ResourceLoader.Exists(path)) return path;
 
-    public override string PortraitPath =>
-        $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png"
-            .CardImagePath();
+        return folder == "big/" ? "card.png".BigCardImagePath() : "card.png".CardImagePath();
+    }
 
-    public override string BetaPortraitPath =>
-        $"beta/{Id.Entry.RemovePrefix().ToLowerInvariant()}.png"
-            .CardImagePath();
+    public override string CustomPortraitPath => ResolvePortrait("big/");
+    public override string PortraitPath => ResolvePortrait();
+    public override string BetaPortraitPath => ResolvePortrait("beta/");
 }

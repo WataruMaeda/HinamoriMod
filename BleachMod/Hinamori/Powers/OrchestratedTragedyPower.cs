@@ -10,8 +10,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class OrchestratedTragedyPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/OrchestratedTragedyPower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/OrchestratedTragedyPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/OrchestratedTragedyPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/OrchestratedTragedyPower.png";
 
     public override PowerType Type => PowerType.Buff;
 

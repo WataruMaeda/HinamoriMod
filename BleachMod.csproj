@@ -74,9 +74,9 @@
 
     <ItemGroup>
       <Folder Include="BleachMod\Hinamori\DynamicVars\" />
-      <Folder Include="BleachMod\images\card_portraits\big\" />
-      <Folder Include="BleachMod\images\powers\big\" />
-      <Folder Include="BleachMod\images\relics\big\" />
+      <Folder Include="BleachMod\images\hinamori\card_portraits\big\" />
+      <Folder Include="BleachMod\images\hinamori\powers\big\" />
+      <Folder Include="BleachMod\images\hinamori\relics\big\" />
     </ItemGroup>
     
     <Target Name="CheckDependencyPaths">

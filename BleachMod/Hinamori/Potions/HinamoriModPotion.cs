@@ -13,7 +13,7 @@ namespace BleachMod.Hinamori.Potions;
 public abstract class HinamoriModPotion : CustomPotionModel
 {
 	public override string? CustomPackedImagePath =>
-		$"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PotionImagePath();
+		$"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PotionImagePath("hinamori");
 	public override string? CustomPackedOutlinePath =>
-		$"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PotionOutlineImagePath();
+		$"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PotionOutlineImagePath("hinamori");
 }

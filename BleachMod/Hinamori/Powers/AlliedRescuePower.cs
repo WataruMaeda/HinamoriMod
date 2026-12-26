@@ -17,8 +17,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class AlliedRescuePower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/AlliedRescuePower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/AlliedRescuePower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/AlliedRescuePower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/AlliedRescuePower.png";
 
     /// <summary>
     /// 仲間の救援で進行中の自動使用と、そのターンに自動使用済みの吊星を追跡する。

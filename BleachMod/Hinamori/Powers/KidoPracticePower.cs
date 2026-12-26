@@ -12,8 +12,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class KidoPracticePower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/KidoPracticePower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/KidoPracticePower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/KidoPracticePower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/KidoPracticePower.png";
 
     private int _kidoUseCount;
 

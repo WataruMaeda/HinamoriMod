@@ -1,13 +1,13 @@
 [gd_scene load_steps=10 format=3]
 
-[ext_resource type="Texture2D" path="res://BleachMod/images/character/attack_00.png" id="1"]
-[ext_resource type="Texture2D" path="res://BleachMod/images/character/attack_01.png" id="2"]
-[ext_resource type="Texture2D" path="res://BleachMod/images/character/attack_02.png" id="3"]
-[ext_resource type="Texture2D" path="res://BleachMod/images/character/attack_03.png" id="4"]
-[ext_resource type="Texture2D" path="res://BleachMod/images/character/attack_04.png" id="5"]
-[ext_resource type="Texture2D" path="res://BleachMod/images/character/attack_05.png" id="6"]
-[ext_resource type="Texture2D" path="res://BleachMod/images/character/attack_06.png" id="7"]
-[ext_resource type="Texture2D" path="res://BleachMod/images/character/attack_07.png" id="8"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hinamori/character/attack_00.png" id="1"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hinamori/character/attack_01.png" id="2"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hinamori/character/attack_02.png" id="3"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hinamori/character/attack_03.png" id="4"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hinamori/character/attack_04.png" id="5"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hinamori/character/attack_05.png" id="6"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hinamori/character/attack_06.png" id="7"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hinamori/character/attack_07.png" id="8"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_attack"]
 animations = [{

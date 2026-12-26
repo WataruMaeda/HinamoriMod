@@ -12,8 +12,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class ReturnToTheFrontlinePower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/ReturnToTheFrontlinePower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/ReturnToTheFrontlinePower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/ReturnToTheFrontlinePower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/ReturnToTheFrontlinePower.png";
 
     public override PowerType Type => PowerType.Buff;
 

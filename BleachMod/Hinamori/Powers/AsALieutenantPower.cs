@@ -7,8 +7,8 @@ namespace BleachMod.Hinamori.Powers;
 /// </summary>
 public class AsALieutenantPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://BleachMod/images/powers/AsALieutenantPower.png";
-    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/AsALieutenantPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/hinamori/powers/AsALieutenantPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/hinamori/powers/big/AsALieutenantPower.png";
 
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
