@@ -1,4 +1,5 @@
 {
+  "HINAMORIMOD-HINAMORI_MOD.shortTitle": "Hinamori",
   "HINAMORIMOD-HINAMORI_MOD.title": "Momo Hinamori",
   "HINAMORIMOD-HINAMORI_MOD.titleObject": "Momo Hinamori",
   "HINAMORIMOD-HINAMORI_MOD.description": "Lieutenant of Squad Five of the Gotei 13. A Soul Reaper who specializes in Kido.",
@@ -13,6 +14,7 @@
   "HINAMORIMOD-HINAMORI_MOD.cardsModifierDescription": "Use cards exclusive to Momo Hinamori.",
   "HINAMORIMOD-HINAMORI_MOD.banter.alive.endTurnPing": "I need to think carefully about my next move...",
   "HINAMORIMOD-HINAMORI_MOD.banter.dead.endTurnPing": "Everyone... I'm sorry...",
+  "HINAMORIMOD-HITSUGAYA_MOD.shortTitle": "Hitsugaya",
   "HINAMORIMOD-HITSUGAYA_MOD.title": "Toshiro Hitsugaya",
   "HINAMORIMOD-HITSUGAYA_MOD.titleObject": "Toshiro Hitsugaya",
   "HINAMORIMOD-HITSUGAYA_MOD.description": "Captain of Squad Ten of the Gotei 13, wielder of Hyorinmaru.",

@@ -28,7 +28,7 @@
 ## 2026-11-20：炎の吸収をレア・B案で確定し実装
 
 - **確定仕様**：レアのスキル、通常2EN・強化後1EN。敵1体の火傷をすべて消費し、火傷3につきHPを1回復（端数切り捨て）。最大HPを超えて回復しない。廃棄なし。C案の火傷2につき1HP回復は不採用。
-- **追加**：`HinamoriModCode/Cards/FlameAbsorption.cs`。`GetPower<BurnPower>()`で火傷数を取得し、`PowerCmd.Remove`で全スタック消費、消費数÷3を`CreatureCmd.Heal`へ渡す。`EnergyCost.UpgradeBy(-1)`で強化時にコストを下げる。日本語コメントを記載。
+- **追加**：`BleachMod/Hinamori/Cards/FlameAbsorption.cs`。`GetPower<BurnPower>()`で火傷数を取得し、`PowerCmd.Remove`で全スタック消費、消費数÷3を`CreatureCmd.Heal`へ渡す。`EnergyCost.UpgradeBy(-1)`で強化時にコストを下げる。日本語コメントを記載。
 - **更新**：`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json`にカード名・説明文を追加。
 - **更新**：`docs/CardList.md`にレアリティ・コスト・強化仕様・実装状況`実装済・未確認`を反映。
 - **更新**：`docs/ImplementedMethodReference.md`にメソッドの用途と未検証の回復APIを記録。
@@ -38,7 +38,7 @@
 ## 2026-11-20：炎の爆発の仕様確定・実装
 
 - **確定仕様**：アンコモンのアタック、1EN、敵1体に6ダメージを与え、対象の火傷ダメージを即座に1回発動し火傷を1減らす。強化後は即時発動2回、各回火傷を1減らす。
-- **追加**：`HinamoriModCode/Cards/FlameExplosion.cs`。`DamageCmd.Attack` に続き、各回の `BurnPower.Amount` を参照して `CreatureCmd.Damage`（防御不能・非攻撃）で火傷ダメージを即時発動し、対象生存中なら `PowerCmd.Decrement` で火傷を1減らす。火傷0または対象死亡で残りの発動を停止。日本語コメントを記載。
+- **追加**：`BleachMod/Hinamori/Cards/FlameExplosion.cs`。`DamageCmd.Attack` に続き、各回の `BurnPower.Amount` を参照して `CreatureCmd.Damage`（防御不能・非攻撃）で火傷ダメージを即時発動し、対象生存中なら `PowerCmd.Decrement` で火傷を1減らす。火傷0または対象死亡で残りの発動を停止。日本語コメントを記載。
 - **更新**：`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json` に名称と即時発動回数が強化で変化する説明文を追加。
 - **更新**：`docs/CardList.md` の実装状況を `実装済・未確認` に変更。
 - **更新**：`docs/ImplementedMethodReference.md` に使用メソッドと参照元を追記。
@@ -48,7 +48,7 @@
 ## 2026-11-20：飛梅の火花の仕様変更・実装
 
 - **確定仕様**：B案。コモンのスキル、1EN、敵全体に火傷2を付与。強化後は敵全体に火傷3を付与。旧案の単体火傷3（強化後5）は不採用。
-- **追加**：`HinamoriModCode/Cards/TobiumesSpark.cs`。`TargetType.AllEnemies` と `CombatState.GetOpponentsOf` で生存中の敵全体を対象にし、`PowerCmd.Apply<BurnPower>` を敵ごとに呼んで火傷を付与。`IntVar("Burn", 2)` を強化時に+1。処理意図を日本語コメントで記載。
+- **追加**：`BleachMod/Hinamori/Cards/TobiumesSpark.cs`。`TargetType.AllEnemies` と `CombatState.GetOpponentsOf` で生存中の敵全体を対象にし、`PowerCmd.Apply<BurnPower>` を敵ごとに呼んで火傷を付与。`IntVar("Burn", 2)` を強化時に+1。処理意図を日本語コメントで記載。
 - **更新**：`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json` にカード名と敵全体への火傷付与説明を追加。
 - **更新**：`docs/CardList.md` に確定仕様・レアリティ・実装状況 `実装済・未確認` を反映。
 - **更新**：`docs/ImplementedMethodReference.md` に使用メソッドと既存実装の参照元を追記。
@@ -58,7 +58,7 @@
 ## 2026-11-20：飛梅の炎舞の仕様確定・実装
 
 - **確定仕様**：アンコモンのアタック、1EN、敵1体に6ダメージを与え、対象の火傷数と同量の火種を獲得。強化後は9ダメージ、火種獲得量は同じ。
-- **追加**：`HinamoriModCode/Cards/TobiumesFlameDance.cs`。`GetPower<BurnPower>()?.Amount` で攻撃前の火傷スタック数を取得し、`DamageCmd.Attack` で攻撃後、`EmberCmd.GainEmber` で同量の火種を獲得。火傷がない敵は0扱い。攻撃で敵が倒れた場合も攻撃前の火傷数を使う。日本語コメントを記載。
+- **追加**：`BleachMod/Hinamori/Cards/TobiumesFlameDance.cs`。`GetPower<BurnPower>()?.Amount` で攻撃前の火傷スタック数を取得し、`DamageCmd.Attack` で攻撃後、`EmberCmd.GainEmber` で同量の火種を獲得。火傷がない敵は0扱い。攻撃で敵が倒れた場合も攻撃前の火傷数を使う。日本語コメントを記載。
 - **更新**：`HinamoriMod/localization/jpn/cards.json` と `HinamoriMod/localization/eng/cards.json` にカード名・説明文を追加。
 - **更新**：`docs/CardList.md` にレアリティ・強化効果・実装状況 `実装済・未確認` を反映。
 - **更新**：`docs/ImplementedMethodReference.md` に使用メソッドと既存ソースの参照元を追記。
@@ -68,7 +68,7 @@
 ## 2026-11-20：燃焼促進の仕様確定・実装
 
 - **確定仕様**：アンコモンのスキル、2EN、敵1体の火傷スタックを2倍にして廃棄。強化後は1EN、火傷2倍・廃棄は維持。
-- **追加**：`HinamoriModCode/Cards/AcceleratedCombustion.cs`。対象の既存 `BurnPower` を `GetPower<BurnPower>()` で取得し、現在のスタックと同じ量を `PowerCmd.Apply<BurnPower>` で追加して2倍にする。火傷がない場合は何もしない。`CanonicalKeywords` に廃棄を指定し、`EnergyCost.UpgradeBy(-1)` で強化コストを下げる。処理意図を日本語コメントで記載。
+- **追加**：`BleachMod/Hinamori/Cards/AcceleratedCombustion.cs`。対象の既存 `BurnPower` を `GetPower<BurnPower>()` で取得し、現在のスタックと同じ量を `PowerCmd.Apply<BurnPower>` で追加して2倍にする。火傷がない場合は何もしない。`CanonicalKeywords` に廃棄を指定し、`EnergyCost.UpgradeBy(-1)` で強化コストを下げる。処理意図を日本語コメントで記載。
 - **更新**：`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json` にカード名と説明文を追加。
 - **更新**：`docs/CardList.md` のレアリティ・強化仕様・実装状況を `実装済・未確認` に更新。
 - **更新**：`docs/ImplementedMethodReference.md` に既存メソッドの参照元と用途を追記。
@@ -78,7 +78,7 @@
 ## 2026-11-20：炎の拘束の仕様確定・実装
 
 - **確定仕様**：コモンのスキル、1EN、敵1体へ火傷2、自分に5ブロック。強化後は火傷3、5ブロック。
-- **追加**：`HinamoriModCode/Cards/FlameBind.cs`。既存の `PowerCmd.Apply<BurnPower>` と `CreatureCmd.GainBlock` を組み合わせ、対象への火傷付与→自分のブロック獲得の順で処理。`GainsBlock` を有効化し、火傷数だけ強化。処理意図を日本語コメントで記載。
+- **追加**：`BleachMod/Hinamori/Cards/FlameBind.cs`。既存の `PowerCmd.Apply<BurnPower>` と `CreatureCmd.GainBlock` を組み合わせ、対象への火傷付与→自分のブロック獲得の順で処理。`GainsBlock` を有効化し、火傷数だけ強化。処理意図を日本語コメントで記載。
 - **更新**：`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json` に名称と説明を追加。前回実装の「飛梅の炎撃」の説明文にあった二重エスケープ改行も両言語で修正。
 - **更新**：`docs/CardList.md` のレアリティ・強化効果・実装状況を `実装済・未確認` に変更。
 - **更新**：`docs/ImplementedMethodReference.md` に使用メソッドと既存実装の参照元を追記。
@@ -88,7 +88,7 @@
 ## 2026-11-20：飛梅の炎撃の仕様確定・実装
 
 - **確定仕様**：コモン、2EN、敵1体に12ダメージ＋火傷3。強化後は12ダメージ＋火傷5。
-- **追加**：`HinamoriModCode/Cards/TobiumesFlameStrike.cs`。既存の単体攻撃と `PowerCmd.Apply<BurnPower>` を利用し、攻撃後に対象が生存している場合のみ火傷を付与。強化では火傷数のみ増加。日本語コメントで処理意図を記載。
+- **追加**：`BleachMod/Hinamori/Cards/TobiumesFlameStrike.cs`。既存の単体攻撃と `PowerCmd.Apply<BurnPower>` を利用し、攻撃後に対象が生存している場合のみ火傷を付与。強化では火傷数のみ増加。日本語コメントで処理意図を記載。
 - **更新**：`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json` に名称・説明を追加。英語版の「炎の守り」に残っていた改行の二重エスケープも修正。
 - **更新**：`docs/CardList.md` のレアリティ・強化効果を確定し、実装状況を `実装済・未確認` に変更。
 - **更新**：`docs/ImplementedMethodReference.md` に既存の火傷付与メソッドの利用例を追記。
@@ -106,7 +106,7 @@
 
 ## 2026-11-20：炎の守りを新規実装
 
-- **追加**：`HinamoriModCode/Cards/FlameGuard.cs`。コモン、1EN、自分に8ブロックを付与して火種を5獲得。強化後は8ブロックのまま火種8獲得。日本語コメントで通常・強化後の効果、処理順、共通コマンドの利用目的を記載。
+- **追加**：`BleachMod/Hinamori/Cards/FlameGuard.cs`。コモン、1EN、自分に8ブロックを付与して火種を5獲得。強化後は8ブロックのまま火種8獲得。日本語コメントで通常・強化後の効果、処理順、共通コマンドの利用目的を記載。
 - **更新**：`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json` に炎の守りのカード名・効果を追加。前回追加した飛梅の一閃の説明文について、文字列内の改行が二重エスケープされていたため修正。
 - **更新**：`docs/CardList.md` の炎の守りを `実装済・未確認` に変更。
 - **更新**：`docs/ImplementedMethodReference.md` に `GainsBlock`、`BlockVar`、`CreatureCmd.GainBlock`、`ForgeVar`、`EmberCmd.GainEmber`、`UpgradeValueBy` と参照元を追加。
@@ -115,7 +115,7 @@
 
 ## 2026-11-20：飛梅の一閃を新規実装
 
-- **追加**：`HinamoriModCode/Cards/TobiumesSlash.cs`。コモン、1EN、敵1体に7ダメージを与え、攻撃後に火種を7獲得。強化後はダメージ7のまま火種10獲得。日本語コメントで通常・強化後の効果、対象確認、攻撃と火種の処理順序を説明。
+- **追加**：`BleachMod/Hinamori/Cards/TobiumesSlash.cs`。コモン、1EN、敵1体に7ダメージを与え、攻撃後に火種を7獲得。強化後はダメージ7のまま火種10獲得。日本語コメントで通常・強化後の効果、対象確認、攻撃と火種の処理順序を説明。
 - **更新**：`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json` にカード名と効果説明を追加。
 - **更新**：`docs/CardList.md` の「飛梅の一閃」を `実装済・未確認` に変更。
 - **更新**：`docs/ImplementedMethodReference.md` に使用した `DamageCmd.Attack`、`EmberCmd.GainEmber`、`DynamicVars.Forge.UpgradeValueBy` 等と参照元を追記。
@@ -147,7 +147,7 @@
 
 - **追加**：`docs/ImplementedMethodReference.md`
 - **内容**：直接確認した12カードと共通基底クラスの使用メソッド、処理の意味、実装例、注意点を一覧化。既存コードにないAPIを推測していない。全カードの網羅調査は未完了と明記。
-- **コメント追加対象**：`HinamoriModCode/Cards/WhiteLightning.cs`、`SpiritualEnergyConversion.cs`、`BlueFirefall.cs`、`RedSmokeEscape.cs`、`SpiritualPressureFocus.cs`、`SpiritualPressureRelease.cs`、`ChainBinding.cs`。
+- **コメント追加対象**：`BleachMod/Hinamori/Cards/WhiteLightning.cs`、`SpiritualEnergyConversion.cs`、`BlueFirefall.cs`、`RedSmokeEscape.cs`、`SpiritualPressureFocus.cs`、`SpiritualPressureRelease.cs`、`ChainBinding.cs`。
 - **変更理由**：新規カード実装時に既存処理を探し直す負担を減らし、既存ソースの処理意図を分かりやすくするため。
 - **動作変更**：なし（コメントとドキュメントのみ）。
 - **確認状況**：GitHubの実装ソースを確認して記録。ビルド・ゲーム内動作は未確認。今後、未調査カードの確認と一覧への追記が必要。
@@ -161,7 +161,7 @@
 
 ## 2026-11-20：逆境の炎を実装（ゲーム内動作未確認）
 
-- **変更対象**：`HinamoriModCode/Cards/AdversityFlame.cs`、`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json`、`docs/CardList.md`
+- **変更対象**：`BleachMod/Hinamori/Cards/AdversityFlame.cs`、`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json`、`docs/CardList.md`
 - **変更内容**：アンコモン・1ENの「逆境の炎」を追加。通常は手札の状態異常をすべて廃棄し、廃棄札に移動した枚数×2の火種を獲得。強化後は呪いも対象に追加。
 - **実装方法**：既存の「霊圧解放」と同じ `CardCmd.Exhaust` と、既存の「炎の気配」と同じ `EmberCmd.GainEmber` を使用。手札の対象を先に一覧化し、廃棄後に廃棄札に存在するカードを計数。火種は合計値を1回で獲得する。
 - **コメント**：C#に通常・強化後効果、対象の絞り込み、廃棄成功判定、火種付与の理由を日本語で記載。

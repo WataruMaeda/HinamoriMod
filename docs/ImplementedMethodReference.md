@@ -6,7 +6,7 @@
 
 ## 1. 確認したカードと主な処理
 
-| カード | C#ファイル（`HinamoriModCode/Cards/` 以下） | 使用する主なメソッド・プロパティ | ソース上で確認した用途 |
+| カード | C#ファイル（`BleachMod/Hinamori/Cards/` 以下） | 使用する主なメソッド・プロパティ | ソース上で確認した用途 |
 |---|---|---|---|
 | 白雷 | `WhiteLightning.cs` | `DamageCmd.Attack`, `CardPileCmd.Draw` | 単体攻撃→ドロー |
 | 蒼火墜 | `BlueFirefall.cs` | `SpendChant`, `DamageCmd.Attack`, `EmberCmd.GainEmber` | 詠唱消費→全体攻撃→火種獲得 |

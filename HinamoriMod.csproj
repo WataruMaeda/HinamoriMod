@@ -73,7 +73,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="HinamoriModCode\DynamicVars\" />
+      <Folder Include="BleachMod\Hinamori\DynamicVars\" />
       <Folder Include="HinamoriMod\images\card_portraits\big\" />
       <Folder Include="HinamoriMod\images\powers\big\" />
       <Folder Include="HinamoriMod\images\relics\big\" />

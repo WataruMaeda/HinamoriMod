@@ -19,7 +19,7 @@
 3. **`WataruMaeda/Sts2BaseData` の `main` ブランチにある `GameReference/README.md`** を読み、調査済みAPI・処理フローの索引を把握する。
 4. **`GameReference/GameVersion.md`** で解析した `sts2.dll` のビルド番号・SHA-256・解析日時を確認する。現行ゲームDLLとの一致は別途検証が必要。記載されたバージョンでの静的解析結果を最新版の保証として扱わない。
 5. 依頼内容に応じ、**`GameReference/API/`、`GameReference/Mechanics/`、`GameReference/Powers/`** の該当ファイルを読む。全ファイルを無条件に読み込む必要はない。
-6. **指定ブランチの実コード**（例: `HinamoriModCode/Cards/`、`Powers/`、`Relics/`、`Patches/`、`MainFile.cs`）と、必要なローカライズ（`HinamoriMod/localization/`）を確認する。
+6. **指定ブランチの実コード**（例: `BleachMod/Hinamori/Cards/`、`Powers/`、`Relics/`、`Patches/`、`MainFile.cs`）と、必要なローカライズ（`HinamoriMod/localization/`）を確認する。
 7. 変更前に影響範囲・既存の無料化、リプレイ、自動プレイ、詠唱・火種・火傷との相互作用を確認する。
 8. 実装後、可能な範囲でビルド・テストを行い、未実施の検証は明確に未実施と報告する。GitHub上のソース閲覧だけで「ビルド成功」「ゲーム内動作確認済み」と言わない。
 
@@ -42,21 +42,21 @@
 ## 4. 実装上の重要な既存仕様
 
 ### 詠唱・カード使用
-- 基本処理: `HinamoriModCode/Cards/HinamoriModCard.cs` の `EffectiveChantCost`、`IsPlayable`、`SpendChant` を確認する。
+- 基本処理: `BleachMod/Hinamori/Cards/HinamoriModCard.cs` の `EffectiveChantCost`、`IsPlayable`、`SpendChant` を確認する。
 - リプレイでは詠唱を再消費しない（`CardPlay.IsFirstInSeries`）。
 - 騒乱（Mayhem）などの自動プレイは `CardPlay.IsAutoPlay` が true なら通常の詠唱消費を省略する。
-- **虚無化（Void Form）** は手動プレイのEN・スター無料化であり、`IsAutoPlay` は false。詠唱無料化は `VoidFormPower.TryModifyEnergyCostInCombatLate` の適用判定を用い、`CardModel.SpendResources` 直前に Harmony Prefix で記録する。参照: `GameReference/Powers/VoidFormPower.md`、`GameReference/Mechanics/CostCalculation.md`、`HinamoriModCode/Patches/CaptureVoidFormResourcePaymentPatch.cs`。
+- **虚無化（Void Form）** は手動プレイのEN・スター無料化であり、`IsAutoPlay` は false。詠唱無料化は `VoidFormPower.TryModifyEnergyCostInCombatLate` の適用判定を用い、`CardModel.SpendResources` 直前に Harmony Prefix で記録する。参照: `GameReference/Powers/VoidFormPower.md`、`GameReference/Mechanics/CostCalculation.md`、`BleachMod/Hinamori/Patches/CaptureVoidFormResourcePaymentPatch.cs`。
 - **黒棺**（`BlackCoffinMomo`）は固定詠唱コストを持たず、独自に現在の詠唱を全消費し、リプレイでは初回の消費量を再利用する。一般的な無料化の変更でこの仕様を暗黙に変更しない。
 - Xコストの虚無化対応は上記実装で対象外。根拠なしに対応済みと主張しない。
 
 ### 火種・火傷
 - 火種（Ember）は戦闘中に蓄積する設計。火種獲得や参照の処理は現在のコードを優先して確認する。
-- 火傷（BurnPower）は対象のターン開始時にスタック数に等しいHPダメージ、対象のターン終了時にスタックを1減らす。火傷中の攻撃ダメージは25%減（脱力と乗算）。変更時は `HinamoriModCode/Powers/BurnPower.cs` の実装を確認する。
+- 火傷（BurnPower）は対象のターン開始時にスタック数に等しいHPダメージ、対象のターン終了時にスタックを1減らす。火傷中の攻撃ダメージは25%減（脱力と乗算）。変更時は `BleachMod/Hinamori/Powers/BurnPower.cs` の実装を確認する。
 - 鬼道の独自コスト、無料化、火種・火傷、複数ヒット、全体攻撃、リプレイ、ターン開始・終了処理は互いに影響するため、単独のカードだけでなく関連フックも確認する。
 
 ### レリック・パッチ
-- レリック実装は `HinamoriModCode/Relics/`、Harmonyパッチは `HinamoriModCode/Patches/` を参照する。
-- `HinamoriModCode/MainFile.cs` の `Initialize()` が `harmony.PatchAll(assembly)` を実行する。
+- レリック実装は `BleachMod/Hinamori/Relics/`、Harmonyパッチは `BleachMod/Hinamori/Patches/` を参照する。
+- `BleachMod/Shared/MainFile.cs` の `Initialize()` が `harmony.PatchAll(assembly)` を実行する。
 - Harmonyで本体メソッドを変更する場合、DLLで正確な対象シグネチャとタイミングを確認する。マルチプレイやゲーム更新時の影響にも注意する。
 
 ## 5. 作業と検証の基本手順
@@ -190,7 +190,7 @@ HinamoriMod/
 
 ## 15. キャラクター間の実装分離・既存処理の保護
 
-- 日番谷の開発は原則 `HinamoriModCode/Characters/Hitsugaya/` 内で完結させる。必要な日番谷専用ローカライズ・画像・設計資料の追加は許可するが、既存キャラクターの項目は変更しない。
+- 日番谷の開発は原則 `BleachMod/Hitsugaya/` 内で完結させる。必要な日番谷専用ローカライズ・画像・設計資料の追加は許可するが、既存キャラクターの項目は変更しない。
 - 日番谷の開発を理由に雛森の既存コード・仕様・挙動を変更しない。既存処理の流用を目的とした共通化、リファクタリング、既存パッチへの分岐追加も無断で行わない。
 - 共通処理や既存キャラクターの変更が必要な場合は、変更理由・対象ファイル・影響範囲・代替案を事前に提示し、ユーザーの明示的な承認を得てから変更する。
 - 効果未確定のカード・レリック等は実装・初期所持設定を行わない。他キャラクターと同じ効果だと推測して確定しない。仕様書とユーザーの最新指示が矛盾する場合は最新指示を優先し、資料を修正する。

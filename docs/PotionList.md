@@ -29,7 +29,7 @@
 
 ## 実装上の注意
 
-`HinamoriModCode/Character/HinamoriModPotionPool.cs` は既存のプールクラスだが、現状ではポーション個別の登録処理は確認できない。カード・レリックと同様の自動登録が使えるかも検証する。
+`BleachMod/Hinamori/Character/HinamoriModPotionPool.cs` は既存のプールクラスだが、現状ではポーション個別の登録処理は確認できない。カード・レリックと同様の自動登録が使えるかも検証する。
 
 6種類は `CustomPotionModel` を継承し、`OnUse` と `PotionRarity`・`PotionUsage`・`TargetType` を実装した。**ビルド・実ゲーム検証前なので使用可能とは断言できない。**
 
