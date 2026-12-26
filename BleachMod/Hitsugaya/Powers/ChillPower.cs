@@ -29,7 +29,6 @@ public class ChillPower : CustomPowerModel
             return;
 
         // 本体のスタンが拒否される強制行動では、行動を壊したり氷結だけを失ったりしない。
-        // TODO: 強制行動も上書きするかは仕様確認待ち。
         var machine = monster.MoveStateMachine;
         if (!monster.NextMove.CanTransitionAway || machine == null || machine.StateLog.Count == 0 ||
             !machine.States.ContainsKey(machine.StateLog[^1].Id))

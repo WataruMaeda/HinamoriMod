@@ -9,7 +9,7 @@
 | 霜天に坐せ | 1 | Skill | Basic | 1→0 | 氷1生成 | 氷1生成 | 実装済・未検証 |
 | 氷輪丸 | 1 | Attack | Basic | 1→1 | 氷1消費、10ダメージ、氷結3 | 氷1消費、10ダメージ、氷結5 | 実装済・未検証（凍結抽選実装済み・実機未確認） |
 
-氷輪丸の氷消費ではブロックを獲得しない（確定）。旧候補名「氷竜旋尾」は卍解専用に移動済み。
+氷輪丸の氷消費ではブロックを獲得しない。手動EN無料時・卍解・自動使用・リプレイは氷消費なし。旧候補名「氷竜旋尾」は卍解専用に移動済み。
 
 ## 通常カード
 | 名前 | タイプ | レアリティ | EN 通常→強化 | 効果 | 状態 |
@@ -24,7 +24,7 @@
 | 悪夢 | Skill | Rare | 3→2 | 手札1枚を選択、次ターンにコピー3枚を手札に加える。廃棄 | ドロー前の複製実装済み・実機未確認（NightmareToshiro、Nightmare） |
 | 激昂 | Skill | Rare | 1→0 | 次ターンのアタックダメージ2倍、ブロック獲得不可。廃棄 | 予約・倍率・ブロック禁止追加、未検証（RageToshiro、Rage） |
 | とどめの一撃 | Attack | Rare | 1→1 | 15→20ダメージ、リーサル時追加カード報酬。廃棄 | 狩猟準拠の報酬実装済み・実機未確認（FinishingBlowToshiro、Finishing Blow） |
-| 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷含む） | 軽減実装済み・実機未確認（WinterFireworksToshiro、Winter Fireworks） |
+| 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷・毒・火傷を含む） | 軽減実装済み・実機未確認（WinterFireworksToshiro、Winter Fireworks） |
 | 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
 | 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | 人形生成実装済み・実機未確認 |
 | 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | 人形生成実装済み・実機未確認 |

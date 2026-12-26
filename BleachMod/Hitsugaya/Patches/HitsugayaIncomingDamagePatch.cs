@@ -16,7 +16,7 @@ namespace BleachMod.Hitsugaya.Patches;
 internal static class HitsugayaIncomingDamagePatch
 {
     [HarmonyPostfix]
-    private static void Postfix(Creature? target, Creature? dealer, ValueProp props,
+    private static void Postfix(Creature? target, ValueProp props,
         ModifyDamageHookType modifyDamageHookType, ref IEnumerable<AbstractModel> modifiers, ref decimal __result)
     {
         if (target?.Player == null || __result <= 0m ||
@@ -28,9 +28,8 @@ internal static class HitsugayaIncomingDamagePatch
         if (mediation == null && winter == null)
             return;
 
-        // 本体の自傷カードは Move | Unpowered | Unblockable。毒などの直接HP喪失は仕様確定まで除外。
-        bool attackOrSelfDamage = dealer == target || props.HasFlag(ValueProp.Move);
-        int stacks = !props.HasFlag(ValueProp.Unblockable) || attackOrSelfDamage ? winter?.Amount ?? 0 : 0;
+        // 冬の花火は毒・火傷・自傷などの防御不能ダメージも対象。仲裁は攻撃だけに適用する。
+        int stacks = winter?.Amount ?? 0;
         __result = IncomingDamage.Reduce(__result, mediation?.Available == true && props.IsPoweredAttack(),
             stacks, out bool mediated);
         if (mediated)
