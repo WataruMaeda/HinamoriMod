@@ -192,6 +192,8 @@
   "BLEACHMOD-ROKUI_HYOKETSUJIN_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold].",
   "BLEACHMOD-ICE_PENTAGRAM_TOSHIRO.title": "Ice Pentagram",
   "BLEACHMOD-ICE_PENTAGRAM_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold].",
+  "BLEACHMOD-ICE_RESTRAINT_TOSHIRO.title": "Ice Restraint",
+  "BLEACHMOD-ICE_RESTRAINT_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold].",
   "BLEACHMOD-RETURNED_POWER_TOSHIRO.title": "Returned Power",
   "BLEACHMOD-RETURNED_POWER_TOSHIRO.description": "Generate [gold]Ice[/gold] up to capacity.\nDraw {Cards:diff()} cards.",
   "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.title": "True Power of Hyorinmaru",

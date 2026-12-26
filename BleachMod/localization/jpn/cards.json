@@ -192,6 +192,8 @@
   "BLEACHMOD-ROKUI_HYOKETSUJIN_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷結[/gold]{Chill:diff()}を与える。",
   "BLEACHMOD-ICE_PENTAGRAM_TOSHIRO.title": "氷の五芒星",
   "BLEACHMOD-ICE_PENTAGRAM_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷結[/gold]{Chill:diff()}を与える。",
+  "BLEACHMOD-ICE_RESTRAINT_TOSHIRO.title": "氷の拘束",
+  "BLEACHMOD-ICE_RESTRAINT_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷結[/gold]{Chill:diff()}を与える。",
   "BLEACHMOD-RETURNED_POWER_TOSHIRO.title": "帰ってきた力",
   "BLEACHMOD-RETURNED_POWER_TOSHIRO.description": "[gold]氷[/gold]を上限まで生成する。\nカードを{Cards:diff()}枚引く。",
   "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.title": "氷輪丸の真の力",

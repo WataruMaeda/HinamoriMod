@@ -120,3 +120,6 @@ AttackIntent 経由の計算のみ冬の花火を除外。仲裁と実ダメー�
 
 ## 2026-12-27 氷の五芒星
 Common、Attack、2EN、単体12→15ダメージ、氷結6→7、氷消費・卍解条件なし。IcePentagramToshiro のC#・日英翻訳を追加。六衣氷結陣と同じ攻撃・氷結付与APIを使用。通常報酬への出現、強化表示、ビルド・実機未検証。画像 ice_pentagram_toshiro.png は未反映。
+
+## 2026-12-27 氷の拘束
+Common、Attack、1EN、単体3ダメージ、氷結5→8、氷消費・卍解条件なし。IceRestraintToshiro のC#・日英翻訳追加。氷の五芒星と同じAPIを使用。画像未反映、ビルド・実機未検証。
