@@ -1,13 +1,13 @@
 using System.Linq;
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
-namespace HinamoriMod.HinamoriModCode.Relics;
+namespace BleachMod.Hinamori.Relics;
 
 /// <summary>
 /// 飛梅の残り火。所有者の手札を引く直前に、生存しているランダムな敵1体へ火傷1を付与する。後続のデバフ付与フックに選択コンテキストを渡す。

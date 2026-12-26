@@ -2,7 +2,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Cards;
+namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 虚像。1EN、氷の人形5。強化で8。人形生成処理はTODO。

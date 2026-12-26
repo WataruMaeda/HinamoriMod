@@ -1,16 +1,16 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Extensions;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Shared.Extensions;
 using MegaCrit.Sts2.Core.Entities.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 雛森専用パワーの基底クラス。モデルIDから通常・拡大アイコンのパスを解決する。
 /// </summary>
 public abstract class HinamoriModPower : CustomPowerModel
 {
-    //Loads from HinamoriMod/images/powers/your_power.png
+    //Loads from BleachMod/images/powers/your_power.png
     public override string CustomPackedIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PowerImagePath();
     public override string CustomBigIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigPowerImagePath();
 

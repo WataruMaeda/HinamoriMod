@@ -1,6 +1,6 @@
 ﻿using Godot;
 
-namespace HinamoriMod.HinamoriModCode.Extensions;
+namespace BleachMod.Shared.Extensions;
 
 //Mostly utilities to get asset paths.
 /// <summary>

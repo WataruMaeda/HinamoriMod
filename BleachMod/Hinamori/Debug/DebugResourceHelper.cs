@@ -2,14 +2,14 @@
 using System;
 using System.Linq;
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Cards;
-using HinamoriMod.HinamoriModCode.Commands;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Cards;
+using BleachMod.Hinamori.Commands;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 
-namespace HinamoriMod.HinamoriModCode.Debug;
+namespace BleachMod.Hinamori.Debug;
 
 /// <summary>
 /// 戦闘デバッグで詠唱・火種などのリソースを操作する処理を提供する。

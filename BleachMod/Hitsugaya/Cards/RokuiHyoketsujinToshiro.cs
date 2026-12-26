@@ -3,9 +3,9 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+using BleachMod.Hitsugaya.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Cards;
+namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 六衣氷結陣。2EN、敵1体に10ダメージと氷結10。強化で14ダメージと氷結15。

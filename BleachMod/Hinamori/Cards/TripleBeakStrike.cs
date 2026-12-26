@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Cards;
+namespace BleachMod.Hinamori.Cards;
 
 /// <summary>
 /// 縛道の三十・嘴突三閃

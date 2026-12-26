@@ -5,7 +5,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Cards;
+namespace BleachMod.Hinamori.Cards;
 
 /// <summary>
 /// 縛道の八十一・断空

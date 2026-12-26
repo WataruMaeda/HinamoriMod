@@ -13,7 +13,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Cards;
+namespace BleachMod.Hinamori.Cards;
 
 /// <summary>
 /// 破道の九十一・千手皎天汰炮

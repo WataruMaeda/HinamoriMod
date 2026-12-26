@@ -1,8 +1,8 @@
 ﻿using BaseLib.Abstracts;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Shared.Extensions;
 using Godot;
 
-namespace HinamoriMod.HinamoriModCode.Character;
+namespace BleachMod.Hinamori.Character;
 
 /// <summary>
 /// 雛森専用ポーションを登録するプール。ポーションプールの表示色を指定する。

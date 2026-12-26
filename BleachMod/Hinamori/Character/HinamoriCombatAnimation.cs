@@ -1,6 +1,6 @@
 using Godot;
 
-namespace HinamoriMod.HinamoriModCode.Character;
+namespace BleachMod.Hinamori.Character;
 
 /// <summary>
 /// 雛森の戦闘アニメーションの名前と本体のアニメーターに渡す状態遷移を定義する。

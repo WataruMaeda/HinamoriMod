@@ -1,9 +1,9 @@
 ﻿
 using Godot;
-using HinamoriMod.HinamoriModCode.Commands;
+using BleachMod.Hinamori.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 
-namespace HinamoriMod.HinamoriModCode.UI;
+namespace BleachMod.Hinamori.UI;
 
 /// <summary>
 /// 戦闘UIでプレイヤーの火種残量を表示する Godot コントロール。
@@ -28,7 +28,7 @@ public partial class NEmberCounter : Control
             StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered,
             MouseFilter = MouseFilterEnum.Ignore,
             Texture = ResourceLoader.Load<Texture2D>(
-                "res://HinamoriMod/images/icons/ember_icon.png")
+                "res://BleachMod/images/icons/ember_icon.png")
         };
 
         AddChild(icon);

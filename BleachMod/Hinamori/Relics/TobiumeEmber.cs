@@ -1,9 +1,9 @@
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Commands;
+using BleachMod.Hinamori.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 
-namespace HinamoriMod.HinamoriModCode.Relics;
+namespace BleachMod.Hinamori.Relics;
 
 /// <summary>
 /// 飛梅の火種。所有者のエナジーリセット後に火種3を得る。

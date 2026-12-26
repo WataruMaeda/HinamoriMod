@@ -4,7 +4,7 @@ using System.Linq;
 using System.Reflection;
 using MegaCrit.Sts2.Core.Entities.Players;
 
-namespace HinamoriMod.HinamoriModCode.Debug;
+namespace BleachMod.Hinamori.Debug;
 
 // Debug-only fallback: inspect game-version-dependent HP members at runtime.
 /// <summary>

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -10,15 +10,15 @@ using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 仲間の救援。破道を引いた直後に自動使用する。強化状態では縛道も対象になる。黒棺は詠唱を全消費し、吊星はカード1枚につき毎ターン1回だけ自動使用する。
 /// </summary>
 public class AlliedRescuePower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/AlliedRescuePower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/AlliedRescuePower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/AlliedRescuePower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/AlliedRescuePower.png";
 
     /// <summary>
     /// 仲間の救援で進行中の自動使用と、そのターンに自動使用済みの吊星を追跡する。

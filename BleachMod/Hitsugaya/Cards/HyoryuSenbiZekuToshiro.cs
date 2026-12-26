@@ -1,14 +1,14 @@
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using System.Linq;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+using BleachMod.Hitsugaya.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Cards;
+namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 氷竜旋尾・絶空。2EN。敵全体に15ダメージと氷結10（強化で18ダメージと氷結15）。

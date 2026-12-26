@@ -2,10 +2,10 @@
 using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
-using HinamoriMod.HinamoriModCode.Character;
-using HinamoriMod.HinamoriModCode.Extensions;
-using HinamoriMod.HinamoriModCode.Powers;
-using HinamoriMod.HinamoriModCode.Relics;
+using BleachMod.Hinamori.Character;
+using BleachMod.Shared.Extensions;
+using BleachMod.Hinamori.Powers;
+using BleachMod.Hinamori.Relics;
 using System.Linq;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
@@ -16,7 +16,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 using System;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Cards;
+namespace BleachMod.Hinamori.Cards;
 
 /// <summary>
 /// 雛森専用カードの基底クラス。破道・縛道の分類、詠唱の使用可否・支払い、カード画像の解決を共通化する。リプレイや自動プレイでは通常の詠唱支払いを省略し、虚無化などの無料化を個別に判定する。

@@ -1,7 +1,7 @@
 ﻿using HarmonyLib;
 using MegaCrit.Sts2.Core.Saves;
 
-namespace HinamoriMod.HinamoriModCode.Patches;
+namespace BleachMod.Hinamori.Patches;
 
 /// <summary>
 /// ProgressState.IsEpochObtained と IsEpochRevealed の結果に介入し、カスタムモードの解放状態を補正する。

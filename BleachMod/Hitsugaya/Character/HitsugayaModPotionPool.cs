@@ -1,8 +1,8 @@
 ﻿using BaseLib.Abstracts;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Shared.Extensions;
 using Godot;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Character;
+namespace BleachMod.Hitsugaya.Character;
 
 /// <summary>
 /// 日番谷専用ポーションを登録するプール。ポーションプールの表示色を指定する。

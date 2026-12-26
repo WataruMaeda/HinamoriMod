@@ -9,7 +9,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Cards;
+namespace BleachMod.Hinamori.Cards;
 
 /// <summary>
 /// 縛道の五十八・掴趾追雀

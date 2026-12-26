@@ -7,7 +7,7 @@ using MegaCrit.Sts2.Core.Nodes.Screens.CharacterSelect;
 using MegaCrit.Sts2.Core.Nodes.Screens.CustomRun;
 using BaseLib.BaseLibScenes;
 
-namespace HinamoriMod.HinamoriModCode.Patches;
+namespace BleachMod.Hinamori.Patches;
 
 /// <summary>
 /// NCustomRunScreen._Ready の完了後、カスタムランのキャラクター選択領域のスクロール設定を補正する。
@@ -29,7 +29,7 @@ public static class CustomRunScrollPatch
             if (buttons == null)
             {
                 GD.PrintErr(
-                    "[HinamoriMod] Button container not found.");
+                    "[BleachMod] Button container not found.");
                 return;
             }
 
@@ -46,7 +46,7 @@ public static class CustomRunScrollPatch
             if (scroll == null)
             {
                 GD.PrintErr(
-                    "[HinamoriMod] Scroll container not found.");
+                    "[BleachMod] Scroll container not found.");
                 return;
             }
 
@@ -54,7 +54,7 @@ public static class CustomRunScrollPatch
             scroll.InitFocusScrolling();
 
             GD.Print(
-                $"[HinamoriMod] CustomRun scroll configured. " +
+                $"[BleachMod] CustomRun scroll configured. " +
                 $"Buttons={count}, " +
                 $"ContentWidth={buttons.Size.X}, " +
                 $"ViewportWidth={scroll.Size.X}");
@@ -62,7 +62,7 @@ public static class CustomRunScrollPatch
         catch (Exception ex)
         {
             GD.PrintErr(
-                $"[HinamoriMod] CustomRun scroll failed: {ex}");
+                $"[BleachMod] CustomRun scroll failed: {ex}");
         }
     }
 }

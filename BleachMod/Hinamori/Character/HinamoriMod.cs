@@ -1,15 +1,15 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Utils.NodeFactories;
 using Godot;
-using HinamoriMod.HinamoriModCode.Cards;
-using HinamoriMod.HinamoriModCode.Extensions;
-using HinamoriMod.HinamoriModCode.Relics;
+using BleachMod.Hinamori.Cards;
+using BleachMod.Shared.Extensions;
+using BleachMod.Hinamori.Relics;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
 
-namespace HinamoriMod.HinamoriModCode.Character;
+namespace BleachMod.Hinamori.Character;
 
 /// <summary>
 /// 雛森桃のキャラクターモデル。初期デッキ・レリック、各抽選プール、Godot の画面・戦闘リソースを指定する。
@@ -73,14 +73,14 @@ public class HinamoriMod : PlaceholderCharacterModel
         }
     }
     /// <summary>戦闘画面左上のキャラクターアイコン</summary>
-    public override string CustomIconTexturePath => "res://HinamoriMod/images/icons/hinamori_icon.png";
+    public override string CustomIconTexturePath => "res://BleachMod/images/icons/hinamori_icon.png";
     /// <summary>キャラクター選択画面のキャラクターアイコン</summary>
-    public override string CustomCharacterSelectIconPath => "res://HinamoriMod/images/character/hinamori_icon.png";
+    public override string CustomCharacterSelectIconPath => "res://BleachMod/images/character/hinamori_icon.png";
     public override string CustomCharacterSelectLockedIconPath => "char_select_char_name_locked.png".CharacterUiPath();
-    public override string CustomMapMarkerPath => "res://HinamoriMod/images/icons/hinamori_icon.png";
+    public override string CustomMapMarkerPath => "res://BleachMod/images/icons/hinamori_icon.png";
     /// <summary>キャラクター選択画面の画像</summary>
-    public override string CustomCharacterSelectBg => "res://HinamoriMod/scenes/hinamori_select_bg.tscn";
+    public override string CustomCharacterSelectBg => "res://BleachMod/scenes/hinamori_select_bg.tscn";
 
     /// <summary>戦闘画面の雛森桃：8フレームの待機アニメーションを表示</summary>
-    public override string CustomVisualPath => "res://HinamoriMod/scenes/hinamori_idle.tscn";
+    public override string CustomVisualPath => "res://BleachMod/scenes/hinamori_idle.tscn";
 }

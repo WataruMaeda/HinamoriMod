@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 
-namespace HinamoriMod.HinamoriModCode.Cards;
+namespace BleachMod.Hinamori.Cards;
 
 /// <summary>
 /// 鬼道の応用
@@ -37,7 +37,7 @@ public class KidoApplicationMomo : HinamoriModCard
 
         var selected = (await CardSelectCmd.FromHand(
             prefs: new CardSelectorPrefs(
-                new LocString("card_selection", "HINAMORIMOD_TO_REPLAY"), 1),
+                new LocString("card_selection", "BLEACHMOD_TO_REPLAY"), 1),
             context: choiceContext,
             player: Owner,
             filter: card => card is HinamoriModCard momo

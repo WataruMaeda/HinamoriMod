@@ -1,10 +1,10 @@
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Commands;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+using BleachMod.Hitsugaya.Commands;
+using BleachMod.Hitsugaya.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Relics;
+namespace BleachMod.Hitsugaya.Relics;
 
 /// <summary>氷輪丸の鍔。氷容量を2増やし、毎ターン開始時に空きがあれば氷1を生成する。満杯時は解放しない。</summary>
 public class HyorinmaruGuard : HitsugayaModRelic

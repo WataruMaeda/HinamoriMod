@@ -3,10 +3,10 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Commands;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+using BleachMod.Hitsugaya.Commands;
+using BleachMod.Hitsugaya.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Cards;
+namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 氷輪丸。1ENと氷1を消費し10ダメージ、氷結3（強化5）。リプレイでは氷を再消費しない。

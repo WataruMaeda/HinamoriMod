@@ -5,9 +5,9 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+using BleachMod.Hitsugaya.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Cards;
+namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 氷天百華葬。2EN。敵全体に氷結20（強化で30）。

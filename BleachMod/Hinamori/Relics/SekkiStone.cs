@@ -1,5 +1,5 @@
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Relics;
@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace HinamoriMod.HinamoriModCode.Relics;
+namespace BleachMod.Hinamori.Relics;
 
 /// <summary>
 /// 殺気石。破道・縛道を5回使うたびに10ブロックを得る。使用回数は戦闘開始時に初期化する。

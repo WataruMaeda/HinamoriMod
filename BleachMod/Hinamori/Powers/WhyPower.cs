@@ -1,5 +1,5 @@
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Commands;
+using BleachMod.Hinamori.Commands;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
@@ -7,15 +7,15 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Saves.Runs;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// どうして。所有者のエナジーリセット後、通常スタックごとに火種1を消費して筋力・敏捷性を1ずつ得る。強化スタックでは消費と獲得が各2になり、通常分より先に処理する。火種が足りない効果は発動しない。
 /// </summary>
 public class WhyPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/WhyPower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/WhyPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/WhyPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/WhyPower.png";
 
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

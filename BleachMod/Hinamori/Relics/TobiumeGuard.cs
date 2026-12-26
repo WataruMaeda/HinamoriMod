@@ -1,9 +1,9 @@
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Commands;
+using BleachMod.Hinamori.Commands;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.Rooms;
 
-namespace HinamoriMod.HinamoriModCode.Relics;
+namespace BleachMod.Hinamori.Relics;
 
 /// <summary>
 /// 飛梅の鍔。戦闘部屋に入ったときに火種10を得る。

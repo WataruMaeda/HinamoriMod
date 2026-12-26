@@ -1,18 +1,18 @@
 using System;
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.Models;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 破道コスト軽減。次の破道のEN・詠唱コストをスタック数分軽減する。詠唱の支払い処理で効果を消費する。
 /// </summary>
 public class HadoChantDiscountPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/HadoChantDiscountPower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/HadoChantDiscountPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/HadoChantDiscountPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/HadoChantDiscountPower.png";
 
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

@@ -4,14 +4,14 @@ using System.Linq;
 using System.Reflection;
 using System.Threading.Tasks;
 using HarmonyLib;
-using HinamoriMod.HinamoriModCode.Relics;
+using BleachMod.Hinamori.Relics;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
 using MegaCrit.Sts2.Core.Events;
 using MegaCrit.Sts2.Core.Models;
 
-namespace HinamoriMod.HinamoriModCode.Patches;
+namespace BleachMod.Hinamori.Patches;
 
 /// <summary>
 /// AncientEventModel の選択肢生成後に追加報酬を登録する。選択時に同じエンシェントの候補から未所持レリックを抽選し、使用済み状態を保存する。ピア間で一致するよう候補順を固定し、プレイヤーの報酬RNGを使う。
@@ -27,7 +27,7 @@ public static class AncientBonusRelicPatch
         if (__result == null)
             return;
 
-        Godot.GD.Print("[HinamoriMod] Ancient bonus hook registered for " + __instance.GetType().Name);
+        Godot.GD.Print("[BleachMod] Ancient bonus hook registered for " + __instance.GetType().Name);
         var displayedOptions = __result;
         foreach (EventOption option in displayedOptions)
         {
@@ -41,7 +41,7 @@ public static class AncientBonusRelicPatch
 
     private static async Task GiveBonus(AncientEventModel ancient, EventOption selectedOption, IReadOnlyList<EventOption> displayedOptions)
     {
-        Godot.GD.Print("[HinamoriMod] Ancient bonus callback invoked for " + ancient.GetType().Name);
+        Godot.GD.Print("[BleachMod] Ancient bonus callback invoked for " + ancient.GetType().Name);
         var player = ancient.Owner;
         if (player == null)
             return;
@@ -49,14 +49,14 @@ public static class AncientBonusRelicPatch
         var starter = player.Relics.OfType<SquadFiveLieutenantBadge>().FirstOrDefault();
         if (starter == null)
         {
-            Godot.GD.Print("[HinamoriMod] Ancient bonus skipped: lieutenant badge missing");
+            Godot.GD.Print("[BleachMod] Ancient bonus skipped: lieutenant badge missing");
             return;
         }
 
         int currentAct = player.RunState.CurrentActIndex;
         if (starter.AncientBonusCount > currentAct)
         {
-            Godot.GD.Print("[HinamoriMod] Ancient bonus skipped: already granted for act " + currentAct);
+            Godot.GD.Print("[BleachMod] Ancient bonus skipped: already granted for act " + currentAct);
             return;
         }
 
@@ -98,7 +98,7 @@ public static class AncientBonusRelicPatch
 
         if (candidates.Count == 0)
         {
-            Godot.GD.Print("[HinamoriMod] Ancient bonus skipped: no eligible Ancient relics for " + ancient.GetType().Name);
+            Godot.GD.Print("[BleachMod] Ancient bonus skipped: no eligible Ancient relics for " + ancient.GetType().Name);
             return;
         }
 
@@ -114,16 +114,16 @@ public static class AncientBonusRelicPatch
             tome.SetupForPlayer(player);
             if (tome.AncientCard == null)
             {
-                Godot.GD.Print("[HinamoriMod] Ancient bonus skipped: Dusty Tome setup returned no card");
+                Godot.GD.Print("[BleachMod] Ancient bonus skipped: Dusty Tome setup returned no card");
                 return;
             }
             bonus = tome;
         }
 
-        Godot.GD.Print("[HinamoriMod] Ancient bonus selected: " + bonus.Id);
+        Godot.GD.Print("[BleachMod] Ancient bonus selected: " + bonus.Id);
         await RelicCmd.Obtain(bonus, player);
         starter.AncientBonusCount = currentAct + 1;
         starter.Flash();
-        Godot.GD.Print("[HinamoriMod] Ancient bonus granted: " + bonus.Id);
+        Godot.GD.Print("[BleachMod] Ancient bonus granted: " + bonus.Id);
     }
 }

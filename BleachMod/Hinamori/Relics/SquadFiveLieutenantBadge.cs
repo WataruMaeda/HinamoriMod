@@ -1,7 +1,7 @@
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.Saves.Runs;
 
-namespace HinamoriMod.HinamoriModCode.Relics;
+namespace BleachMod.Hinamori.Relics;
 
 /// <summary>
 /// 五番隊副官章。エンシェントの選択時に同じエンシェントの未所持レリックを候補から1個追加で得る。各Actの報酬済み状態を保存する。

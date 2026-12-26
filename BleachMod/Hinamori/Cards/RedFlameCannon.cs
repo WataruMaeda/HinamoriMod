@@ -2,16 +2,16 @@
 using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Character;
-using HinamoriMod.HinamoriModCode.Commands;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Character;
+using BleachMod.Hinamori.Commands;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace HinamoriMod.HinamoriModCode.Cards;
+namespace BleachMod.Hinamori.Cards;
 
 /// <summary>
 /// 破道の三十一・赤火砲

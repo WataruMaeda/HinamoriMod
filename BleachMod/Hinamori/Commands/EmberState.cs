@@ -1,11 +1,11 @@
 ﻿
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 
-namespace HinamoriMod.HinamoriModCode.Commands;
+namespace BleachMod.Hinamori.Commands;
 
 /// <summary>
 /// 戦闘状態とプレイヤーごとに火種を保持する。残量変更時は所有者の飛梅のカード表示を同期する。

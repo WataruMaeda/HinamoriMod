@@ -1,12 +1,12 @@
 ﻿
 using Godot;
 using HarmonyLib;
-using HinamoriMod.HinamoriModCode.UI;
+using BleachMod.Hinamori.UI;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Context;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 
-namespace HinamoriMod.HinamoriModCode.Patches;
+namespace BleachMod.Hinamori.Patches;
 
 /// <summary>
 /// NCombatUi.Activate の完了後、所有者の火種残量を表示する専用カウンターを戦闘UIに追加する。

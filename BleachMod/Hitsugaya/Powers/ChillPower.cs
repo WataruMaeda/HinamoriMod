@@ -1,5 +1,5 @@
 using BaseLib.Abstracts;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Shared.Extensions;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -12,7 +12,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+namespace BleachMod.Hitsugaya.Powers;
 
 /// <summary>氷結。1スタックにつき攻撃ダメージ2%減少、最大100%。凍結抽選は未実装。</summary>
 public class ChillPower : CustomPowerModel

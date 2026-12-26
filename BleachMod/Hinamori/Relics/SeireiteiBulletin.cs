@@ -1,7 +1,7 @@
 using System;
 using System.Linq;
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.CardSelection;
 
-namespace HinamoriMod.HinamoriModCode.Relics;
+namespace BleachMod.Hinamori.Relics;
 
 /// <summary>
 /// 瀞霊廷通信。戦闘の最初のターンに基本カード以外の雛森専用カードから最大3枚を提示し、選んだ1枚を手札に加える。生成カードをそのターンだけ無料にし、手札から1枚選んで廃棄する。

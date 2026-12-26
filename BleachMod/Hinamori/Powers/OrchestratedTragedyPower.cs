@@ -1,17 +1,17 @@
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Commands;
+using BleachMod.Hinamori.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 仕組まれた悲劇。所有者のエナジーリセット後、スタック数分の火種を得る。
 /// </summary>
 public class OrchestratedTragedyPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/OrchestratedTragedyPower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/OrchestratedTragedyPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/OrchestratedTragedyPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/OrchestratedTragedyPower.png";
 
     public override PowerType Type => PowerType.Buff;
 

@@ -5,15 +5,15 @@ using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// さよなら。所有者のエナジーリセット後、1スタックにつきEN2を得てHPを2回復する。
 /// </summary>
 public class GoodbyePower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/GoodbyePower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/GoodbyePower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/GoodbyePower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/GoodbyePower.png";
 
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

@@ -1,6 +1,6 @@
 ﻿
 using Godot;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
@@ -13,7 +13,7 @@ using MegaCrit.Sts2.Core.Saves.Runs;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Relics;
+namespace BleachMod.Hinamori.Relics;
 
 /// <summary>
 /// 鬼道の指南書。戦闘部屋に入ったときに詠唱3を得る。上位初期レリックは獲得量を上書きする。

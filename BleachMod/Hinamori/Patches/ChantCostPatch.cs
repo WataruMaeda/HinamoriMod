@@ -1,11 +1,11 @@
 ﻿
 using Godot;
 using HarmonyLib;
-using HinamoriMod.HinamoriModCode.UI;
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.UI;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Nodes.Cards;
 
-namespace HinamoriMod.HinamoriModCode.Patches;
+namespace BleachMod.Hinamori.Patches;
 
 /// <summary>
 /// NCard.UpdateVisuals の完了後、雛森専用カードの実効詠唱コストに合わせて表示を更新する。

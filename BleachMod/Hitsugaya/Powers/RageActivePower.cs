@@ -1,5 +1,5 @@
 using BaseLib.Abstracts;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Shared.Extensions;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -12,7 +12,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+namespace BleachMod.Hitsugaya.Powers;
 
 /// <summary>激昂の発動中。アタックダメージ2倍（重複不可）、ターン終了時解除。ブロック獲得禁止はTODO。</summary>
 public class RageActivePower : CustomPowerModel

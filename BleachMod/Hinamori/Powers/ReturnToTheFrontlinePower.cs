@@ -5,15 +5,15 @@ using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 戦線復帰。所有者のエナジーリセット後、スタック数分の詠唱を得る。
 /// </summary>
 public class ReturnToTheFrontlinePower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/ReturnToTheFrontlinePower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/ReturnToTheFrontlinePower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/ReturnToTheFrontlinePower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/ReturnToTheFrontlinePower.png";
 
     public override PowerType Type => PowerType.Buff;
 

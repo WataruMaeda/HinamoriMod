@@ -2,16 +2,16 @@ using System.Linq;
 using System.Threading.Tasks;
 using BaseLib.Abstracts;
 using BaseLib.Utils;
-using HinamoriMod.HinamoriModCode.Character;
-using HinamoriMod.HinamoriModCode.Commands;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Character;
+using BleachMod.Hinamori.Commands;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Potions;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
-namespace HinamoriMod.HinamoriModCode.Potions;
+namespace BleachMod.Hinamori.Potions;
 
 /// <summary>
 /// 鬼道の結晶。戦闘中に使用すると、ターン終了まで破道・縛道の詠唱コストを0にする。

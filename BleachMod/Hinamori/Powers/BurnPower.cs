@@ -11,7 +11,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 火傷。攻撃ダメージを25%軽減する。対象のターン開始時にスタック数分のHPダメージを与え、ターン終了時に1減らす。攻撃ダメージ軽減は脱力と乗算する。
@@ -19,8 +19,8 @@ namespace HinamoriMod.HinamoriModCode.Powers;
 public class BurnPower : HinamoriModPower
 {
     // 火傷専用の状態異常アイコン。共通のpower.pngへのフォールバックを使わない。
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/icons/burn_icon.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/icons/burn_icon.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/icons/burn_icon.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/icons/burn_icon.png";
 
     public override PowerType Type => PowerType.Debuff;
 

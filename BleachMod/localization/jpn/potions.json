@@ -1,0 +1,14 @@
+{
+  "BLEACHMOD-SPIRITUAL_ELIXIR.title": "霊圧の霊薬",
+  "BLEACHMOD-SPIRITUAL_ELIXIR.description": "詠唱を5獲得する。",
+  "BLEACHMOD-TOBIUME_SPARKS.title": "飛梅の火粉",
+  "BLEACHMOD-TOBIUME_SPARKS.description": "火種を15獲得する。",
+  "BLEACHMOD-SCORCHING_ELIXIR.title": "灼熱の霊薬",
+  "BLEACHMOD-SCORCHING_ELIXIR.description": "敵1体に火傷10を付与する。",
+  "BLEACHMOD-KIDO_CRYSTAL.title": "鬼道の結晶",
+  "BLEACHMOD-KIDO_CRYSTAL.description": "このターン、破道・縛道の詠唱コストを0にする。",
+  "BLEACHMOD-TOBIUME_ESSENCE.title": "飛梅の霊髄",
+  "BLEACHMOD-TOBIUME_ESSENCE.description": "火種を30獲得し、敵全体に火傷5を付与する。",
+  "BLEACHMOD-PERFECT_INCANTATION_ELIXIR.title": "完全詠唱の秘薬",
+  "BLEACHMOD-PERFECT_INCANTATION_ELIXIR.description": "詠唱を10獲得する。次に使用する破道・縛道のダメージ・ブロックを2倍にする。"
+}

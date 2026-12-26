@@ -6,7 +6,7 @@
 
 1. `docs/CardList.md` に記載されたカード名・効果・参考カード・実装状況を確認する。
 2. **`docs/参考_Base` はスレスパ2本体のカード一覧・Localization等の参考資料であり、C#ソースコードは含まない。** カード名・効果・参考カードの調査に使い、本体の実装API確認には用いない。
-3. 雛森MODの既存C#コード・ローカライズ（`HinamoriMod/localization/jpn/cards.json`、`HinamoriMod/localization/eng/cards.json`）と照合する。
+3. 雛森MODの既存C#コード・ローカライズ（`BleachMod/localization/jpn/cards.json`、`BleachMod/localization/eng/cards.json`）と照合する。
 4. 既存資料で確認できない事項のみ、下の「追加資料が必要な事項」に追記してユーザーへ相談する。
 5. 未検証の実装を「動作確認済み」と表記しない。安定版 `Ver.1.0.0` へ無断でマージしない。
 

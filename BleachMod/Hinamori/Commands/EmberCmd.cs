@@ -1,15 +1,15 @@
 ﻿
 using System.Linq;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 
-namespace HinamoriMod.HinamoriModCode.Commands;
+namespace BleachMod.Hinamori.Commands;
 
 /// <summary>
 /// 火種の獲得、飛梅の生成、副隊長としてによる火傷付与を一元管理する。戦闘終了中や0以下の獲得量は処理しない。

@@ -1,15 +1,15 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Utils.NodeFactories;
 using Godot;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Cards;
-using HinamoriMod.HinamoriModCode.Extensions;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Relics;
+using BleachMod.Hitsugaya.Cards;
+using BleachMod.Shared.Extensions;
+using BleachMod.Hitsugaya.Relics;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Character;
+namespace BleachMod.Hitsugaya.Character;
 
 /// <summary>
 /// 日番谷冬獅郎のキャラクターモデル。初期デッキ・レリック、各抽選プール、Godot の画面・戦闘リソースを指定する。

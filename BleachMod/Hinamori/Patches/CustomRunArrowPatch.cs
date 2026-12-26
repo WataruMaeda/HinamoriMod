@@ -6,7 +6,7 @@ using HarmonyLib;
 using MegaCrit.Sts2.Core.Nodes.Screens.CharacterSelect;
 using MegaCrit.Sts2.Core.Nodes.Screens.CustomRun;
 
-namespace HinamoriMod.HinamoriModCode.Patches;
+namespace BleachMod.Hinamori.Patches;
 
 /// <summary>
 /// NCustomRunScreen.OnSubmenuOpened の完了後、カスタムランのサブメニューで矢印の状態を補正する。
@@ -29,7 +29,7 @@ public static class CustomRunArrowPatch
             var scroll = content.GetParent() as NHorizontalScrollContainer;
             if (scroll == null)
             {
-                GD.PrintErr("[HinamoriMod] Arrow patch: scroll container not found.");
+                GD.PrintErr("[BleachMod] Arrow patch: scroll container not found.");
                 return;
             }
 
@@ -79,11 +79,11 @@ public static class CustomRunArrowPatch
             left.Pressed += () => Move(-1);
             right.Pressed += () => Move(1);
             UpdateArrows();
-            GD.Print($"[HinamoriMod] Custom run arrows installed. Characters={characters.Length}");
+            GD.Print($"[BleachMod] Custom run arrows installed. Characters={characters.Length}");
         }
         catch (Exception ex)
         {
-            GD.PrintErr($"[HinamoriMod] Custom run arrows failed: {ex}");
+            GD.PrintErr($"[BleachMod] Custom run arrows failed: {ex}");
         }
     }
 

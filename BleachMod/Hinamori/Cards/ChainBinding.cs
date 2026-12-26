@@ -7,7 +7,7 @@ using MegaCrit.Sts2.Core.Models;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Cards;
+namespace BleachMod.Hinamori.Cards;
 
 /// <summary>
 /// 縛道の六十三・鎖条鎖縛

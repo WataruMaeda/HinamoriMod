@@ -11,9 +11,9 @@ using MegaCrit.Sts2.Core.Nodes.GodotExtensions;
 using MegaCrit.Sts2.Core.Nodes.Screens.CharacterSelect;
 using MegaCrit.Sts2.Core.Nodes.Screens.CustomRun;
 using HinamoriCharacter =
-    HinamoriMod.HinamoriModCode.Character.HinamoriMod;
+    BleachMod.Hinamori.Character.HinamoriMod;
 
-namespace HinamoriMod.HinamoriModCode.Patches;
+namespace BleachMod.Hinamori.Patches;
 
 /// <summary>
 /// NCustomRunScreen.InitCharacterButtons の完了後、重複を避けて雛森の選択ボタンを追加し、フォーカスの移動先を設定する。
@@ -27,12 +27,12 @@ public static class CustomRunCharacterPatch
         var method = AccessTools.DeclaredMethod(
             typeof(NCustomRunScreen), "InitCharacterButtons");
 
-        GD.Print($"[HinamoriMod] CustomRun target: {method}");
+        GD.Print($"[BleachMod] CustomRun target: {method}");
 
         if (method == null)
         {
             GD.PrintErr(
-                "[HinamoriMod] InitCharacterButtons was not found. Check game version.");
+                "[BleachMod] InitCharacterButtons was not found. Check game version.");
         }
 
         return method!;
@@ -42,7 +42,7 @@ public static class CustomRunCharacterPatch
     private static void Postfix(NCustomRunScreen __instance)
     {
         GD.Print(
-            "[HinamoriMod] InitCharacterButtons Postfix executed!");
+            "[BleachMod] InitCharacterButtons Postfix executed!");
 
         try
         {
@@ -55,12 +55,12 @@ public static class CustomRunCharacterPatch
             if (container == null)
             {
                 GD.PrintErr(
-                    "[HinamoriMod] _charButtonContainer not found or null.");
+                    "[BleachMod] _charButtonContainer not found or null.");
                 return;
             }
 
             GD.Print(
-                $"[HinamoriMod] Existing button count: {container.GetChildCount()}");
+                $"[BleachMod] Existing button count: {container.GetChildCount()}");
 
             var character = ModelDb.Character<HinamoriCharacter>();
 
@@ -70,7 +70,7 @@ public static class CustomRunCharacterPatch
                 .Any(button => button.Character?.Id == character.Id))
             {
                 GD.Print(
-                    "[HinamoriMod] Hinamori button already exists.");
+                    "[BleachMod] Hinamori button already exists.");
                 return;
             }
 
@@ -87,7 +87,7 @@ public static class CustomRunCharacterPatch
             button.Init(character, __instance);
 
             GD.Print(
-                $"[HinamoriMod] Button added: {button.Name}; total: {container.GetChildCount()}");
+                $"[BleachMod] Button added: {button.Name}; total: {container.GetChildCount()}");
 
             // フォーカス設定
             var buttons = container.GetChildren()
@@ -103,7 +103,7 @@ public static class CustomRunCharacterPatch
             if (seedInput == null)
             {
                 GD.PrintErr(
-                    "[HinamoriMod] _seedInput not found; skipping vertical focus links.");
+                    "[BleachMod] _seedInput not found; skipping vertical focus links.");
             }
 
             for (int i = 0; i < buttons.Length; i++)
@@ -126,12 +126,12 @@ public static class CustomRunCharacterPatch
             }
 
             GD.Print(
-                $"[HinamoriMod] Character setup completed: {character.Id.Entry}; buttons: {buttons.Length}");
+                $"[BleachMod] Character setup completed: {character.Id.Entry}; buttons: {buttons.Length}");
         }
         catch (Exception ex)
         {
             GD.PrintErr(
-                $"[HinamoriMod] Custom character patch failed: {ex}");
+                $"[BleachMod] Custom character patch failed: {ex}");
         }
     }
 }

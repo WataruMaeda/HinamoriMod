@@ -3,7 +3,7 @@ using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Rooms;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Relics;
+namespace BleachMod.Hinamori.Relics;
 
 /// <summary>
 /// 義魂丸。各ターンで最初に対象となる破道・縛道の詠唱コストを無料にする。使用済みフラグは戦闘開始時と所有者のエナジーリセット後に初期化する。

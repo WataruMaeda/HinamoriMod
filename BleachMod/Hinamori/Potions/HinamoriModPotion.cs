@@ -1,10 +1,10 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
-using HinamoriMod.HinamoriModCode.Character;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Hinamori.Character;
+using BleachMod.Shared.Extensions;
 
-namespace HinamoriMod.HinamoriModCode.Potions;
+namespace BleachMod.Hinamori.Potions;
 
 /// <summary>
 /// 雛森専用ポーションの基底クラス。モデルIDから通常画像と outline フォルダ内のアウトライン画像を解決する。

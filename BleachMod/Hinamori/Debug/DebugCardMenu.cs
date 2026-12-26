@@ -13,7 +13,7 @@ using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Cards;
 
-namespace HinamoriMod.HinamoriModCode.Debug;
+namespace BleachMod.Hinamori.Debug;
 
 /// <summary>
 /// 戦闘デバッグ用のカード選択メニュー。Godot UI で候補を表示して追加操作を受け付ける。

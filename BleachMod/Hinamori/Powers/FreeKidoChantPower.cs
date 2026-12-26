@@ -1,21 +1,21 @@
 ﻿
 using System.Collections.Generic;
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 破道・縛道の詠唱無料化。対象カードの詠唱コストを0にし、軽減対象となる手動使用で1スタックを消費する。残りはターンをまたぐ。
 /// </summary>
 public class FreeKidoChantPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/FreeKidoChantPower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/FreeKidoChantPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/FreeKidoChantPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/FreeKidoChantPower.png";
 
     private readonly HashSet<CardPlay> _eligiblePlays = new();
 

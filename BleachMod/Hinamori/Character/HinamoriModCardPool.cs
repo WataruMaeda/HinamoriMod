@@ -1,8 +1,8 @@
 ﻿using BaseLib.Abstracts;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Shared.Extensions;
 using Godot;
 
-namespace HinamoriMod.HinamoriModCode.Character;
+namespace BleachMod.Hinamori.Character;
 
 /// <summary>
 /// 雛森専用カードを登録するプール。カード枠の素材と色を指定する。
@@ -26,7 +26,7 @@ public class HinamoriModCardPool : CustomCardPoolModel
     //Alternatively, leave these values at 1 and provide a custom frame image.
     /*public override Texture2D CustomFrame(CustomCardModel card)
     {
-        //This will attempt to load HinamoriMod/images/cards/frame.png
+        //This will attempt to load BleachMod/images/cards/frame.png
         return PreloadManager.Cache.GetTexture2D("cards/frame.png".ImagePath());
     }*/
 

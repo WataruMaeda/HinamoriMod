@@ -5,10 +5,10 @@ using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Relics;
+using BleachMod.Hitsugaya.Powers;
+using BleachMod.Hitsugaya.Relics;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Commands;
+namespace BleachMod.Hitsugaya.Commands;
 
 /// <summary>
 /// 全プレイヤー共通の通常形態の氷生成。基本容量1、超過分は1個につき5ブロック。

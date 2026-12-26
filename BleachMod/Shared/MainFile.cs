@@ -3,7 +3,7 @@ using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
 
-namespace HinamoriMod.HinamoriModCode;
+namespace BleachMod;
 
 /// <summary>
 /// MOD初期化の入口。Initialize で Harmony パッチをアセンブリから登録する。
@@ -11,7 +11,7 @@ namespace HinamoriMod.HinamoriModCode;
 [ModInitializer(nameof(Initialize))]
 public partial class MainFile : Node
 {
-    public const string ModId = "HinamoriMod"; //Used for resource filepath
+    public const string ModId = "BleachMod"; //Used for resource filepath
     public const string ResPath = $"res://{ModId}";
 
     public static MegaCrit.Sts2.Core.Logging.Logger Logger { get; } = new(ModId, MegaCrit.Sts2.Core.Logging.LogType.Generic);

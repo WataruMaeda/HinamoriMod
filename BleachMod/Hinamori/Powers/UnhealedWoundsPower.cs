@@ -5,15 +5,15 @@ using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 癒えない傷。所有者のエナジーリセット後、生存している敵全体にスタック数分の火傷を付与する。
 /// </summary>
 public class UnhealedWoundsPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/UnhealedWoundsPower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/UnhealedWoundsPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/UnhealedWoundsPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/UnhealedWoundsPower.png";
 
     public override PowerType Type => PowerType.Buff;
 

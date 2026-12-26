@@ -1,19 +1,19 @@
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 鬼道の鍛錬。破道・縛道を3回使うたび、スタック数分のカードを引く。回数はターンをまたいで保持する。
 /// </summary>
 public class KidoPracticePower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/KidoPracticePower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/KidoPracticePower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/KidoPracticePower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/KidoPracticePower.png";
 
     private int _kidoUseCount;
 

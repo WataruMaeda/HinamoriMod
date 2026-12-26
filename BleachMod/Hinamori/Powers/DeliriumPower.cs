@@ -1,6 +1,6 @@
 using System.Linq;
 using System.Threading.Tasks;
-using HinamoriMod.HinamoriModCode.Cards;
+using BleachMod.Hinamori.Cards;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -8,15 +8,15 @@ using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.Factories;
 using MegaCrit.Sts2.Core.Models;
 
-namespace HinamoriMod.HinamoriModCode.Powers;
+namespace BleachMod.Hinamori.Powers;
 
 /// <summary>
 /// 錯乱。所有者のエナジーリセット後、スタック数分のカードを生成する。コストをランダム化し、廃棄とエセリアルを付与して手札に加える。
 /// </summary>
 public class DeliriumPower : HinamoriModPower
 {
-    public override string CustomPackedIconPath => "res://HinamoriMod/images/powers/DeliriumPower.png";
-    public override string CustomBigIconPath => "res://HinamoriMod/images/powers/big/DeliriumPower.png";
+    public override string CustomPackedIconPath => "res://BleachMod/images/powers/DeliriumPower.png";
+    public override string CustomBigIconPath => "res://BleachMod/images/powers/big/DeliriumPower.png";
 
     protected virtual bool UpgradeGeneratedCards => false;
 

@@ -1,9 +1,9 @@
 using System;
 using BaseLib.Abstracts;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Shared.Extensions;
 using MegaCrit.Sts2.Core.Entities.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+namespace BleachMod.Hitsugaya.Powers;
 
 /// <summary>冬の花火。戦闘中、受けるダメージをスタック数だけ軽減する。自傷も対象。接続はTODO。</summary>
 public class WinterFireworksPower : CustomPowerModel

@@ -3,7 +3,7 @@
 > Slay the Spire 2 / BLEACH 雛森桃MOD
 >
 > **レリックの仕様・実装状況はこのファイルで管理する。** カードは `docs/CardList.md` で管理する。
-> 表示文言は `HinamoriMod/localization/jpn/relics.json` を優先して確認し、C#実装との差異は明記する。
+> 表示文言は `BleachMod/localization/jpn/relics.json` を優先して確認し、C#実装との差異は明記する。
 
 ## 初期レリック・強化版
 

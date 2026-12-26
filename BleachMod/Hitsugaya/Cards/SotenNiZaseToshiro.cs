@@ -1,8 +1,8 @@
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Commands;
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Cards;
+using BleachMod.Hitsugaya.Commands;
+namespace BleachMod.Hitsugaya.Cards;
 /// <summary>霜天に坐せ。1ENで氷1生成。強化で0EN。</summary>
 public class SotenNiZaseToshiro : HitsugayaModCard
 {

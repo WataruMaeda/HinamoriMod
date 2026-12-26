@@ -1,10 +1,10 @@
 using HarmonyLib;
-using HinamoriMod.HinamoriModCode.Relics;
+using BleachMod.Hinamori.Relics;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Relics;
 
-namespace HinamoriMod.HinamoriModCode.Patches;
+namespace BleachMod.Hinamori.Patches;
 
 /// <summary>
 /// TouchOfOrobas.GetUpgradedStarterRelic と RelicCmd.Replace に介入する。雛森の初期レリックを鬼道の教本へ置き換え、五番隊副官章のActごとの追加報酬状態を引き継ぐ。

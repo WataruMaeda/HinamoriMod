@@ -1,10 +1,10 @@
 ﻿
 using Godot;
-using HinamoriMod.HinamoriModCode.Cards;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Cards;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.Nodes.Cards;
 
-namespace HinamoriMod.HinamoriModCode.UI;
+namespace BleachMod.Hinamori.UI;
 
 /// <summary>
 /// カード表示に詠唱アイコンと実効コストを描画する Godot コントロール。
@@ -14,7 +14,7 @@ public partial class ChantCostDisplay : ResourceCostDisplay
     private NCard? _card;
 
     protected override string IconPath =>
-        "res://HinamoriMod/images/icons/chant_icon.png";
+        "res://BleachMod/images/icons/chant_icon.png";
 
     public void Initialize(NCard card)
     {

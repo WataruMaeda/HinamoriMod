@@ -1,6 +1,6 @@
 using Godot;
 
-namespace HinamoriMod.HinamoriModCode.Character;
+namespace BleachMod.Hinamori.Character;
 
 /// <summary>
 /// Godot の AnimatedSprite2D で雛森の戦闘アニメーションを再生する。

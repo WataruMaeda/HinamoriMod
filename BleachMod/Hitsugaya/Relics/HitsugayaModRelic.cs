@@ -1,10 +1,10 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
-using HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Character;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Hitsugaya.Character;
+using BleachMod.Shared.Extensions;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Relics;
+namespace BleachMod.Hitsugaya.Relics;
 
 /// <summary>
 /// 日番谷のレリックプールを継承する基底クラス。モデルIDから通常・拡大・アウトライン画像のパスを解決する。

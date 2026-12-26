@@ -2,16 +2,16 @@ using System.Linq;
 using System.Threading.Tasks;
 using BaseLib.Abstracts;
 using BaseLib.Utils;
-using HinamoriMod.HinamoriModCode.Character;
-using HinamoriMod.HinamoriModCode.Commands;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Character;
+using BleachMod.Hinamori.Commands;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Potions;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
-namespace HinamoriMod.HinamoriModCode.Potions;
+namespace BleachMod.Hinamori.Potions;
 
 /// <summary>
 /// 完全詠唱の秘薬。戦闘中に使用すると詠唱10を得て、次の破道・縛道のダメージとブロックを2倍にする。

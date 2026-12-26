@@ -1,5 +1,5 @@
 using BaseLib.Abstracts;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Shared.Extensions;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -12,7 +12,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+namespace BleachMod.Hitsugaya.Powers;
 
 /// <summary>激昂の予約。次の所有者ターン開始時に発動し、予約を全解除する。</summary>
 public class RagePendingPower : CustomPowerModel

@@ -1,5 +1,5 @@
 ﻿
-namespace HinamoriMod.HinamoriModCode.Cards;
+namespace BleachMod.Hinamori.Cards;
 
 /// <summary>
 /// 雛森専用カードを破道・縛道などの効果対象として分類するタグ。

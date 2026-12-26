@@ -1,8 +1,8 @@
 ﻿using Godot;
-using HinamoriMod.HinamoriModCode.Powers;
+using BleachMod.Hinamori.Powers;
 using MegaCrit.Sts2.Core.Entities.Players;
 
-namespace HinamoriMod.HinamoriModCode.UI;
+namespace BleachMod.Hinamori.UI;
 
 /// <summary>
 /// 戦闘UIでプレイヤーの詠唱残量を表示する Godot コントロール。
@@ -28,7 +28,7 @@ public partial class NChantCounter : Control
             StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered,
             MouseFilter = MouseFilterEnum.Ignore,
             Texture = ResourceLoader.Load<Texture2D>(
-                "res://HinamoriMod/images/icons/chant_icon.png")
+                "res://BleachMod/images/icons/chant_icon.png")
         };
 
         AddChild(icon);

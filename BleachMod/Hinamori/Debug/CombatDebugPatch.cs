@@ -1,8 +1,8 @@
 using HarmonyLib;
-using HinamoriMod.HinamoriModCode.Debug;
+using BleachMod.Hinamori.Debug;
 using MegaCrit.Sts2.Core.Nodes;
 
-namespace HinamoriMod.HinamoriModCode.Debug;
+namespace BleachMod.Hinamori.Debug;
 
 /// <summary>
 /// NRun._Ready の完了後、ランに戦闘デバッグ用の入力ハンドラーを登録する。

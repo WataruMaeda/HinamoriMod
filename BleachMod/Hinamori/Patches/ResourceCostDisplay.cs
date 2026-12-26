@@ -1,6 +1,6 @@
 ﻿using Godot;
 
-namespace HinamoriMod.HinamoriModCode.UI;
+namespace BleachMod.Hinamori.UI;
 
 /// <summary>
 /// カード上の追加リソースコスト表示に使う Godot コントロールの基底クラス。

@@ -1,9 +1,9 @@
 using System;
 using BaseLib.Abstracts;
-using HinamoriMod.HinamoriModCode.Extensions;
+using BleachMod.Shared.Extensions;
 using MegaCrit.Sts2.Core.Entities.Powers;
 
-namespace HinamoriMod.HinamoriModCode.Characters.Hitsugaya.Powers;
+namespace BleachMod.Hitsugaya.Powers;
 
 /// <summary>
 /// 仲裁。スタック数だけ毎ターン攻撃を半減する。実ダメージへの接続は未実装。
