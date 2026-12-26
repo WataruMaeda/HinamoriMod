@@ -193,5 +193,13 @@
   "BLEACHMOD-RETURNED_POWER_TOSHIRO.title": "帰ってきた力",
   "BLEACHMOD-RETURNED_POWER_TOSHIRO.description": "[gold]氷[/gold]を上限まで生成する。\nカードを{Cards:diff()}枚引く。",
   "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.title": "氷輪丸の真の力",
-  "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷[/gold]{Ice:diff()}を生成する。\n氷結{Chill:diff()}を付与する。"
+  "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷[/gold]{Ice:diff()}を生成する。\n氷結{Chill:diff()}を付与する。",
+  "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.title": "大紅蓮氷輪丸",
+  "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.description": "[gold]卍解[/gold]する。氷を上限まで満たす。\n強化時：生成される卍解専用カードも強化済みになる。",
+  "BLEACHMOD-COMPLETED_BANKAI_TOSHIRO.title": "完成した卍解",
+  "BLEACHMOD-COMPLETED_BANKAI_TOSHIRO.description": "以後2ターン、アタックのダメージとブロック獲得が1.5倍になる。",
+  "BLEACHMOD-AGED_TOSHIRO.title": "少し老ける",
+  "BLEACHMOD-AGED_TOSHIRO.description": "敵全体に[gold]氷結[/gold]を{Chill:diff()}付与する。",
+  "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.title": "四界氷結",
+  "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与え、[gold]氷結[/gold]を{Chill:diff()}付与する。"
 }

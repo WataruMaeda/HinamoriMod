@@ -26,7 +26,6 @@ public class TrueHyorinmaruToshiro : HitsugayaModCard
             .Targeting(cardPlay.Target)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
-        // TODO: 卍解・完成した卍解中の即時解放は IceCmd の共通処理で対応する。
         await IceCmd.Generate(choiceContext, Owner, (int)DynamicVars["Ice"].BaseValue, cardPlay);
         if (cardPlay.Target.IsAlive)
             await PowerCmd.Apply<ChillPower>(choiceContext, cardPlay.Target, DynamicVars["Chill"].BaseValue, Owner.Creature, this);

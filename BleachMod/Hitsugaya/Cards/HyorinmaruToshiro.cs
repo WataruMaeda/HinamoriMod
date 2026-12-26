@@ -19,7 +19,7 @@ public class HyorinmaruToshiro : HitsugayaModCard
     public HyorinmaruToshiro() : base(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy) { }
 
     protected override bool IsPlayable => base.IsPlayable &&
-        (!IsMutable || CombatState == null || IceCmd.Count(Owner) >= 1);
+        (!IsMutable || CombatState == null || IceCmd.CanSpend(Owner, 1));
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

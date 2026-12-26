@@ -75,8 +75,8 @@
   "BLEACHMOD-POTION_FREE_KIDO_CHANT_POWER.description": "このターン、破道・縛道の詠唱コストを0にする。",
   "BLEACHMOD-POTION_FREE_KIDO_CHANT_POWER.smartDescription": "このターン、破道・縛道の詠唱コストを0にする。",
   "BLEACHMOD-ICE_POWER.title": "氷",
-  "BLEACHMOD-ICE_POWER.description": "ターン終了時、氷1個につき2ブロックを得る。",
-  "BLEACHMOD-ICE_POWER.smartDescription": "ターン終了時、氷1個につき2ブロックを得る。",
+  "BLEACHMOD-ICE_POWER.description": "ターン終了時、氷1個につき2ブロックを得る。卍解中は3ブロックを得て、その後氷1を失う。",
+  "BLEACHMOD-ICE_POWER.smartDescription": "ターン終了時、氷1個につき2ブロックを得る。卍解中は3ブロックを得て、その後氷1を失う。",
   "BLEACHMOD-CHILL_POWER.title": "氷結",
   "BLEACHMOD-CHILL_POWER.description": "1スタックにつき攻撃ダメージが2%減少する（最大100%）。",
   "BLEACHMOD-CHILL_POWER.smartDescription": "1スタックにつき攻撃ダメージが2%減少する（最大100%）。",
@@ -91,5 +91,14 @@
   "BLEACHMOD-RAGE_ACTIVE_POWER.smartDescription": "このターン、アタックのダメージが2倍になり、ブロックを得られない。",
   "BLEACHMOD-WINTER_FIREWORKS_POWER.title": "冬の花火",
   "BLEACHMOD-WINTER_FIREWORKS_POWER.description": "受けるダメージを{Amount}減らす。",
-  "BLEACHMOD-WINTER_FIREWORKS_POWER.smartDescription": "受けるダメージを{Amount}減らす。"
+  "BLEACHMOD-WINTER_FIREWORKS_POWER.smartDescription": "受けるダメージを{Amount}減らす。",
+  "BLEACHMOD-BANKAI_POWER.title": "卍解",
+  "BLEACHMOD-BANKAI_POWER.description": "氷コストが0になり、生成した氷を即時解放する。ターン終了時、氷1個につき3ブロックを得て氷1を失う。氷が0になった次のターンに完成した卍解へ移行する。毎ターン開始時、卍解専用カードを1枚生成する。",
+  "BLEACHMOD-BANKAI_POWER.smartDescription": "氷コストが0になり、生成した氷を即時解放する。ターン終了時、氷1個につき3ブロックを得て氷1を失う。氷が0になった次のターンに完成した卍解へ移行する。毎ターン開始時、卍解専用カードを1枚生成する。",
+  "BLEACHMOD-COMPLETED_BANKAI_POWER.title": "完成した卍解",
+  "BLEACHMOD-COMPLETED_BANKAI_POWER.description": "残り{Amount}ターン。氷コストが0になり、生成した氷を即時解放する。ターン終了時に専用カードを順に自動使用する。",
+  "BLEACHMOD-COMPLETED_BANKAI_POWER.smartDescription": "残り{Amount}ターン。氷コストが0になり、生成した氷を即時解放する。ターン終了時に専用カードを順に自動使用する。",
+  "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.title": "完成した卍解の力",
+  "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.description": "完成した卍解が終了するまで、アタックのダメージとブロック獲得が1.5倍になる。",
+  "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.smartDescription": "完成した卍解が終了するまで、アタックのダメージとブロック獲得が1.5倍になる。"
 }

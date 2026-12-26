@@ -11,7 +11,7 @@ namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 帰ってきた力。2EN、氷を上限まで生成し1枚ドロー。強化で1EN、2枚ドロー。
-/// 卍解・完成中は空き容量分を即時解放する（共通処理の実装待ち）。
+/// 卍解・完成中は空き容量分を即時解放する。
 /// </summary>
 public class ReturnedPowerToshiro : HitsugayaModCard
 {
@@ -24,9 +24,7 @@ public class ReturnedPowerToshiro : HitsugayaModCard
     {
         // 使用時点の空き容量のみ生成し、通常時の超過解放を防ぐ。
         var missing = Math.Max(0, IceCmd.Capacity(Owner) - IceCmd.Count(Owner));
-        // TODO: 卍解・完成した卍解の共通生成処理に接続する。
-        // その間は保持氷を変更せず、missing * 7.5 の解放ブロックを得る。
-        // 端数処理は共通仕様に従い、二重に生成・解放しない。
+        // 卍解・完成中は IceCmd が保持氷を増やさず空き容量分を即時解放する。
         await IceCmd.Generate(choiceContext, Owner, missing, cardPlay);
         await CardPileCmd.Draw(choiceContext, DynamicVars["Cards"].BaseValue, Owner);
     }

@@ -4,6 +4,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
 using BleachMod.Hitsugaya.Powers;
 using BleachMod.Hitsugaya.Relics;
@@ -11,17 +12,31 @@ using BleachMod.Hitsugaya.Relics;
 namespace BleachMod.Hitsugaya.Commands;
 
 /// <summary>
-/// 全プレイヤー共通の通常形態の氷生成。基本容量1、超過分は1個につき5ブロック。
-/// 容量拡張・卍解の実装時はここで生成経路を統合する。
+/// 全プレイヤー共通の氷生成・消費。通常は容量まで保持し、超過分は1個につき5ブロック。
+/// 卍解・完成中は氷コスト無料、生成分を保持せず即時解放する。
 /// </summary>
 public static class IceCmd
 {
     public static int Count(Player player) => player.Creature.GetPower<IcePower>()?.Amount ?? 0;
 
+    public static bool IsBankai(Player player) =>
+        player.Creature.GetPower<BankaiPower>() != null ||
+        player.Creature.GetPower<CompletedBankaiPower>() != null;
+
+    public static bool CanSpend(Player player, int amount) => IsBankai(player) || Count(player) >= amount;
+
+    /// <summary>卍解発動時は通常生成と区別し、余剰解放なしで氷を容量まで満たす。</summary>
+    public static async Task FillForBankai(PlayerChoiceContext context, Player player, CardModel source)
+    {
+        var missing = Math.Max(0, Capacity(player) - Count(player));
+        if (missing > 0 && player.Creature.IsAlive && !CombatManager.Instance.IsOverOrEnding)
+            await PowerCmd.Apply<IcePower>(context, player.Creature, missing, player.Creature, source);
+    }
+
     /// <summary>氷をコストとして消費する。解放ブロックは発生しない。</summary>
     public static async Task<bool> Spend(PlayerChoiceContext context, Player player, int amount, CardPlay play)
     {
-        if (amount <= 0) return true;
+        if (amount <= 0 || IsBankai(player)) return true;
         var power = player.Creature.GetPower<IcePower>();
         if (power == null || power.Amount < amount) return false;
         await PowerCmd.ModifyAmount(context, power, -amount, player.Creature, play.Card);
@@ -36,6 +51,15 @@ public static class IceCmd
         if (amount <= 0 || CombatManager.Instance.IsOverOrEnding || !player.Creature.IsAlive)
             return;
         var creature = player.Creature;
+        if (IsBankai(player))
+        {
+            // 生成個数ごとに丸めず、一度の生成合計に対して切り捨てる。
+            if (!RageActivePower.PreventsBlock(creature))
+                await CreatureCmd.GainBlock(creature,
+                    new BlockVar(Math.Floor(amount * 7.5m), ValueProp.Unpowered), cardPlay);
+            return;
+        }
+
         var current = creature.GetPower<IcePower>()?.Amount ?? 0;
         var stored = Math.Min((decimal)amount, Math.Max(0m, Capacity(player) - current));
         if (stored > 0)

@@ -1,5 +1,5 @@
 # 日番谷冬獅郎 — カード一覧
-更新日: 2026-12-20。初期4種類・氷の刃・氷の盾・氷の壁のコード追加（未検証）。氷結の凍結抽選は未実装。EN=エナジー。クラス名・英語名は未設定。[基本仕様](HitsugayaSpec.md)。
+更新日: 2026-12-26。初期4種類・氷の刃・氷の盾・氷の壁のコード追加（未検証）。氷結の凍結抽選は未実装。EN=エナジー。クラス名・英語名は未設定。[基本仕様](HitsugayaSpec.md)。
 
 ## 初期カード（4種類・10枚）
 | 名前 | 枚数 | タイプ | レアリティ | EN 通常→強化 | 通常 | 強化 | 状態 |
@@ -29,11 +29,11 @@
 | 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | C#・日英翻訳追加、人形生成TODO |
 | 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | C#・日英翻訳追加、人形生成TODO |
 | 六衣氷結陣 | Attack | Uncommon | 2→2 | 単体10→14ダメージ、氷結10→15 | C#・日英翻訳追加済・未検証 |
-| 帰ってきた力 | Skill | Uncommon | 2→1 | 氷を上限まで生成、1→2枚ドロー | 通常処理追加済・卍解連携TODO |
-| 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。 | 確定 |
+| 帰ってきた力 | Skill | Uncommon | 2→1 | 氷を上限まで生成、1→2枚ドロー | 通常処理・卍解連携追加済・未検証 |
+| 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。強化時は生成専用カードも強化 | C#・日英翻訳追加済・未検証（DaigurenHyorinmaruToshiro） |
 
 ## 卍解専用カード（6枚、暫定確定）
-通常報酬には出ない特殊カード（CardRarity.Token）。全てエセリアル・廃棄。卍解中毎ターン開始時にランダム1枚を手札に追加し、ENを支払って使用する。
+通常報酬には出ない特殊カード（CardRarity.Token）。全てエセリアル・廃棄。卍解発動の次のターンから、卍解中毎ターン開始時にランダム1枚を手札に追加し、ENを支払って使用する。大紅蓮氷輪丸が強化済みなら生成カードも強化済み。
 | 名前 | タイプ | EN | 通常 | 強化 |
 | --- | --- | ---: | --- | --- |
 | 竜霰架 | Attack | 1 | 10ダメージ、氷結10 | 15ダメージ、氷結15 |
@@ -43,17 +43,17 @@
 | 千年氷牢 | Skill | 1 | 12ブロック、敵全体氷結5 | 16ブロック、敵全体氷結8 |
 | 氷天百華葬 | Skill | 2 | 敵全体氷結20 | 敵全体氷結30 |
 
-群鳥氷柱: `GunchoTsuraraToshiro` の具体クラス（Token）・日英翻訳・ランダム攻撃処理追加済み（未検証）。卍解生成経路は未実装。画像 `guncho_tsurara_toshiro.png` はDrive確定済み。
+群鳥氷柱: `GunchoTsuraraToshiro` の具体クラス（Token）・日英翻訳・ランダム攻撃処理追加済み（未検証）。卍解生成経路追加済み（未検証）。画像 `guncho_tsurara_toshiro.png` はDrive確定済み。
 
-竜霰架: `RyusenkaToshiro`（Token）、英語名 Ryusenka。C#・日英翻訳追加済み（未検証）。画像 `ryusenka_toshiro.png` はDrive確定済み。卍解生成経路は未実装。
+竜霰架: `RyusenkaToshiro`（Token）、英語名 Ryusenka。C#・日英翻訳追加済み（未検証）。画像 `ryusenka_toshiro.png` はDrive確定済み。卍解生成経路追加済み（未検証）。
 
-氷天百華葬: `HyotenHyakkasoToshiro`（Token）、英語名 Hyoten Hyakkaso。C#・日英翻訳追加済み（未検証）。画像 `hyoten_hyakkaso_toshiro.png` はDrive保存済み。卍解生成経路は未実装。
+氷天百華葬: `HyotenHyakkasoToshiro`（Token）、英語名 Hyoten Hyakkaso。C#・日英翻訳追加済み（未検証）。画像 `hyoten_hyakkaso_toshiro.png` はDrive保存済み。卍解生成経路追加済み（未検証）。
 
-千年氷牢: `SennenHyoroToshiro`（Token）、英語名 Sennen Hyoro。C#・日英翻訳追加済み（未検証）。画像 `sennen_hyoro_toshiro.png` はDrive保存済み。卍解生成経路は未実装。
+千年氷牢: `SennenHyoroToshiro`（Token）、英語名 Sennen Hyoro。C#・日英翻訳追加済み（未検証）。画像 `sennen_hyoro_toshiro.png` はDrive保存済み。卍解生成経路追加済み（未検証）。
 
-氷竜旋尾: `HyoryuSenbiToshiro`（Token）、英語名 Hyoryu Senbi。C#・日英翻訳追加済み（未検証）。画像 `hyoryu_senbi_toshiro.png` はDrive保存済み。卍解生成経路は未実装。
+氷竜旋尾: `HyoryuSenbiToshiro`（Token）、英語名 Hyoryu Senbi。C#・日英翻訳追加済み（未検証）。画像 `hyoryu_senbi_toshiro.png` はDrive保存済み。卍解生成経路追加済み（未検証）。
 
-氷竜旋尾・絶空: `HyoryuSenbiZekuToshiro`（Token）、英語名 Hyoryu Senbi Zeku。C#・日英翻訳追加済み（未検証）。画像 `hyoryu_senbi_zeku_toshiro.png` はDrive保存済み。卍解生成経路は未実装。
+氷竜旋尾・絶空: `HyoryuSenbiZekuToshiro`（Token）、英語名 Hyoryu Senbi Zeku。C#・日英翻訳追加済み（未検証）。画像 `hyoryu_senbi_zeku_toshiro.png` はDrive保存済み。卍解生成経路追加済み（未検証）。
 
 ## 完成した卍解専用カード（3枚、確定）
 通常報酬なし（CardRarity.Token）。手動使用ではなく指定ターン終了時に順番に自動使用。EN支払いなし。
@@ -63,14 +63,14 @@
 | 2 | 少し老ける | 敵全体氷結20 |
 | 3 | 四界氷結 | 敵全体20ダメージ、氷結100 |
 
-タイプ・強化仕様は未設定。通常カードの追加設計、古代カードは未着手。
+3枚とも0EN・強化なし。完成した卍解（CompletedBankaiToshiro）と少し老ける（AgedToshiro）はSkill、四界氷結（ShikaiHyoketsuToshiro）はAttack。C#・日英翻訳・自動使用経路追加済み。ビルド・実機未検証、カード画像は未反映。
 
 虚像（IllusionToshiro、Illusion）：Common、Skill、1EN、氷の人形5→8。奇襲（AmbushToshiro、Ambush）：Common、Attack、1EN、氷の人形3→5、単体7→10ダメージ。両カードのC#・日英翻訳追加。人形生成・HP増加・肩代わり等の共通処理は本体オスティAPI確認待ちTODO。現状、虚像は効果未接続、奇襲は攻撃のみ実行。ビルド・実機未検証。虚像画像Drive保存済み、奇襲画像未作成。
 
 六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体10→14ダメージ、氷結10→15、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選は既存TODO、ビルド・実機未検証。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
 
-帰ってきた力（ReturnedPowerToshiro、Returned Power）：Uncommon、Skill、2→1EN、氷を上限まで生成、1→2枚ドロー、廃棄なし。通常時は max(0, 最大容量−現在の氷) を生成。卍解・完成した卍解中は同じ差分を即時解放（1個7.5ブロック、保持氷不変、端数処理は共通仕様）。通常生成・ドロー・強化・日英翻訳追加済み。卍解共通処理への接続、端数処理、リプレイ・同期・ビルド・実機確認はTODO。画像未作成・未保存。
+帰ってきた力（ReturnedPowerToshiro、Returned Power）：Uncommon、Skill、2→1EN、氷を上限まで生成、1→2枚ドロー、廃棄なし。通常時は max(0, 最大容量−現在の氷) を生成。卍解・完成した卍解中は同じ差分を即時解放（1個7.5ブロック、保持氷不変、端数処理は共通仕様）。通常生成・ドロー・強化・日英翻訳、卍解・完成中の即時解放への接続を追加済み（合計後切り捨て）。リプレイ・同期・ビルド・実機確認はTODO。画像はGitHub通常・bigに配置済み。
 
 ## エンシェントカード
 
-氷輪丸の真の力（TrueHyorinmaruToshiro、True Power of Hyorinmaru）：Ancient、Attack、1EN、単体15→20ダメージ、氷2→3生成、氷結5→8。氷消費・廃棄・天賦なし。氷輪丸からの超越先として日番谷専用 ArchaicTooth パッチを追加。通常生成・超過解放は既存 IceCmd.Generate を使用。卍解・完成した卍解中の即時解放（1個7.5ブロック）・端数処理、凍結抽選、超越パッチの共存・報酬除外・リプレイ・同期・ビルド・実機確認はTODO。画像 `true_hyorinmaru_toshiro.png` は日番谷Drive保存済み、GitHub画像未反映。
+氷輪丸の真の力（TrueHyorinmaruToshiro、True Power of Hyorinmaru）：Ancient、Attack、1EN、単体15→20ダメージ、氷2→3生成、氷結5→8。氷消費・廃棄・天賦なし。氷輪丸からの超越先として日番谷専用 ArchaicTooth パッチを追加。通常生成・超過解放は既存 IceCmd.Generate を使用。卍解・完成した卍解中の即時解放（1個7.5ブロック、合計後切り捨て）へ接続済み。凍結抽選、超越パッチの共存・報酬除外・リプレイ・同期・ビルド・実機確認はTODO。画像 `true_hyorinmaru_toshiro.png` はGitHub通常・bigに配置済み。

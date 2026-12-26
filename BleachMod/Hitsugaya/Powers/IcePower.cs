@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace BleachMod.Hitsugaya.Powers;
 
 /// <summary>
-/// 氷。戦闘中の保持数をプレイヤーごとに管理し、自ターン終了時に1個につき2ブロックを得る。自然減少なし。
+/// 氷。戦闘中の保持数をプレイヤーごとに管理し、自ターン終了時に1個につき2ブロックを得る。通常は自然減少なし。卍解中は1個3ブロックを得た後に氷1を消費する。
 /// </summary>
 public class IcePower : CustomPowerModel
 {
@@ -24,8 +24,13 @@ public class IcePower : CustomPowerModel
     {
         if (!participants.Contains(Owner) || !Owner.IsAlive || Amount <= 0 || CombatManager.Instance.IsOverOrEnding)
             return;
-        if (RageActivePower.PreventsBlock(Owner))
-            return;
-        await CreatureCmd.GainBlock(Owner, new BlockVar(Amount * 2m, ValueProp.Unpowered), null);
+        var bankai = Owner.GetPower<BankaiPower>() != null;
+        if (!RageActivePower.PreventsBlock(Owner))
+            await CreatureCmd.GainBlock(Owner, new BlockVar(Amount * (bankai ? 3m : 2m), ValueProp.Unpowered), null);
+
+        // 激昂で防御を得られなくても、卍解の持続ターンは消費する。
+        if (bankai && Owner.IsAlive && !CombatManager.Instance.IsOverOrEnding &&
+            ReferenceEquals(Owner.GetPower<IcePower>(), this))
+            await PowerCmd.ModifyAmount(choiceContext, this, -1m, Owner, null);
     }
 }

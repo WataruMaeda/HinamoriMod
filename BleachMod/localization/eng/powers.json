@@ -75,8 +75,8 @@
   "BLEACHMOD-POTION_FREE_KIDO_CHANT_POWER.description": "Hado and Bakudo cost 0 Chant this turn.",
   "BLEACHMOD-POTION_FREE_KIDO_CHANT_POWER.smartDescription": "Hado and Bakudo cost 0 Chant this turn.",
   "BLEACHMOD-ICE_POWER.title": "Ice",
-  "BLEACHMOD-ICE_POWER.description": "At the end of your turn, gain 2 Block per Ice.",
-  "BLEACHMOD-ICE_POWER.smartDescription": "At the end of your turn, gain 2 Block per Ice.",
+  "BLEACHMOD-ICE_POWER.description": "At the end of your turn, gain 2 Block per Ice. During Bankai, gain 3 Block per Ice, then lose 1 Ice.",
+  "BLEACHMOD-ICE_POWER.smartDescription": "At the end of your turn, gain 2 Block per Ice. During Bankai, gain 3 Block per Ice, then lose 1 Ice.",
   "BLEACHMOD-CHILL_POWER.title": "Chill",
   "BLEACHMOD-CHILL_POWER.description": "Attack damage is reduced by 2% per stack (maximum 100%).",
   "BLEACHMOD-CHILL_POWER.smartDescription": "Attack damage is reduced by 2% per stack (maximum 100%).",
@@ -91,5 +91,14 @@
   "BLEACHMOD-RAGE_ACTIVE_POWER.smartDescription": "This turn, your Attacks deal double damage and you cannot gain Block.",
   "BLEACHMOD-WINTER_FIREWORKS_POWER.title": "Winter Fireworks",
   "BLEACHMOD-WINTER_FIREWORKS_POWER.description": "Reduce damage you receive by {Amount}.",
-  "BLEACHMOD-WINTER_FIREWORKS_POWER.smartDescription": "Reduce damage you receive by {Amount}."
+  "BLEACHMOD-WINTER_FIREWORKS_POWER.smartDescription": "Reduce damage you receive by {Amount}.",
+  "BLEACHMOD-BANKAI_POWER.title": "Bankai",
+  "BLEACHMOD-BANKAI_POWER.description": "Ice costs are free and generated Ice is released immediately. At the end of your turn, gain 3 Block per Ice and lose 1 Ice. Enter Completed Bankai on your next turn after reaching 0 Ice. At the start of your turn, generate a Bankai card.",
+  "BLEACHMOD-BANKAI_POWER.smartDescription": "Ice costs are free and generated Ice is released immediately. At the end of your turn, gain 3 Block per Ice and lose 1 Ice. Enter Completed Bankai on your next turn after reaching 0 Ice. At the start of your turn, generate a Bankai card.",
+  "BLEACHMOD-COMPLETED_BANKAI_POWER.title": "Completed Bankai",
+  "BLEACHMOD-COMPLETED_BANKAI_POWER.description": "{Amount} turns remaining. Ice costs are free and generated Ice is released immediately. At the end of your turn, automatically play the next special card.",
+  "BLEACHMOD-COMPLETED_BANKAI_POWER.smartDescription": "{Amount} turns remaining. Ice costs are free and generated Ice is released immediately. At the end of your turn, automatically play the next special card.",
+  "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.title": "Power of Completed Bankai",
+  "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.description": "Deal 1.5 times Attack damage and gain 1.5 times Block until Completed Bankai ends.",
+  "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.smartDescription": "Deal 1.5 times Attack damage and gain 1.5 times Block until Completed Bankai ends."
 }

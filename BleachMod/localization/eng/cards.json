@@ -193,5 +193,13 @@
   "BLEACHMOD-RETURNED_POWER_TOSHIRO.title": "Returned Power",
   "BLEACHMOD-RETURNED_POWER_TOSHIRO.description": "Generate [gold]Ice[/gold] up to capacity.\nDraw {Cards:diff()} cards.",
   "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.title": "True Power of Hyorinmaru",
-  "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.description": "Deal {Damage:diff()} damage.\nGenerate {Ice:diff()} [gold]Ice[/gold].\nApply {Chill:diff()} Chill."
+  "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.description": "Deal {Damage:diff()} damage.\nGenerate {Ice:diff()} [gold]Ice[/gold].\nApply {Chill:diff()} Chill.",
+  "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.title": "Daiguren Hyorinmaru",
+  "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.description": "Enter [gold]Bankai[/gold]. Fill your Ice capacity.\nIf Upgraded, generated Bankai cards are also Upgraded.",
+  "BLEACHMOD-COMPLETED_BANKAI_TOSHIRO.title": "Completed Bankai",
+  "BLEACHMOD-COMPLETED_BANKAI_TOSHIRO.description": "For the next 2 turns, deal 1.5 times Attack damage and gain 1.5 times Block.",
+  "BLEACHMOD-AGED_TOSHIRO.title": "A Little Older",
+  "BLEACHMOD-AGED_TOSHIRO.description": "Apply {Chill:diff()} [gold]Chill[/gold] to ALL enemies.",
+  "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.title": "Shikai Hyoketsu",
+  "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.description": "Deal {Damage:diff()} damage and apply {Chill:diff()} [gold]Chill[/gold] to ALL enemies."
 }
