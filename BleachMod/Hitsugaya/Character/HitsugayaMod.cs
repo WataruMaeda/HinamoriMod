@@ -23,6 +23,7 @@ public class HitsugayaMod : PlaceholderCharacterModel
 
     public override Color NameColor => Color;
     public override CharacterGender Gender => CharacterGender.Masculine;
+    public override string CustomVisualPath => "res://BleachMod/Hitsugaya/Character/hitsugaya_idle.tscn";
 
     /// <summary>初期HP</summary>
     public override int StartingHp => 75;

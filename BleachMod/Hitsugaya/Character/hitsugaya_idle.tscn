@@ -1,0 +1,119 @@
+[gd_scene load_steps=43 format=3]
+
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/idle_00.png" id="idle0"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/idle_01.png" id="idle1"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/idle_02.png" id="idle2"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/idle_03.png" id="idle3"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/idle_04.png" id="idle4"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/idle_05.png" id="idle5"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/idle_06.png" id="idle6"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/idle_07.png" id="idle7"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/attack_00.png" id="attack0"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/attack_01.png" id="attack1"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/attack_02.png" id="attack2"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/attack_03.png" id="attack3"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/attack_04.png" id="attack4"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/attack_05.png" id="attack5"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/attack_06.png" id="attack6"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/attack_07.png" id="attack7"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/defense_00.png" id="block0"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/defense_01.png" id="block1"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/defense_02.png" id="block2"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/defense_03.png" id="block3"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/defense_04.png" id="block4"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/defense_05.png" id="block5"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/defense_06.png" id="block6"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/defense_07.png" id="block7"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/hurt_00.png" id="hurt0"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/hurt_01.png" id="hurt1"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/hurt_02.png" id="hurt2"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/hurt_03.png" id="hurt3"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/hurt_04.png" id="hurt4"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/hurt_05.png" id="hurt5"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_00.png" id="die0"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_01.png" id="die1"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_02.png" id="die2"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_03.png" id="die3"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_04.png" id="die4"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_05.png" id="die5"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_06.png" id="die6"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_07.png" id="die7"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_08.png" id="die8"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/death_09.png" id="die9"]
+[ext_resource type="Script" path="res://BleachMod/Hitsugaya/Character/hitsugaya_combat_sprite.gd" id="combat_script"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_idle"]
+animations = [{
+"frames": [{ "duration": 1.0, "texture": ExtResource("idle0") },
+{ "duration": 1.0, "texture": ExtResource("idle1") },
+{ "duration": 1.0, "texture": ExtResource("idle2") },
+{ "duration": 1.0, "texture": ExtResource("idle3") },
+{ "duration": 1.0, "texture": ExtResource("idle4") },
+{ "duration": 1.0, "texture": ExtResource("idle5") },
+{ "duration": 1.0, "texture": ExtResource("idle6") },
+{ "duration": 1.0, "texture": ExtResource("idle7") }],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("attack0") },
+{ "duration": 1.0, "texture": ExtResource("attack1") },
+{ "duration": 1.0, "texture": ExtResource("attack2") },
+{ "duration": 1.0, "texture": ExtResource("attack3") },
+{ "duration": 1.0, "texture": ExtResource("attack4") },
+{ "duration": 1.0, "texture": ExtResource("attack5") },
+{ "duration": 1.0, "texture": ExtResource("attack6") },
+{ "duration": 1.0, "texture": ExtResource("attack7") }],
+"loop": false,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("block0") },
+{ "duration": 1.0, "texture": ExtResource("block1") },
+{ "duration": 1.0, "texture": ExtResource("block2") },
+{ "duration": 1.0, "texture": ExtResource("block3") },
+{ "duration": 1.0, "texture": ExtResource("block4") },
+{ "duration": 1.0, "texture": ExtResource("block5") },
+{ "duration": 1.0, "texture": ExtResource("block6") },
+{ "duration": 1.0, "texture": ExtResource("block7") }],
+"loop": false,
+"name": &"block",
+"speed": 12.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("hurt0") },
+{ "duration": 1.0, "texture": ExtResource("hurt1") },
+{ "duration": 1.0, "texture": ExtResource("hurt2") },
+{ "duration": 1.0, "texture": ExtResource("hurt3") },
+{ "duration": 1.0, "texture": ExtResource("hurt4") },
+{ "duration": 1.0, "texture": ExtResource("hurt5") }],
+"loop": false,
+"name": &"hurt",
+"speed": 12.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("die0") },
+{ "duration": 1.0, "texture": ExtResource("die1") },
+{ "duration": 1.0, "texture": ExtResource("die2") },
+{ "duration": 1.0, "texture": ExtResource("die3") },
+{ "duration": 1.0, "texture": ExtResource("die4") },
+{ "duration": 1.0, "texture": ExtResource("die5") },
+{ "duration": 1.0, "texture": ExtResource("die6") },
+{ "duration": 1.0, "texture": ExtResource("die7") },
+{ "duration": 1.0, "texture": ExtResource("die8") },
+{ "duration": 1.0, "texture": ExtResource("die9") }],
+"loop": false,
+"name": &"die",
+"speed": 12.0
+}]
+
+[node name="HitsugayaCombatVisuals" type="Node2D"]
+
+[node name="Visuals" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="IdleSprite" type="AnimatedSprite2D" parent="Visuals"]
+position = Vector2(0, -135.75)
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_idle")
+animation = &"idle"
+autoplay = "idle"
+script = ExtResource("combat_script")
