@@ -112,5 +112,14 @@
   "BLEACHMOD-ICE_CAPACITY_POWER.smartDescription": "Increases Ice Slots.",
   "BLEACHMOD-FLASHPOINT_POWER.title": "Flashpoint",
   "BLEACHMOD-FLASHPOINT_POWER.description": "The first time you spend Ice each turn, gain Energy.",
-  "BLEACHMOD-FLASHPOINT_POWER.smartDescription": "The first time you spend Ice each turn, gain Energy."
+  "BLEACHMOD-FLASHPOINT_POWER.smartDescription": "The first time you spend Ice each turn, gain Energy.",
+  "BLEACHMOD-WRATH_POWER.title": "Wrath",
+  "BLEACHMOD-WRATH_POWER.description": "Whenever you or your Ice Doll lose HP from damage, gain Strength.",
+  "BLEACHMOD-WRATH_POWER.smartDescription": "Whenever you or your Ice Doll lose HP from damage, gain Strength.",
+  "BLEACHMOD-DOUBLE_PRECAUTION_POWER.title": "Double Precaution",
+  "BLEACHMOD-DOUBLE_PRECAUTION_POWER.description": "The first time your Ice Doll is destroyed each turn, summon it again.",
+  "BLEACHMOD-DOUBLE_PRECAUTION_POWER.smartDescription": "The first time your Ice Doll is destroyed each turn, summon it again.",
+  "BLEACHMOD-DISTURBANCE_POWER.title": "Spiritual Pressure Disturbance",
+  "BLEACHMOD-DISTURBANCE_POWER.description": "Become Confused next turn.",
+  "BLEACHMOD-DISTURBANCE_POWER.smartDescription": "Become Confused next turn."
 }

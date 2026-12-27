@@ -112,5 +112,14 @@
   "BLEACHMOD-ICE_CAPACITY_POWER.smartDescription": "氷スロットが増加する。",
   "BLEACHMOD-FLASHPOINT_POWER.title": "一触即発",
   "BLEACHMOD-FLASHPOINT_POWER.description": "毎ターン、初めて氷を消費した時、エナジーを得る。",
-  "BLEACHMOD-FLASHPOINT_POWER.smartDescription": "毎ターン、初めて氷を消費した時、エナジーを得る。"
+  "BLEACHMOD-FLASHPOINT_POWER.smartDescription": "毎ターン、初めて氷を消費した時、エナジーを得る。",
+  "BLEACHMOD-WRATH_POWER.title": "逆鱗",
+  "BLEACHMOD-WRATH_POWER.description": "自身または氷の人形がHPダメージを受けるたび、筋力を得る。",
+  "BLEACHMOD-WRATH_POWER.smartDescription": "自身または氷の人形がHPダメージを受けるたび、筋力を得る。",
+  "BLEACHMOD-DOUBLE_PRECAUTION_POWER.title": "二重の備え",
+  "BLEACHMOD-DOUBLE_PRECAUTION_POWER.description": "毎ターン、最初に氷の人形が破壊された時、氷の人形を再召喚する。",
+  "BLEACHMOD-DOUBLE_PRECAUTION_POWER.smartDescription": "毎ターン、最初に氷の人形が破壊された時、氷の人形を再召喚する。",
+  "BLEACHMOD-DISTURBANCE_POWER.title": "霊圧の乱れ",
+  "BLEACHMOD-DISTURBANCE_POWER.description": "次のターン、混乱する。",
+  "BLEACHMOD-DISTURBANCE_POWER.smartDescription": "次のターン、混乱する。"
 }

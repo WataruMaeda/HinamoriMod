@@ -1,0 +1,52 @@
+using MegaCrit.Sts2.Core.Models.Powers;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using BaseLib.Abstracts;
+using BleachMod.Shared.Extensions;
+using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.Entities.Players;
+using MegaCrit.Sts2.Core.Entities.Powers;
+using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+
+namespace BleachMod.Hitsugaya.Powers;
+
+/// <summary>霊圧の乱れ。次の自ターンのドロー前に混乱し、終了時に自身が付与した個体だけを解除する。</summary>
+public class DisturbancePower : CustomPowerModel
+{
+    public override string CustomPackedIconPath => "power.png".PowerImagePath();
+    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override PowerType Type => PowerType.Buff;
+    public override PowerStackType StackType => PowerStackType.Single;
+
+
+    private bool _pending;
+    private ConfusedPower? _applied;
+
+    public void Schedule() => _pending = true;
+
+    public override async Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, ICombatState combatState)
+    {
+        if (player != Owner.Player || !_pending)
+            return;
+
+        _pending = false;
+        if (Owner.GetPower<ConfusedPower>() == null)
+            _applied = await PowerCmd.Apply<ConfusedPower>(choiceContext, Owner, 1m, Owner, null);
+    }
+
+    public override async Task AfterSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side,
+        IEnumerable<Creature> participants)
+    {
+        if (!participants.Contains(Owner))
+            return;
+
+        if (_applied != null && Owner.GetPower<ConfusedPower>() == _applied)
+            await PowerCmd.Remove(_applied);
+        _applied = null;
+        if (!_pending)
+            await PowerCmd.Remove(this);
+    }
+}

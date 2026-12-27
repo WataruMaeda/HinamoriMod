@@ -25,7 +25,7 @@
 | 激昂 | Skill | Rare | 1→0 | 次ターンのアタックダメージ2倍、ブロック獲得不可。廃棄 | 予約・倍率・ブロック禁止追加、未検証（RageToshiro、Rage） |
 | とどめの一撃 | Attack | Rare | 1→1 | 15→20ダメージ、リーサル時追加カード報酬。廃棄 | 狩猟準拠の報酬実装済み・実機未確認（FinishingBlowToshiro、Finishing Blow） |
 | 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷・毒・火傷を含む） | 軽減実装済み・実機未確認（WinterFireworksToshiro、Winter Fireworks） |
-| 逆鱗 | Power | Rare | 2→1 | 自身または氷の人形がHPダメージを受けるたび筋力1。自傷含む、完全ブロック除外、各ヒット判定、回数制限なし | 部分実装・TODO（WrathToshiro、Wrath、抽選未登録） |
+| 逆鱗 | Power | Rare | 2→1 | 自身または氷の人形がHPダメージを受けるたび筋力1。自傷含む、完全ブロック除外、各ヒット判定、回数制限なし | 実装済み・実機未確認（WrathToshiro、Wrath） |
 | 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
 | 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | 人形生成実装済み・実機未確認 |
 | 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | 人形生成実装済み・実機未確認 |
@@ -33,10 +33,10 @@
 | 氷の五芒星 | Attack | Common | 2→2 | 単体12→15ダメージ、氷結6→7、氷消費なし | C#・日英翻訳追加済・未検証（IcePentagramToshiro、Ice Pentagram、画像未反映） |
 | 氷の拘束 | Attack | Common | 1→1 | 単体3ダメージ、氷結5→8、氷消費なし | C#・日英翻訳追加済・未検証（IceRestraintToshiro、Ice Restraint、画像未反映） |
 | 氷の奔流 | Attack | Common | 1→1 | 全体5→8ダメージ、全体氷結3、氷消費なし | C#・日英翻訳追加済・未検証（IceTorrentToshiro、Ice Torrent、画像未作成） |
-| 終わりだ | Attack | Uncommon | 1→1 | 単体5ダメージ、一時筋力減少5→7 | 部分実装・TODO（ItsOverToshiro、It's Over、報酬未登録） |
+| 終わりだ | Attack | Uncommon | 1→1 | 単体5ダメージ、一時筋力減少5→7 | 実装済み・実機未確認（ItsOverToshiro、It's Over） |
 | 咄嗟の一撃 | Attack | Common | 1→1 | 単体9ダメージ、1→2枚ドロー後に手札1枚を選んで捨てる、氷消費なし | C#・日英翻訳追加済・未検証（ReflexiveStrikeToshiro、Reflexive Strike、画像未作成） |
-| 霊圧の乱れ | Skill | Uncommon | 1→0 | 次ターン3EN獲得、次ターンのみ混乱 | 部分実装・TODO（SpiritualPressureDisturbanceToshiro、Spiritual Pressure Disturbance、抽選未登録） |
-| 騙し討ち | Attack | Uncommon | 2→2 | 人形の現在HP→最大HPに等しい単体ダメージ、氷・HP消費なし | 部分実装・TODO（DeceptionToshiro、Deception、抽選未登録） |
+| 霊圧の乱れ | Skill | Uncommon | 1→0 | 次ターン3EN獲得、次ターンのみ混乱 | 実装済み・実機未確認（SpiritualPressureDisturbanceToshiro、Spiritual Pressure Disturbance） |
+| 騙し討ち | Attack | Uncommon | 2→2 | 人形の現在HP→最大HPに等しい単体ダメージ、氷・HP消費なし | 実装済み・実機未確認（DeceptionToshiro、Deception） |
 | 帰ってきた力 | Skill | Uncommon | 2→1 | 氷を上限まで生成、1→2枚ドロー | 通常処理・卍解連携追加済・未検証 |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。強化時は生成専用カードも強化 | C#・日英翻訳追加済・未検証（DaigurenHyorinmaruToshiro） |
 | 天相従臨 | Power | Rare | 2→1 | 毎ターン開始時、敵全体に氷結3、重複可 | C#・日英翻訳追加済・未検証（TensoJurinToshiro、Tenso Jurin、画像Drive保存済） |
@@ -44,7 +44,7 @@
 | 一触即発 | Power | Rare | 1→1（強化で天賦） | 毎ターン初回の氷消費で1EN、重複加算 | C#・日英翻訳追加済・未検証（FlashpointToshiro、Flashpoint） |
 | 助けに行く | Skill | Uncommon | 1→1 | 山札から1枚選び手札へ、強化で捨て札からも1枚、手札1枚選択廃棄 | C#・日英翻訳追加済・未検証（GoingToHelpToshiro、Going to Help） |
 | 氷の修復 | Skill | Common | 1→1 | 生存中の人形HP8→12回復、最大HP増加・復活なし | C#・日英翻訳追加済・未検証（IceRepairToshiro） |
-| 二重の備え | Power | Uncommon | 1→1 | 使用時に人形5（強化後も固定）、毎ターン初回の人形破壊時に人形5→8 | 部分実装・TODO、報酬未登録（DoublePrecautionToshiro） |
+| 二重の備え | Power | Uncommon | 1→1 | 使用時に人形5（強化後も固定）、毎ターン初回の人形破壊時に人形5→8 | 実装済み・実機未確認（DoublePrecautionToshiro） |
 | 無力感 | Skill | Uncommon | 1→0 | 手札1枚選択廃棄、氷スロット1増加、自身は廃棄なし | C#・日英翻訳追加済・未検証（HelplessnessToshiro） |
 | 氷の散る様 | Skill | Uncommon | 0→0 | 保持氷全消費、1個につき人形3→4、廃棄なし | C#・日英翻訳追加済・未検証（ScatteringIceToshiro） |
 

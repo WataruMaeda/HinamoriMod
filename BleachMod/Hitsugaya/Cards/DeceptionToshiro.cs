@@ -1,27 +1,37 @@
+using BleachMod.Hitsugaya.Pets;
+using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.ValueProps;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>騙し討ち。2EN、人形の現在HP分のダメージ。強化で最大HP参照。</summary>
-public abstract class DeceptionToshiro : HitsugayaModCard
+public class DeceptionToshiro : HitsugayaModCard
 {
-    protected DeceptionToshiro() : base(2, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
+    public DeceptionToshiro() : base(2, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
 
-    // TODO: HP参照・動的ダメージ表示・攻撃処理が完成するまで具象クラス化しない。
-    public override bool CanBeGeneratedInCombat => false;
-    protected override bool IsPlayable => false;
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+    [
+        new CalculationBaseVar(0m),
+        new ExtraDamageVar(1m),
+        new CalculatedDamageVar(ValueProp.Move).WithMultiplier((card, _) =>
+        {
+            var doll = card.Owner.PlayerCombatState?.GetPet<IceDoll>();
+            return doll is { IsAlive: true } ? (card.IsUpgraded ? doll.MaxHp : doll.CurrentHp) : 0;
+        })
+    ];
 
-    protected override Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
+    protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        // TODO: UNLEASH / PROTECTOR の本体実装を確認し、所有者の IceDoll の
-        // 現在HP（強化後は最大HP）を参照して通常の攻撃ダメージを計算する。
-        // 人形不在・死亡時、筋力等の補正、リプレイ、自動使用、マルチ同期を確認する。
-        return Task.CompletedTask;
+        ArgumentNullException.ThrowIfNull(cardPlay.Target);
+        if (Owner.PlayerCombatState?.GetPet<IceDoll>() is not { IsAlive: true })
+            return;
+
+        await DamageCmd.Attack(DynamicVars.CalculatedDamage).FromCard(this, cardPlay)
+            .Targeting(cardPlay.Target).WithHitFx("vfx/vfx_attack_slash").Execute(choiceContext);
     }
 
-    protected override void OnUpgrade()
-    {
-        // TODO: 強化状態に応じた最大HP参照と説明文の切り替え。
-    }
+    protected override void OnUpgrade() { }
 }
