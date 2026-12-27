@@ -194,6 +194,8 @@
   "BLEACHMOD-ROKUI_HYOKETSUJIN_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold].",
   "BLEACHMOD-ICE_PENTAGRAM_TOSHIRO.title": "Ice Pentagram",
   "BLEACHMOD-ICE_PENTAGRAM_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold].",
+  "BLEACHMOD-SPIRITUAL_PRESSURE_DISTURBANCE_TOSHIRO.title": "Spiritual Pressure Disturbance",
+  "BLEACHMOD-SPIRITUAL_PRESSURE_DISTURBANCE_TOSHIRO.description": "Next turn, gain 3 Energy. Become Confused for that turn.",
   "BLEACHMOD-REFLEXIVE_STRIKE_TOSHIRO.title": "Reflexive Strike",
   "BLEACHMOD-REFLEXIVE_STRIKE_TOSHIRO.description": "Deal {Damage:diff()} damage. Draw {Cards:diff()} cards. Discard 1 card.",
   "BLEACHMOD-ICE_RESTRAINT_TOSHIRO.title": "Ice Restraint",

@@ -135,3 +135,7 @@ Common、Attack、1EN、単体3ダメージ、氷結5→8、氷消費・卍解�
 Common Attack、1EN、単体9ダメージ、1→2枚ドロー後に手札から1枚選択して捨てる。氷消費・自傷なし。既存攻撃APIと GameReference/API/CardSelectCmd.md、CardCmd.md の FromHandForDiscard・Discard を使用。手札に候補がない場合は選択を省略。ビルド・実機・リプレイ・同期・戦闘終了時の挙動は未検証。画像未作成。
 
 - 強化効果をダメージ+3からドロー+1に変更。既存の帰ってきた力と同じ Cards 動的変数を使用し、日英説明も更新。ビルド・実機未確認。
+
+## 2026-12-27 霊圧の乱れ
+- Uncommon Skill、1→0EN、次ターン3EN獲得、次ターンのみ混乱。カード骨格・強化・日英翻訳追加。抽象クラスのため報酬未登録。
+- 本体 powers.json で混乱（CONFUSED_POWER、ドロー時0〜3EN）と次ターンエナジー（ENERGY_NEXT_TURN_POWER）の説明を確認。個別Powerの解析資料は取得できず、現行型・付与順・解除・既存混乱との共存・コスト持続・複数使用・同期をTODO。効果処理未実装、ビルド・実機未確認。
