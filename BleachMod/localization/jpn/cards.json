@@ -180,6 +180,8 @@
   "BLEACHMOD-RAGE_TOSHIRO.description": "次のターン、アタックで与えるダメージが2倍になるが、[gold]ブロック[/gold]を得られない。",
   "BLEACHMOD-FINISHING_BLOW_TOSHIRO.title": "とどめの一撃",
   "BLEACHMOD-FINISHING_BLOW_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]リーサル[/gold]時、追加のカード報酬を獲得する。",
+  "BLEACHMOD-WRATH_TOSHIRO.title": "逆鱗",
+  "BLEACHMOD-WRATH_TOSHIRO.description": "自身または氷の人形がHPダメージを受けるたび、筋力1を得る。",
   "BLEACHMOD-WINTER_FIREWORKS_TOSHIRO.title": "冬の花火",
   "BLEACHMOD-WINTER_FIREWORKS_TOSHIRO.description": "受けるダメージを1減らす。",
   "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.title": "綾陣氷壁",

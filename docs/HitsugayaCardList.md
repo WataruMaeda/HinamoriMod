@@ -25,6 +25,7 @@
 | 激昂 | Skill | Rare | 1→0 | 次ターンのアタックダメージ2倍、ブロック獲得不可。廃棄 | 予約・倍率・ブロック禁止追加、未検証（RageToshiro、Rage） |
 | とどめの一撃 | Attack | Rare | 1→1 | 15→20ダメージ、リーサル時追加カード報酬。廃棄 | 狩猟準拠の報酬実装済み・実機未確認（FinishingBlowToshiro、Finishing Blow） |
 | 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷・毒・火傷を含む） | 軽減実装済み・実機未確認（WinterFireworksToshiro、Winter Fireworks） |
+| 逆鱗 | Power | Rare | 2→1 | 自身または氷の人形がHPダメージを受けるたび筋力1。自傷含む、完全ブロック除外、各ヒット判定、回数制限なし | 部分実装・TODO（WrathToshiro、Wrath、抽選未登録） |
 | 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
 | 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | 人形生成実装済み・実機未確認 |
 | 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | 人形生成実装済み・実機未確認 |

@@ -180,6 +180,8 @@
   "BLEACHMOD-RAGE_TOSHIRO.description": "Next turn, your Attacks deal double damage, but you cannot gain [gold]Block[/gold].",
   "BLEACHMOD-FINISHING_BLOW_TOSHIRO.title": "Finishing Blow",
   "BLEACHMOD-FINISHING_BLOW_TOSHIRO.description": "Deal {Damage:diff()} damage.\n[gold]Fatal[/gold]: Gain an additional card reward.",
+  "BLEACHMOD-WRATH_TOSHIRO.title": "Wrath",
+  "BLEACHMOD-WRATH_TOSHIRO.description": "Whenever you or your Ice Doll take HP damage, gain 1 Strength.",
   "BLEACHMOD-WINTER_FIREWORKS_TOSHIRO.title": "Winter Fireworks",
   "BLEACHMOD-WINTER_FIREWORKS_TOSHIRO.description": "Reduce damage you receive by 1.",
   "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.title": "Ryojin Hyoheki",
