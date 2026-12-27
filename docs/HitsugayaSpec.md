@@ -82,3 +82,6 @@
 大紅蓮氷輪丸のカード、BankaiPower、CompletedBankaiPower、CompletedBankaiBoostPower、完成専用Token 3枚、氷共通処理、レリック停止条件、日英翻訳を追加。通常形態の氷保持・超過解放は維持。既存のModifyBlockMultiplicativeを利用するが、Unpoweredの氷解放経路に倍率が適用されるかも含め実機未検証。専用画像・キャラ形態切替演出・凍結抽選は未実装。
 
 氷の保持数は頭上の専用スロットに表示し、HPバー下のパワー欄には表示しない。
+
+## 戦闘態勢（2026-12-27）
+Uncommon Power、1EN、氷スロット2→3増加。IceCapacityPower の戦闘中スタックを IceCmd.Capacity に加算。現在の氷は変化しない。卍解・完成中も使用可。TODO: 頭上スロットの即時更新・多数枠の表示、重複、戦闘終了リセット、卍解開始時の満杯処理・発動中の保持数不変、他キャラ生成・リプレイ・マルチ同期・ビルド・実機確認。画像未作成。

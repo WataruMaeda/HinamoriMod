@@ -44,7 +44,8 @@ public static class IceCmd
     }
 
     public static int Capacity(Player player) => 1 +
-        (player.Relics.OfType<HyorinmaruGuard>().Any() ? HyorinmaruGuard.ExtraCapacity : 0);
+        (player.Relics.OfType<HyorinmaruGuard>().Any() ? HyorinmaruGuard.ExtraCapacity : 0) +
+        (player.Creature.GetPower<IceCapacityPower>()?.Amount ?? 0);
 
     public static async Task Generate(PlayerChoiceContext context, Player player, int amount, CardPlay cardPlay)
     {

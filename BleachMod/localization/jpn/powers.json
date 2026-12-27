@@ -106,5 +106,8 @@
   "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.smartDescription": "完成した卍解が終了するまで、アタックのダメージとブロック獲得が1.5倍になる。",
   "BLEACHMOD-TENSO_JURIN_POWER.title": "天相従臨",
   "BLEACHMOD-TENSO_JURIN_POWER.description": "毎ターン開始時、敵全体に氷結{Amount}を付与する。",
-  "BLEACHMOD-TENSO_JURIN_POWER.smartDescription": "毎ターン開始時、敵全体に氷結{Amount}を付与する。"
+  "BLEACHMOD-TENSO_JURIN_POWER.smartDescription": "毎ターン開始時、敵全体に氷結{Amount}を付与する。",
+  "BLEACHMOD-ICE_CAPACITY_POWER.title": "戦闘態勢",
+  "BLEACHMOD-ICE_CAPACITY_POWER.description": "氷スロットが増加する。",
+  "BLEACHMOD-ICE_CAPACITY_POWER.smartDescription": "氷スロットが増加する。"
 }

@@ -106,5 +106,8 @@
   "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.smartDescription": "Deal 1.5 times Attack damage and gain 1.5 times Block until Completed Bankai ends.",
   "BLEACHMOD-TENSO_JURIN_POWER.title": "Tenso Jurin",
   "BLEACHMOD-TENSO_JURIN_POWER.description": "At the start of your turn, apply {Amount} Chill to ALL enemies.",
-  "BLEACHMOD-TENSO_JURIN_POWER.smartDescription": "At the start of your turn, apply {Amount} Chill to ALL enemies."
+  "BLEACHMOD-TENSO_JURIN_POWER.smartDescription": "At the start of your turn, apply {Amount} Chill to ALL enemies.",
+  "BLEACHMOD-ICE_CAPACITY_POWER.title": "Battle Stance",
+  "BLEACHMOD-ICE_CAPACITY_POWER.description": "Increases Ice Slots.",
+  "BLEACHMOD-ICE_CAPACITY_POWER.smartDescription": "Increases Ice Slots."
 }
