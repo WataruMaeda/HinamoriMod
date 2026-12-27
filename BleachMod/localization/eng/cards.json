@@ -221,5 +221,7 @@
   "BLEACHMOD-ITS_OVER_TOSHIRO.title": "It's Over",
   "BLEACHMOD-ITS_OVER_TOSHIRO.description": "Deal {Damage:diff()} damage. Enemy loses {StrengthLoss:diff()} Strength this turn.",
   "BLEACHMOD-BATTLE_STANCE_TOSHIRO.title": "Battle Stance",
-  "BLEACHMOD-BATTLE_STANCE_TOSHIRO.description": "Gain {IceCapacityPower:diff()} Ice Slots."
+  "BLEACHMOD-BATTLE_STANCE_TOSHIRO.description": "Gain {IceCapacityPower:diff()} Ice Slots.",
+  "BLEACHMOD-FLASHPOINT_TOSHIRO.title": "Flashpoint",
+  "BLEACHMOD-FLASHPOINT_TOSHIRO.description": "The first time you spend Ice each turn, gain 1 Energy."
 }

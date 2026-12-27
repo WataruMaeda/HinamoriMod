@@ -40,6 +40,8 @@ public static class IceCmd
         var power = player.Creature.GetPower<IcePower>();
         if (power == null || power.Amount < amount) return false;
         await PowerCmd.ModifyAmount(context, power, -amount, player.Creature, play.Card);
+        if (player.Creature.GetPower<FlashpointPower>() is { } flashpoint)
+            await flashpoint.AfterIceSpent(player);
         return true;
     }
 

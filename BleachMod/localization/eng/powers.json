@@ -109,5 +109,8 @@
   "BLEACHMOD-TENSO_JURIN_POWER.smartDescription": "At the start of your turn, apply {Amount} Chill to ALL enemies.",
   "BLEACHMOD-ICE_CAPACITY_POWER.title": "Battle Stance",
   "BLEACHMOD-ICE_CAPACITY_POWER.description": "Increases Ice Slots.",
-  "BLEACHMOD-ICE_CAPACITY_POWER.smartDescription": "Increases Ice Slots."
+  "BLEACHMOD-ICE_CAPACITY_POWER.smartDescription": "Increases Ice Slots.",
+  "BLEACHMOD-FLASHPOINT_POWER.title": "Flashpoint",
+  "BLEACHMOD-FLASHPOINT_POWER.description": "The first time you spend Ice each turn, gain Energy.",
+  "BLEACHMOD-FLASHPOINT_POWER.smartDescription": "The first time you spend Ice each turn, gain Energy."
 }

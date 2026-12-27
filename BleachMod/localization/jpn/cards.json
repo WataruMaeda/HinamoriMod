@@ -221,5 +221,7 @@
   "BLEACHMOD-ITS_OVER_TOSHIRO.title": "終わりだ",
   "BLEACHMOD-ITS_OVER_TOSHIRO.description": "{Damage:diff()}ダメージを与える。このターン、敵の筋力を{StrengthLoss:diff()}減少させる。",
   "BLEACHMOD-BATTLE_STANCE_TOSHIRO.title": "戦闘態勢",
-  "BLEACHMOD-BATTLE_STANCE_TOSHIRO.description": "氷スロットを{IceCapacityPower:diff()}個得る。"
+  "BLEACHMOD-BATTLE_STANCE_TOSHIRO.description": "氷スロットを{IceCapacityPower:diff()}個得る。",
+  "BLEACHMOD-FLASHPOINT_TOSHIRO.title": "一触即発",
+  "BLEACHMOD-FLASHPOINT_TOSHIRO.description": "毎ターン、初めて氷を消費した時、1エナジーを得る。"
 }

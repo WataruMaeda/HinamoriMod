@@ -109,5 +109,8 @@
   "BLEACHMOD-TENSO_JURIN_POWER.smartDescription": "毎ターン開始時、敵全体に氷結{Amount}を付与する。",
   "BLEACHMOD-ICE_CAPACITY_POWER.title": "戦闘態勢",
   "BLEACHMOD-ICE_CAPACITY_POWER.description": "氷スロットが増加する。",
-  "BLEACHMOD-ICE_CAPACITY_POWER.smartDescription": "氷スロットが増加する。"
+  "BLEACHMOD-ICE_CAPACITY_POWER.smartDescription": "氷スロットが増加する。",
+  "BLEACHMOD-FLASHPOINT_POWER.title": "一触即発",
+  "BLEACHMOD-FLASHPOINT_POWER.description": "毎ターン、初めて氷を消費した時、エナジーを得る。",
+  "BLEACHMOD-FLASHPOINT_POWER.smartDescription": "毎ターン、初めて氷を消費した時、エナジーを得る。"
 }
