@@ -33,6 +33,7 @@
 | 氷の五芒星 | Attack | Common | 2→2 | 単体12→15ダメージ、氷結6→7、氷消費なし | C#・日英翻訳追加済・未検証（IcePentagramToshiro、Ice Pentagram、画像未反映） |
 | 氷の拘束 | Attack | Common | 1→1 | 単体3ダメージ、氷結5→8、氷消費なし | C#・日英翻訳追加済・未検証（IceRestraintToshiro、Ice Restraint、画像未反映） |
 | 氷の奔流 | Attack | Common | 1→1 | 全体5→8ダメージ、全体氷結3、氷消費なし | C#・日英翻訳追加済・未検証（IceTorrentToshiro、Ice Torrent、画像未作成） |
+| 終わりだ | Attack | Uncommon | 1→1 | 単体5ダメージ、一時筋力減少5→7 | 部分実装・TODO（ItsOverToshiro、It's Over、報酬未登録） |
 | 咄嗟の一撃 | Attack | Common | 1→1 | 単体9ダメージ、1→2枚ドロー後に手札1枚を選んで捨てる、氷消費なし | C#・日英翻訳追加済・未検証（ReflexiveStrikeToshiro、Reflexive Strike、画像未作成） |
 | 霊圧の乱れ | Skill | Uncommon | 1→0 | 次ターン3EN獲得、次ターンのみ混乱 | 部分実装・TODO（SpiritualPressureDisturbanceToshiro、Spiritual Pressure Disturbance、抽選未登録） |
 | 騙し討ち | Attack | Uncommon | 2→2 | 人形の現在HP→最大HPに等しい単体ダメージ、氷・HP消費なし | 部分実装・TODO（DeceptionToshiro、Deception、抽選未登録） |

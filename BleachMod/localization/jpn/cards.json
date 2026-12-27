@@ -217,5 +217,7 @@
   "BLEACHMOD-TENSO_JURIN_TOSHIRO.title": "天相従臨",
   "BLEACHMOD-TENSO_JURIN_TOSHIRO.description": "毎ターン開始時、敵全体に氷結3を付与する。",
   "BLEACHMOD-ICE_TORRENT_TOSHIRO.title": "氷の奔流",
-  "BLEACHMOD-ICE_TORRENT_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。敵全体に氷結3を付与する。"
+  "BLEACHMOD-ICE_TORRENT_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。敵全体に氷結3を付与する。",
+  "BLEACHMOD-ITS_OVER_TOSHIRO.title": "終わりだ",
+  "BLEACHMOD-ITS_OVER_TOSHIRO.description": "{Damage:diff()}ダメージを与える。このターン、敵の筋力を{StrengthLoss:diff()}減少させる。"
 }

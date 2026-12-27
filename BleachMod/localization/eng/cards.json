@@ -217,5 +217,7 @@
   "BLEACHMOD-TENSO_JURIN_TOSHIRO.title": "Tenso Jurin",
   "BLEACHMOD-TENSO_JURIN_TOSHIRO.description": "At the start of your turn, apply 3 Chill to ALL enemies.",
   "BLEACHMOD-ICE_TORRENT_TOSHIRO.title": "Ice Torrent",
-  "BLEACHMOD-ICE_TORRENT_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies. Apply 3 Chill to ALL enemies."
+  "BLEACHMOD-ICE_TORRENT_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies. Apply 3 Chill to ALL enemies.",
+  "BLEACHMOD-ITS_OVER_TOSHIRO.title": "It's Over",
+  "BLEACHMOD-ITS_OVER_TOSHIRO.description": "Deal {Damage:diff()} damage. Enemy loses {StrengthLoss:diff()} Strength this turn."
 }
