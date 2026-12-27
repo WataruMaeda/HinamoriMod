@@ -132,4 +132,6 @@ Common、Attack、1EN、単体3ダメージ、氷結5→8、氷消費・卍解�
 - TODO: 現行 AfterDamageReceived のシグネチャ、DamageResult の実HP損失、肩代わり超過・死亡ヒットの通知、同一ヒットで双方が損失した場合の回数を確認。WrathPower の付与・筋力処理・重複・マルチ同期を実装後に具象化。画像・ビルド・実機未確認。
 
 ## 2026-12-27 咄嗟の一撃
-Common Attack、1EN、単体9→12ダメージ、1枚ドロー後に手札から1枚選択して捨てる。氷消費・自傷なし。既存攻撃APIと GameReference/API/CardSelectCmd.md、CardCmd.md の FromHandForDiscard・Discard を使用。手札に候補がない場合は選択を省略。ビルド・実機・リプレイ・同期・戦闘終了時の挙動は未検証。画像未作成。
+Common Attack、1EN、単体9ダメージ、1→2枚ドロー後に手札から1枚選択して捨てる。氷消費・自傷なし。既存攻撃APIと GameReference/API/CardSelectCmd.md、CardCmd.md の FromHandForDiscard・Discard を使用。手札に候補がない場合は選択を省略。ビルド・実機・リプレイ・同期・戦闘終了時の挙動は未検証。画像未作成。
+
+- 強化効果をダメージ+3からドロー+1に変更。既存の帰ってきた力と同じ Cards 動的変数を使用し、日英説明も更新。ビルド・実機未確認。

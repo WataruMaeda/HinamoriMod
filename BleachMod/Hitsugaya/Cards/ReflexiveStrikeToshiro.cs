@@ -13,12 +13,12 @@ namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
 /// 咄嗟の一撃。1EN、単体9ダメージ、1枚引いて手札から1枚選んで捨てる。
-/// 強化で12ダメージ。氷消費なし。
+/// 強化で2枚ドロー。氷消費なし。
 /// </summary>
 public class ReflexiveStrikeToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(9m, ValueProp.Move)];
+        [new DamageVar(9m, ValueProp.Move), new DynamicVar("Cards", 1)];
 
     public ReflexiveStrikeToshiro() : base(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy) { }
 
@@ -30,7 +30,7 @@ public class ReflexiveStrikeToshiro : HitsugayaModCard
             .Targeting(cardPlay.Target)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
-        await CardPileCmd.Draw(choiceContext, 1m, Owner);
+        await CardPileCmd.Draw(choiceContext, DynamicVars["Cards"].BaseValue, Owner);
         if (!PileType.Hand.GetPile(Owner).Cards.Any(card => !ReferenceEquals(card, this)))
             return;
 
@@ -40,5 +40,5 @@ public class ReflexiveStrikeToshiro : HitsugayaModCard
         await CardCmd.Discard(choiceContext, selected);
     }
 
-    protected override void OnUpgrade() => DynamicVars.Damage.UpgradeValueBy(3m);
+    protected override void OnUpgrade() => DynamicVars["Cards"].UpgradeValueBy(1m);
 }
