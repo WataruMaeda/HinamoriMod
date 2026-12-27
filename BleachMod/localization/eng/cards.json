@@ -213,5 +213,7 @@
   "BLEACHMOD-AGED_TOSHIRO.title": "A Little Older",
   "BLEACHMOD-AGED_TOSHIRO.description": "Apply {Chill:diff()} [gold]Chill[/gold] to ALL enemies.",
   "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.title": "Shikai Hyoketsu",
-  "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.description": "Deal {Damage:diff()} damage and apply {Chill:diff()} [gold]Chill[/gold] to ALL enemies."
+  "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.description": "Deal {Damage:diff()} damage and apply {Chill:diff()} [gold]Chill[/gold] to ALL enemies.",
+  "BLEACHMOD-TENSO_JURIN_TOSHIRO.title": "Tenso Jurin",
+  "BLEACHMOD-TENSO_JURIN_TOSHIRO.description": "At the start of your turn, apply 3 Chill to ALL enemies."
 }

@@ -213,5 +213,7 @@
   "BLEACHMOD-AGED_TOSHIRO.title": "少し老ける",
   "BLEACHMOD-AGED_TOSHIRO.description": "敵全体に[gold]氷結[/gold]を{Chill:diff()}付与する。",
   "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.title": "四界氷結",
-  "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与え、[gold]氷結[/gold]を{Chill:diff()}付与する。"
+  "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与え、[gold]氷結[/gold]を{Chill:diff()}付与する。",
+  "BLEACHMOD-TENSO_JURIN_TOSHIRO.title": "天相従臨",
+  "BLEACHMOD-TENSO_JURIN_TOSHIRO.description": "毎ターン開始時、敵全体に氷結3を付与する。"
 }

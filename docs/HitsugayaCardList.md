@@ -37,6 +37,7 @@
 | 騙し討ち | Attack | Uncommon | 2→2 | 人形の現在HP→最大HPに等しい単体ダメージ、氷・HP消費なし | 部分実装・TODO（DeceptionToshiro、Deception、抽選未登録） |
 | 帰ってきた力 | Skill | Uncommon | 2→1 | 氷を上限まで生成、1→2枚ドロー | 通常処理・卍解連携追加済・未検証 |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。強化時は生成専用カードも強化 | C#・日英翻訳追加済・未検証（DaigurenHyorinmaruToshiro） |
+| 天相従臨 | Power | Rare | 2→1 | 毎ターン開始時、敵全体に氷結3、重複可 | C#・日英翻訳追加済・未検証（TensoJurinToshiro、Tenso Jurin、画像Drive保存済） |
 
 ## 卍解専用カード（6枚、暫定確定）
 通常報酬には出ない特殊カード（CardRarity.Token）。全てエセリアル・廃棄。卍解発動の次のターンから、卍解中毎ターン開始時にランダム1枚を手札に追加し、ENを支払って使用する。大紅蓮氷輪丸が強化済みなら生成カードも強化済み。

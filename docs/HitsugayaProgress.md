@@ -139,3 +139,6 @@ Common Attack、1EN、単体9ダメージ、1→2枚ドロー後に手札から1
 ## 2026-12-27 霊圧の乱れ
 - Uncommon Skill、1→0EN、次ターン3EN獲得、次ターンのみ混乱。カード骨格・強化・日英翻訳追加。抽象クラスのため報酬未登録。
 - 本体 powers.json で混乱（CONFUSED_POWER、ドロー時0〜3EN）と次ターンエナジー（ENERGY_NEXT_TURN_POWER）の説明を確認。個別Powerの解析資料は取得できず、現行型・付与順・解除・既存混乱との共存・コスト持続・複数使用・同期をTODO。効果処理未実装、ビルド・実機未確認。
+
+## 2026-12-27 天相従臨
+Rare Power、2→1EN、毎ターン開始時敵全体に氷結3。重複時加算、卍解条件・氷消費なし。既存 BankaiPower の BeforeSideTurnStart と氷天百華葬の氷結付与を利用し、ChillPower の AfterSideTurnStart 抽選前に付与する設計。カード・パワー・日英翻訳追加。画像Drive保存済、GitHub画像未反映。ビルド・実機・重複・同期・抽選順未検証。

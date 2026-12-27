@@ -103,5 +103,8 @@
   "BLEACHMOD-COMPLETED_BANKAI_POWER.smartDescription": "{Amount} turns remaining. Ice costs are free and generated Ice is released immediately. At the end of your turn, automatically play the next special card.",
   "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.title": "Power of Completed Bankai",
   "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.description": "Deal 1.5 times Attack damage and gain 1.5 times Block until Completed Bankai ends.",
-  "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.smartDescription": "Deal 1.5 times Attack damage and gain 1.5 times Block until Completed Bankai ends."
+  "BLEACHMOD-COMPLETED_BANKAI_BOOST_POWER.smartDescription": "Deal 1.5 times Attack damage and gain 1.5 times Block until Completed Bankai ends.",
+  "BLEACHMOD-TENSO_JURIN_POWER.title": "Tenso Jurin",
+  "BLEACHMOD-TENSO_JURIN_POWER.description": "At the start of your turn, apply {Amount} Chill to ALL enemies.",
+  "BLEACHMOD-TENSO_JURIN_POWER.smartDescription": "At the start of your turn, apply {Amount} Chill to ALL enemies."
 }
