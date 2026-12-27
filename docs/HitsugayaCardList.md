@@ -41,7 +41,7 @@
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。強化時は生成専用カードも強化 | C#・日英翻訳追加済・未検証（DaigurenHyorinmaruToshiro） |
 | 天相従臨 | Power | Rare | 2→1 | 毎ターン開始時、敵全体に氷結3、重複可 | C#・日英翻訳追加済・未検証（TensoJurinToshiro、Tenso Jurin、画像Drive保存済） |
 | 戦闘態勢 | Power | Uncommon | 1→1 | 氷スロット2→3増加、戦闘中重複可 | C#・日英翻訳追加済・未検証（BattleStanceToshiro、Battle Stance） |
-| 一触即発 | Power | Rare | 2→1 | 毎ターン初回の氷消費で1EN、重複加算 | C#・日英翻訳追加済・未検証（FlashpointToshiro、Flashpoint） |
+| 一触即発 | Power | Rare | 1→1（強化で天賦） | 毎ターン初回の氷消費で1EN、重複加算 | C#・日英翻訳追加済・未検証（FlashpointToshiro、Flashpoint） |
 
 ## 卍解専用カード（6枚、暫定確定）
 通常報酬には出ない特殊カード（CardRarity.Token）。全てエセリアル・廃棄。卍解発動の次のターンから、卍解中毎ターン開始時にランダム1枚を手札に追加し、ENを支払って使用する。大紅蓮氷輪丸が強化済みなら生成カードも強化済み。

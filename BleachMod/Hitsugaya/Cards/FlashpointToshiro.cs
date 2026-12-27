@@ -8,13 +8,13 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>一触即発。2EN、毎ターン初回の氷消費で1EN獲得。強化で1EN。</summary>
+/// <summary>一触即発。1EN、毎ターン初回の氷消費で1EN獲得。強化で天賦。</summary>
 public class FlashpointToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new PowerVar<FlashpointPower>(1m)];
 
-    public FlashpointToshiro() : base(2, CardType.Power, CardRarity.Rare, TargetType.Self) { }
+    public FlashpointToshiro() : base(1, CardType.Power, CardRarity.Rare, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
@@ -22,5 +22,5 @@ public class FlashpointToshiro : HitsugayaModCard
             DynamicVars["FlashpointPower"].BaseValue, Owner.Creature, this);
     }
 
-    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
+    protected override void OnUpgrade() => AddKeyword(CardKeyword.Innate);
 }

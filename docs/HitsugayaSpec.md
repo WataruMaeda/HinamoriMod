@@ -87,4 +87,4 @@
 Uncommon Power、1EN、氷スロット2→3増加。IceCapacityPower の戦闘中スタックを IceCmd.Capacity に加算。現在の氷は変化しない。卍解・完成中も使用可。TODO: 頭上スロットの即時更新・多数枠の表示、重複、戦闘終了リセット、卍解開始時の満杯処理・発動中の保持数不変、他キャラ生成・リプレイ・マルチ同期・ビルド・実機確認。画像未作成。
 
 ## 一触即発（2026-12-27）
-Rare Power、2→1EN、毎ターン初回の実氷コスト消費で1EN、重複時はスタック数分。IceCmd.Spend 成功後に FlashpointPower を通知。超過解放・卍解自動減少・無料化は対象外。既存 BeforeSideTurnStart と GameReference/API/PlayerCmd.md の GainEnergy を利用。TODO: 同一ターンの追加付与・再付与、敵ターン自動使用、消費通知順、リプレイ・マルチ同期、現行DLL・ビルド・実機確認。画像・専用パワーアイコン未作成。
+Rare Power、1EN（強化で天賦）、毎ターン初回の実氷コスト消費で1EN、重複時はスタック数分。IceCmd.Spend 成功後に FlashpointPower を通知。超過解放・卍解自動減少・無料化は対象外。既存 BeforeSideTurnStart と GameReference/API/PlayerCmd.md の GainEnergy を利用。TODO: 同一ターンの追加付与・再付与、敵ターン自動使用、消費通知順、リプレイ・マルチ同期、現行DLL・ビルド・実機確認。画像・専用パワーアイコン未作成。
