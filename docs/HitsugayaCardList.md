@@ -35,7 +35,7 @@
 | 氷の奔流 | Attack | Common | 1→1 | 全体5→8ダメージ、全体氷結3、氷消費なし | C#・日英翻訳追加済・未検証（IceTorrentToshiro、Ice Torrent、画像未作成） |
 | 終わりだ | Attack | Uncommon | 1→1 | 単体5ダメージ、一時筋力減少5→7 | 実装済み・実機未確認（ItsOverToshiro、It's Over） |
 | 咄嗟の一撃 | Attack | Common | 1→1 | 単体9ダメージ、1→2枚ドロー後に手札1枚を選んで捨てる、氷消費なし | C#・日英翻訳追加済・未検証（ReflexiveStrikeToshiro、Reflexive Strike、画像未作成） |
-| 霊圧の乱れ | Skill | Uncommon | 1→0 | 次ターン3EN獲得、次ターンのみ混乱 | 実装済み・実機未確認（SpiritualPressureDisturbanceToshiro、Spiritual Pressure Disturbance） |
+| 霊圧の乱れ | Skill | Uncommon | 1→0 | 次ターン3EN獲得、次ターンのみ混乱（変更ENもそのターン限り） | 実装済み・実機未確認（SpiritualPressureDisturbanceToshiro、Spiritual Pressure Disturbance） |
 | 騙し討ち | Attack | Uncommon | 2→2 | 人形の現在HP→最大HPに等しい単体ダメージ、氷・HP消費なし | 実装済み・実機未確認（DeceptionToshiro、Deception） |
 | 帰ってきた力 | Skill | Uncommon | 2→1 | 氷を上限まで生成、1→2枚ドロー | 通常処理・卍解連携追加済・未検証 |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。強化時は生成専用カードも強化 | C#・日英翻訳追加済・未検証（DaigurenHyorinmaruToshiro） |

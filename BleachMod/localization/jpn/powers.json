@@ -120,6 +120,6 @@
   "BLEACHMOD-DOUBLE_PRECAUTION_POWER.description": "毎ターン、最初に氷の人形が破壊された時、氷の人形を再召喚する。",
   "BLEACHMOD-DOUBLE_PRECAUTION_POWER.smartDescription": "毎ターン、最初に氷の人形が破壊された時、氷の人形を再召喚する。",
   "BLEACHMOD-DISTURBANCE_POWER.title": "霊圧の乱れ",
-  "BLEACHMOD-DISTURBANCE_POWER.description": "次のターン、混乱する。",
-  "BLEACHMOD-DISTURBANCE_POWER.smartDescription": "次のターン、混乱する。"
+  "BLEACHMOD-DISTURBANCE_POWER.description": "次のターンのみ混乱する。",
+  "BLEACHMOD-DISTURBANCE_POWER.smartDescription": "次のターンのみ混乱する。"
 }

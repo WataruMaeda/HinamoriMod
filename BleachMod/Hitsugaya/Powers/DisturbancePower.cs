@@ -13,7 +13,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace BleachMod.Hitsugaya.Powers;
 
-/// <summary>霊圧の乱れ。次の自ターンのドロー前に混乱し、終了時に自身が付与した個体だけを解除する。</summary>
+/// <summary>霊圧の乱れ。次の自ターンのドロー前に混乱し、終了時に自身が付与した個体だけを解除する。混乱によるEN補正もそのターン限り。</summary>
 public class DisturbancePower : CustomPowerModel
 {
     public override string CustomPackedIconPath => "power.png".PowerImagePath();
@@ -26,6 +26,9 @@ public class DisturbancePower : CustomPowerModel
     private ConfusedPower? _applied;
 
     public void Schedule() => _pending = true;
+
+    // 本来の混乱（敵・レリック等）は対象にせず、この効果で付与した個体だけを識別する。
+    internal bool IsTemporaryConfusion(ConfusedPower power) => ReferenceEquals(_applied, power);
 
     public override async Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, ICombatState combatState)
     {
