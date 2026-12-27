@@ -45,6 +45,7 @@
 | 助けに行く | Skill | Uncommon | 1→1 | 山札から1枚選び手札へ、強化で捨て札からも1枚、手札1枚選択廃棄 | C#・日英翻訳追加済・未検証（GoingToHelpToshiro、Going to Help） |
 | 氷の修復 | Skill | Common | 1→1 | 生存中の人形HP8→12回復、最大HP増加・復活なし | C#・日英翻訳追加済・未検証（IceRepairToshiro） |
 | 二重の備え | Power | Uncommon | 1→1 | 使用時に人形5（強化後も固定）、毎ターン初回の人形破壊時に人形5→8 | 部分実装・TODO、報酬未登録（DoublePrecautionToshiro） |
+| 無力感 | Skill | Uncommon | 1→0 | 手札1枚選択廃棄、氷スロット1増加、自身は廃棄なし | C#・日英翻訳追加済・未検証（HelplessnessToshiro） |
 
 ## 卍解専用カード（6枚、暫定確定）
 通常報酬には出ない特殊カード（CardRarity.Token）。全てエセリアル・廃棄。卍解発動の次のターンから、卍解中毎ターン開始時にランダム1枚を手札に追加し、ENを支払って使用する。大紅蓮氷輪丸が強化済みなら生成カードも強化済み。
