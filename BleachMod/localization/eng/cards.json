@@ -215,5 +215,7 @@
   "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.title": "Shikai Hyoketsu",
   "BLEACHMOD-SHIKAI_HYOKETSU_TOSHIRO.description": "Deal {Damage:diff()} damage and apply {Chill:diff()} [gold]Chill[/gold] to ALL enemies.",
   "BLEACHMOD-TENSO_JURIN_TOSHIRO.title": "Tenso Jurin",
-  "BLEACHMOD-TENSO_JURIN_TOSHIRO.description": "At the start of your turn, apply 3 Chill to ALL enemies."
+  "BLEACHMOD-TENSO_JURIN_TOSHIRO.description": "At the start of your turn, apply 3 Chill to ALL enemies.",
+  "BLEACHMOD-ICE_TORRENT_TOSHIRO.title": "Ice Torrent",
+  "BLEACHMOD-ICE_TORRENT_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies. Apply 3 Chill to ALL enemies."
 }
