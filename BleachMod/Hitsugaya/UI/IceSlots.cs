@@ -1,12 +1,14 @@
 using BleachMod.Hitsugaya.Character;
 using BleachMod.Hitsugaya.Commands;
 using Godot;
+using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.Orbs;
+using MegaCrit.Sts2.Core.Nodes.Rooms;
 
 namespace BleachMod.Hitsugaya.UI;
 
-/// <summary>頭上の氷スロット。保持数と容量を所有者から読み、通常オーブの表示領域を避ける。</summary>
+/// <summary>戦闘中専用の頭上の氷スロット。保持数と容量を所有者から読み、通常オーブの表示領域を避ける。</summary>
 public partial class IceSlots : Node2D
 {
     private int _count = -1;
@@ -15,19 +17,28 @@ public partial class IceSlots : Node2D
     private static readonly Color Rim = new("102942");
     private static readonly Color Edge = new("aff6ff");
 
+    // エンディング等でも NCreature は生成されるため、最初は必ず非表示。
+    public override void _Ready() => Hide();
+
     public override void _Process(double delta)
     {
+        // 戦闘データが残っていても、終了処理中や会話用ノードには表示しない。
+        // 非表示判定は更新間隔の制限より先に行い、戦闘終了直後から隠す。
+        if (CombatManager.Instance is not { IsInProgress: true, IsOverOrEnding: false } ||
+            GetParent() is not NCreature node || node.Entity?.Player is not { } player ||
+            player.PlayerCombatState == null || !node.Entity.IsAlive ||
+            NCombatRoom.Instance is not { } room || !GodotObject.IsInstanceValid(room) ||
+            !room.IsInsideTree() || !room.CreatureNodes.Contains(node))
+        {
+            Hide();
+            _wait = 0;
+            return;
+        }
+
         _wait -= delta;
         if (_wait > 0)
             return;
         _wait = 0.05;
-
-        if (GetParent() is not NCreature node || node.Entity.Player is not { } player ||
-            player.PlayerCombatState == null || !node.Entity.IsAlive)
-        {
-            Hide();
-            return;
-        }
 
         int count = IceCmd.Count(player);
         Visible = player.Character is HitsugayaMod || count > 0 || IceCmd.IsBankai(player);
