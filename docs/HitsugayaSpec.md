@@ -88,3 +88,6 @@ Uncommon Power、1EN、氷スロット2→3増加。IceCapacityPower の戦闘�
 
 ## 一触即発（2026-12-27）
 Rare Power、1EN（強化で天賦）、毎ターン初回の実氷コスト消費で1EN、重複時はスタック数分。IceCmd.Spend 成功後に FlashpointPower を通知。超過解放・卍解自動減少・無料化は対象外。既存 BeforeSideTurnStart と GameReference/API/PlayerCmd.md の GainEnergy を利用。TODO: 同一ターンの追加付与・再付与、敵ターン自動使用、消費通知順、リプレイ・マルチ同期、現行DLL・ビルド・実機確認。画像・専用パワーアイコン未作成。
+
+## 助けに行く（2026-12-27）
+Uncommon Skill、1EN、山札から1枚選び手札に加え、強化時は捨て札からも1枚選ぶ。その後手札1枚を選択廃棄。雛森 ResoluteActionMomo の現行処理・説明に準拠し、日番谷専用クラスで実装。雛森専用Prayer演出は移植せず、日番谷の演出はTODO。空パイル、手札満杯時の捨て札回収、選択同期、リプレイ・自動使用、ビルド・実機確認は未実施。画像未作成。

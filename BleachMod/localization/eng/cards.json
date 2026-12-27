@@ -223,5 +223,8 @@
   "BLEACHMOD-BATTLE_STANCE_TOSHIRO.title": "Battle Stance",
   "BLEACHMOD-BATTLE_STANCE_TOSHIRO.description": "Gain {IceCapacityPower:diff()} Ice Slots.",
   "BLEACHMOD-FLASHPOINT_TOSHIRO.title": "Flashpoint",
-  "BLEACHMOD-FLASHPOINT_TOSHIRO.description": "The first time you spend Ice each turn, gain 1 Energy."
+  "BLEACHMOD-FLASHPOINT_TOSHIRO.description": "The first time you spend Ice each turn, gain 1 Energy.",
+  "BLEACHMOD-GOING_TO_HELP_TOSHIRO.title": "Going to Help",
+  "BLEACHMOD-GOING_TO_HELP_TOSHIRO.selectionScreenPrompt": "Choose a card to add to your hand.",
+  "BLEACHMOD-GOING_TO_HELP_TOSHIRO.description": "Choose 1 card from your Draw Pile{IfUpgraded:show: and 1 from your Discard Pile|} and add them to your hand.\nChoose 1 card in your hand to [gold]Exhaust[/gold]."
 }

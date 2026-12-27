@@ -223,5 +223,8 @@
   "BLEACHMOD-BATTLE_STANCE_TOSHIRO.title": "戦闘態勢",
   "BLEACHMOD-BATTLE_STANCE_TOSHIRO.description": "氷スロットを{IceCapacityPower:diff()}個得る。",
   "BLEACHMOD-FLASHPOINT_TOSHIRO.title": "一触即発",
-  "BLEACHMOD-FLASHPOINT_TOSHIRO.description": "毎ターン、初めて氷を消費した時、1エナジーを得る。"
+  "BLEACHMOD-FLASHPOINT_TOSHIRO.description": "毎ターン、初めて氷を消費した時、1エナジーを得る。",
+  "BLEACHMOD-GOING_TO_HELP_TOSHIRO.title": "助けに行く",
+  "BLEACHMOD-GOING_TO_HELP_TOSHIRO.selectionScreenPrompt": "手札に加えるカードを1枚選択してください。",
+  "BLEACHMOD-GOING_TO_HELP_TOSHIRO.description": "山札{IfUpgraded:show:と捨て札|}からカードを1枚{IfUpgraded:show:ずつ|}選び、手札に加える。\n手札のカードを1枚選び、[gold]廃棄[/gold]する。"
 }
