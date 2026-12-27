@@ -32,4 +32,13 @@ public static class IceDollCmd
         await CreatureCmd.SetMaxHp(doll, amount);
         await CreatureCmd.Heal(doll, amount, reviving);
     }
+    /// <summary>生存中の人形のみ回復する。最大HP増加・復活は行わない。</summary>
+    public static async Task Heal(Player owner, decimal amount)
+    {
+        if (amount <= 0 || !owner.Creature.IsAlive || owner.PlayerCombatState is not { } state)
+            return;
+        var doll = state.GetPet<IceDoll>();
+        if (doll is { IsAlive: true })
+            await CreatureCmd.Heal(doll, amount, false);
+    }
 }
