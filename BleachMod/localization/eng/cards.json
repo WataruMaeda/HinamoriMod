@@ -230,5 +230,5 @@
   "BLEACHMOD-ICE_REPAIR_TOSHIRO.title": "Ice Repair",
   "BLEACHMOD-ICE_REPAIR_TOSHIRO.description": "Heal your Ice Doll for {Heal:diff()} HP.",
   "BLEACHMOD-DOUBLE_PRECAUTION_TOSHIRO.title": "Double Precaution",
-  "BLEACHMOD-DOUBLE_PRECAUTION_TOSHIRO.description": "The first time your Ice Doll is destroyed each turn, Ice Doll {IceDoll:diff()}."
+  "BLEACHMOD-DOUBLE_PRECAUTION_TOSHIRO.description": "Ice Doll {InitialIceDoll:diff()}.\nThe first time your Ice Doll is destroyed each turn, Ice Doll {IceDoll:diff()}."
 }

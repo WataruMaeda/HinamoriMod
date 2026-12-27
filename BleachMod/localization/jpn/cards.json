@@ -230,5 +230,5 @@
   "BLEACHMOD-ICE_REPAIR_TOSHIRO.title": "氷の修復",
   "BLEACHMOD-ICE_REPAIR_TOSHIRO.description": "氷の人形のHPを{Heal:diff()}回復する。",
   "BLEACHMOD-DOUBLE_PRECAUTION_TOSHIRO.title": "二重の備え",
-  "BLEACHMOD-DOUBLE_PRECAUTION_TOSHIRO.description": "毎ターン、初めて氷の人形が破壊された時、氷の人形{IceDoll:diff()}。"
+  "BLEACHMOD-DOUBLE_PRECAUTION_TOSHIRO.description": "氷の人形{InitialIceDoll:diff()}。\n毎ターン、初めて氷の人形が破壊された時、氷の人形{IceDoll:diff()}。"
 }
