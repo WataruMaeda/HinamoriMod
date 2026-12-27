@@ -32,6 +32,7 @@
 | 六衣氷結陣 | Attack | Uncommon | 2→2 | 単体10→14ダメージ、氷結10→15 | C#・日英翻訳追加済・未検証 |
 | 氷の五芒星 | Attack | Common | 2→2 | 単体12→15ダメージ、氷結6→7、氷消費なし | C#・日英翻訳追加済・未検証（IcePentagramToshiro、Ice Pentagram、画像未反映） |
 | 氷の拘束 | Attack | Common | 1→1 | 単体3ダメージ、氷結5→8、氷消費なし | C#・日英翻訳追加済・未検証（IceRestraintToshiro、Ice Restraint、画像未反映） |
+| 咄嗟の一撃 | Attack | Common | 1→1 | 単体9→12ダメージ、1枚ドロー後に手札1枚を選んで捨てる、氷消費なし | C#・日英翻訳追加済・未検証（ReflexiveStrikeToshiro、Reflexive Strike、画像未作成） |
 | 騙し討ち | Attack | Uncommon | 2→2 | 人形の現在HP→最大HPに等しい単体ダメージ、氷・HP消費なし | 部分実装・TODO（DeceptionToshiro、Deception、抽選未登録） |
 | 帰ってきた力 | Skill | Uncommon | 2→1 | 氷を上限まで生成、1→2枚ドロー | 通常処理・卍解連携追加済・未検証 |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 卍解する。強化時は生成専用カードも強化 | C#・日英翻訳追加済・未検証（DaigurenHyorinmaruToshiro） |

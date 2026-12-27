@@ -194,6 +194,8 @@
   "BLEACHMOD-ROKUI_HYOKETSUJIN_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷結[/gold]{Chill:diff()}を与える。",
   "BLEACHMOD-ICE_PENTAGRAM_TOSHIRO.title": "氷の五芒星",
   "BLEACHMOD-ICE_PENTAGRAM_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷結[/gold]{Chill:diff()}を与える。",
+  "BLEACHMOD-REFLEXIVE_STRIKE_TOSHIRO.title": "咄嗟の一撃",
+  "BLEACHMOD-REFLEXIVE_STRIKE_TOSHIRO.description": "{Damage:diff()}ダメージを与える。カードを1枚引く。カードを1枚捨てる。",
   "BLEACHMOD-ICE_RESTRAINT_TOSHIRO.title": "氷の拘束",
   "BLEACHMOD-ICE_RESTRAINT_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷結[/gold]{Chill:diff()}を与える。",
   "BLEACHMOD-DECEPTION_TOSHIRO.title": "騙し討ち",
