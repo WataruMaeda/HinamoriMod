@@ -48,6 +48,28 @@ public class HitsugayaMod : PlaceholderCharacterModel
     public override RelicPoolModel RelicPool => ModelDb.RelicPool<HitsugayaModRelicPool>();
     public override PotionPoolModel PotionPool => ModelDb.PotionPool<HitsugayaModPotionPool>();
 
+    /// <summary>戦闘画面の枠内に日番谷のアイコンを縦横比を保って表示する。</summary>
+    public override Control CustomIcon
+    {
+        get
+        {
+            var icon = new TextureRect
+            {
+                Texture = GD.Load<Texture2D>(CustomIconTexturePath),
+                ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
+                StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered,
+                MouseFilter = Control.MouseFilterEnum.Ignore
+            };
+            icon.SetAnchorsAndOffsetsPreset(Control.LayoutPreset.FullRect);
+            return icon;
+        }
+    }
+
+    public override string CustomIconTexturePath => "res://BleachMod/images/hitsugaya/character/hitsugaya_icon.png";
+    public override string CustomMapMarkerPath => CustomIconTexturePath;
+    public override string CustomCharacterSelectIconPath => "res://BleachMod/images/hitsugaya/character/hitsugaya_icon_256.png";
+    public override string CustomCharacterSelectLockedIconPath => "char_select_char_name_locked.png".CharacterUiPath();
+
     /// <summary>キャラクター選択画面の画像</summary>
     public override string CustomCharacterSelectBg => "res://BleachMod/scenes/hitsugaya_select_bg.tscn";
 
