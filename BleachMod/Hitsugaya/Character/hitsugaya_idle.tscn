@@ -1,4 +1,4 @@
-[gd_scene load_steps=43 format=3]
+[gd_scene load_steps=96 format=3]
 
 [ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_00.png" id="idle0"]
 [ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_01.png" id="idle1"]
@@ -40,7 +40,138 @@
 [ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/death_07.png" id="die7"]
 [ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/death_08.png" id="die8"]
 [ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/death_09.png" id="die9"]
-[ext_resource type="Script" path="res://BleachMod/Hitsugaya/Character/hitsugaya_combat_sprite.gd" id="combat_script"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_idle_00.png" id="bankai_idle_00"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_idle_01.png" id="bankai_idle_01"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_idle_02.png" id="bankai_idle_02"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_idle_03.png" id="bankai_idle_03"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_idle_04.png" id="bankai_idle_04"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_idle_05.png" id="bankai_idle_05"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_idle_06.png" id="bankai_idle_06"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_idle_07.png" id="bankai_idle_07"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_attack_00.png" id="bankai_attack_00"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_attack_01.png" id="bankai_attack_01"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_attack_02.png" id="bankai_attack_02"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_attack_03.png" id="bankai_attack_03"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_attack_04.png" id="bankai_attack_04"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_attack_05.png" id="bankai_attack_05"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_attack_06.png" id="bankai_attack_06"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_attack_07.png" id="bankai_attack_07"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_block_00.png" id="bankai_block_00"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_block_01.png" id="bankai_block_01"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_block_02.png" id="bankai_block_02"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_block_03.png" id="bankai_block_03"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_block_04.png" id="bankai_block_04"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_block_05.png" id="bankai_block_05"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_block_06.png" id="bankai_block_06"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_block_07.png" id="bankai_block_07"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_hurt_00.png" id="bankai_hurt_00"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_hurt_01.png" id="bankai_hurt_01"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_hurt_02.png" id="bankai_hurt_02"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_hurt_03.png" id="bankai_hurt_03"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_hurt_04.png" id="bankai_hurt_04"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_hurt_05.png" id="bankai_hurt_05"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_hurt_06.png" id="bankai_hurt_06"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_hurt_07.png" id="bankai_hurt_07"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_00.png" id="bankai_transform_00"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_01.png" id="bankai_transform_01"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_02.png" id="bankai_transform_02"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_03.png" id="bankai_transform_03"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_04.png" id="bankai_transform_04"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_05.png" id="bankai_transform_05"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_06.png" id="bankai_transform_06"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_07.png" id="bankai_transform_07"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_08.png" id="bankai_transform_08"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_09.png" id="bankai_transform_09"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_10.png" id="bankai_transform_10"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_transform_11.png" id="bankai_transform_11"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_destroy_00.png" id="bankai_destroy_00"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_destroy_01.png" id="bankai_destroy_01"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_destroy_02.png" id="bankai_destroy_02"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_destroy_03.png" id="bankai_destroy_03"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_destroy_04.png" id="bankai_destroy_04"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_destroy_05.png" id="bankai_destroy_05"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_destroy_06.png" id="bankai_destroy_06"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/bankai/bankai_destroy_07.png" id="bankai_destroy_07"]
+[ext_resource type="Script" path="res://BleachMod/Hitsugaya/Character/hitsugaya_bankai.gd" id="combat_script"]
+
+[sub_resource type="SpriteFrames" id="BankaiFrames"]
+animations = [{
+"frames": [{ "duration": 1.0, "texture": ExtResource("bankai_idle_00") },
+{ "duration": 1.0, "texture": ExtResource("bankai_idle_01") },
+{ "duration": 1.0, "texture": ExtResource("bankai_idle_02") },
+{ "duration": 1.0, "texture": ExtResource("bankai_idle_03") },
+{ "duration": 1.0, "texture": ExtResource("bankai_idle_04") },
+{ "duration": 1.0, "texture": ExtResource("bankai_idle_05") },
+{ "duration": 1.0, "texture": ExtResource("bankai_idle_06") },
+{ "duration": 1.0, "texture": ExtResource("bankai_idle_07") }],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("bankai_attack_00") },
+{ "duration": 1.0, "texture": ExtResource("bankai_attack_01") },
+{ "duration": 1.0, "texture": ExtResource("bankai_attack_02") },
+{ "duration": 1.0, "texture": ExtResource("bankai_attack_03") },
+{ "duration": 1.0, "texture": ExtResource("bankai_attack_04") },
+{ "duration": 1.0, "texture": ExtResource("bankai_attack_05") },
+{ "duration": 1.0, "texture": ExtResource("bankai_attack_06") },
+{ "duration": 1.0, "texture": ExtResource("bankai_attack_07") }],
+"loop": false,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("bankai_block_00") },
+{ "duration": 1.0, "texture": ExtResource("bankai_block_01") },
+{ "duration": 1.0, "texture": ExtResource("bankai_block_02") },
+{ "duration": 1.0, "texture": ExtResource("bankai_block_03") },
+{ "duration": 1.0, "texture": ExtResource("bankai_block_04") },
+{ "duration": 1.0, "texture": ExtResource("bankai_block_05") },
+{ "duration": 1.0, "texture": ExtResource("bankai_block_06") },
+{ "duration": 1.0, "texture": ExtResource("bankai_block_07") }],
+"loop": false,
+"name": &"block",
+"speed": 12.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("bankai_hurt_00") },
+{ "duration": 1.0, "texture": ExtResource("bankai_hurt_01") },
+{ "duration": 1.0, "texture": ExtResource("bankai_hurt_02") },
+{ "duration": 1.0, "texture": ExtResource("bankai_hurt_03") },
+{ "duration": 1.0, "texture": ExtResource("bankai_hurt_04") },
+{ "duration": 1.0, "texture": ExtResource("bankai_hurt_05") },
+{ "duration": 1.0, "texture": ExtResource("bankai_hurt_06") },
+{ "duration": 1.0, "texture": ExtResource("bankai_hurt_07") }],
+"loop": false,
+"name": &"hurt",
+"speed": 12.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("bankai_transform_00") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_01") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_02") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_03") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_04") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_05") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_06") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_07") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_08") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_09") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_10") },
+{ "duration": 1.0, "texture": ExtResource("bankai_transform_11") }],
+"loop": false,
+"name": &"transform",
+"speed": 12.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("bankai_destroy_00") },
+{ "duration": 1.0, "texture": ExtResource("bankai_destroy_01") },
+{ "duration": 1.0, "texture": ExtResource("bankai_destroy_02") },
+{ "duration": 1.0, "texture": ExtResource("bankai_destroy_03") },
+{ "duration": 1.0, "texture": ExtResource("bankai_destroy_04") },
+{ "duration": 1.0, "texture": ExtResource("bankai_destroy_05") },
+{ "duration": 1.0, "texture": ExtResource("bankai_destroy_06") },
+{ "duration": 1.0, "texture": ExtResource("bankai_destroy_07") }],
+"loop": false,
+"name": &"destroy",
+"speed": 12.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_idle"]
 animations = [{
@@ -117,3 +248,10 @@ sprite_frames = SubResource("SpriteFrames_idle")
 animation = &"idle"
 autoplay = "idle"
 script = ExtResource("combat_script")
+
+[node name="BankaiSprite" type="AnimatedSprite2D" parent="Visuals"]
+visible = false
+position = Vector2(0, -212.25)
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("BankaiFrames")
+animation = &"idle"
