@@ -8,13 +8,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>抑えられない怒り。1EN（強化0）、ブロック不可の自傷2、氷2生成、2EN獲得、2枚ドロー。廃棄なし。</summary>
+/// <summary>抑えられない怒り。0EN、ブロック不可の自傷3（強化2）、氷2生成、2EN獲得、2枚ドロー。廃棄なし。</summary>
 public class UncontrollableAngerToshiro : HitsugayaModCard
 {
-    public UncontrollableAngerToshiro() : base(1, CardType.Skill, CardRarity.Rare, TargetType.Self) { }
+    public UncontrollableAngerToshiro() : base(0, CardType.Skill, CardRarity.Rare, TargetType.Self) { }
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DynamicVar("SelfDamage", 2), new DynamicVar("Ice", 2),
+        [new DynamicVar("SelfDamage", 3), new DynamicVar("Ice", 2),
          new DynamicVar("Energy", 2), new DynamicVar("Cards", 2)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -27,5 +27,5 @@ public class UncontrollableAngerToshiro : HitsugayaModCard
         await CardPileCmd.Draw(choiceContext, DynamicVars["Cards"].BaseValue, Owner);
     }
 
-    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
+    protected override void OnUpgrade() => DynamicVars["SelfDamage"].UpgradeValueBy(-1m);
 }

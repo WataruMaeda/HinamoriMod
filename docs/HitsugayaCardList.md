@@ -50,7 +50,7 @@
 
 | 足止め | Attack | Common | 1→1 | 単体8→11ダメージ、対象が攻撃予定なら氷2生成 | 部分実装・報酬未登録（HoldBackToshiro、Hold Back、攻撃予定判定TODO） |
 | 救援 | Skill | Uncommon | 1→1 | 氷1生成、2→3枚ドロー | C#・日英翻訳追加済・未検証（ReinforcementsToshiro、Reinforcements、画像未作成） |
-| 抑えられない怒り | Skill | Rare | 1→0 | 自身にブロック不可2ダメージ、氷2生成、2EN獲得、2枚ドロー、廃棄なし | C#・日英翻訳追加済・未検証（UncontrollableAngerToshiro、Uncontrollable Anger） |
+| 抑えられない怒り | Skill | Rare | 0→0 | 自身にブロック不可3→2ダメージ、氷2生成、2EN獲得、2枚ドロー、廃棄なし | C#・日英翻訳追加済・未検証（UncontrollableAngerToshiro、Uncontrollable Anger） |
 
 ## 卍解専用カード（6枚、暫定確定）
 通常報酬には出ない特殊カード（CardRarity.Token）。全てエセリアル・廃棄。卍解発動の次のターンから、卍解中毎ターン開始時にランダム1枚を手札に追加し、ENを支払って使用する。大紅蓮氷輪丸が強化済みなら生成カードも強化済み。
