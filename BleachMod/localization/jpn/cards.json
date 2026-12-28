@@ -241,4 +241,7 @@
 ,
   "BLEACHMOD-REINFORCEMENTS_TOSHIRO.title": "救援",
   "BLEACHMOD-REINFORCEMENTS_TOSHIRO.description": "[gold]氷[/gold]{Ice:diff()}を生成する。\nカードを{Cards:diff()}枚引く。"
+,
+  "BLEACHMOD-UNCONTROLLABLE_ANGER_TOSHIRO.title": "抑えられない怒り",
+  "BLEACHMOD-UNCONTROLLABLE_ANGER_TOSHIRO.description": "自身にブロック不可の{SelfDamage:diff()}ダメージを与える。\n[gold]氷[/gold]{Ice:diff()}を生成する。\n{Energy:diff()}エナジーを獲得する。\nカードを{Cards:diff()}枚引く。"
 }

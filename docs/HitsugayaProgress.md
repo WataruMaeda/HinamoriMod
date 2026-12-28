@@ -193,3 +193,6 @@ Common Attack、1EN、単体8→11ダメージ、対象が攻撃予定なら氷2
 
 ## 2026-12-28 救援
 - アンコモンのスキル、1EN、氷1生成後に2枚ドロー（強化3枚）。廃棄・エセリアルなし。既存 IceCmd.Generate と CardPileCmd.Draw を使用し、通常時の超過解放・卍解時の即時解放を維持。C#・日英翻訳追加。画像・ビルド・実機・マルチ未確認。
+
+## 2026-12-28 抑えられない怒り
+- Rare Skill、1→0EN、自傷2（Unblockable・Unpowered・Move）、氷2、2EN、2ドロー、廃棄なし。CreatureCmd.Damage は Sts2BaseData feature/InputGPT の API/CreatureCmd.md と Mechanics/StunAndDamageHooks.md を参照。死亡・戦闘終了後は後続効果を停止。冬の花火・逆鱗・人形肩代わり・リプレイ・マルチ・ビルド・実機未検証。

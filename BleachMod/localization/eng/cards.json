@@ -241,4 +241,7 @@
 ,
   "BLEACHMOD-REINFORCEMENTS_TOSHIRO.title": "Reinforcements",
   "BLEACHMOD-REINFORCEMENTS_TOSHIRO.description": "Generate {Ice:diff()} [gold]Ice[/gold].\nDraw {Cards:diff()} cards."
+,
+  "BLEACHMOD-UNCONTROLLABLE_ANGER_TOSHIRO.title": "Uncontrollable Anger",
+  "BLEACHMOD-UNCONTROLLABLE_ANGER_TOSHIRO.description": "Deal {SelfDamage:diff()} unblockable damage to yourself.\nGenerate {Ice:diff()} [gold]Ice[/gold].\nGain {Energy:diff()} Energy.\nDraw {Cards:diff()} cards."
 }
