@@ -235,4 +235,7 @@
   "BLEACHMOD-HELPLESSNESS_TOSHIRO.description": "Choose 1 card in your hand to [gold]Exhaust[/gold]. Gain {IceCapacityPower:diff()} Ice Slot.",
   "BLEACHMOD-SCATTERING_ICE_TOSHIRO.title": "Scattering Ice",
   "BLEACHMOD-SCATTERING_ICE_TOSHIRO.description": "Consume all Ice. Ice Doll {IceDoll:diff()} for each Ice consumed."
+,
+  "BLEACHMOD-HOLD_BACK_TOSHIRO.title": "Hold Back",
+  "BLEACHMOD-HOLD_BACK_TOSHIRO.description": "Deal {Damage:diff()} damage.\nIf the enemy intends to attack, generate {Ice:diff()} [gold]Ice[/gold]."
 }
