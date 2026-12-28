@@ -17,7 +17,7 @@ namespace BleachMod.Hitsugaya.Patches;
 internal static class HitsugayaIncomingDamagePatch
 {
     // AttackIntent も実ヒットと同じ CardPreviewMode.None を使う。
-    // 冬の花火の所有者だけ呼び出し元を調べ、予告からの計算に限って軽減を外す。
+    // 敵の攻撃予告では仲裁・冬の花火のどちらも適用しない。
     private static bool IsAttackIntentCalculation()
     {
         var trace = new StackTrace(false);
@@ -47,8 +47,11 @@ internal static class HitsugayaIncomingDamagePatch
         if (mediation == null && winter == null)
             return;
 
+        if (IsAttackIntentCalculation())
+            return;
+
         // 冬の花火は毒・火傷・自傷などの防御不能ダメージも対象。仲裁は攻撃だけに適用する。
-        int stacks = winter != null && !IsAttackIntentCalculation() ? winter.Amount : 0;
+        int stacks = winter?.Amount ?? 0;
         __result = IncomingDamage.Reduce(__result, mediation?.Available == true && props.IsPoweredAttack(),
             stacks, out bool mediated);
         if (mediated)
