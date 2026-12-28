@@ -4,7 +4,7 @@ using MegaCrit.Sts2.Core.Nodes.Combat;
 
 namespace BleachMod.Hitsugaya.Pets;
 
-/// <summary>氷の人形のHP減少時に被弾を再生し、死亡中は非表示、復活時は待機に戻す。</summary>
+/// <summary>氷の人形の被弾と破壊を再生し、破壊後は非表示、復活時は待機に戻す。</summary>
 internal static class IceDollVisuals
 {
     internal const string ScenePath = "res://BleachMod/Hitsugaya/Pets/ice_doll.tscn";
@@ -36,6 +36,19 @@ internal static class IceDollVisuals
                 sprite.Play("idle");
         }
 
+        void OnDied(Creature _)
+        {
+            sprite.Stop();
+            sprite.Play("die");
+        }
+
+        void OnAnimationFinished()
+        {
+            // 破壊中に再召喚された個体は隠さない。
+            if (sprite.Animation == "die" && doll.IsDead)
+                body.Hide();
+        }
+
         void OnHpChanged(int previous, int current)
         {
             if (current <= 0 || current >= previous)
@@ -48,12 +61,14 @@ internal static class IceDollVisuals
 
         UpdateBody(doll);
         doll.CurrentHpChanged += OnHpChanged;
-        doll.Died += UpdateBody;
+        sprite.AnimationFinished += OnAnimationFinished;
+        doll.Died += OnDied;
         doll.Revived += UpdateBody;
         visuals.TreeExiting += () =>
         {
             doll.CurrentHpChanged -= OnHpChanged;
-            doll.Died -= UpdateBody;
+            sprite.AnimationFinished -= OnAnimationFinished;
+            doll.Died -= OnDied;
             doll.Revived -= UpdateBody;
         };
         return visuals;
