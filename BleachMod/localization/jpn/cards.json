@@ -238,4 +238,7 @@
 ,
   "BLEACHMOD-HOLD_BACK_TOSHIRO.title": "足止め",
   "BLEACHMOD-HOLD_BACK_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n敵が攻撃予定なら、[gold]氷[/gold]{Ice:diff()}を生成する。"
+,
+  "BLEACHMOD-REINFORCEMENTS_TOSHIRO.title": "救援",
+  "BLEACHMOD-REINFORCEMENTS_TOSHIRO.description": "[gold]氷[/gold]{Ice:diff()}を生成する。\nカードを{Cards:diff()}枚引く。"
 }

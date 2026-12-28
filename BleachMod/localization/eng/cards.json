@@ -238,4 +238,7 @@
 ,
   "BLEACHMOD-HOLD_BACK_TOSHIRO.title": "Hold Back",
   "BLEACHMOD-HOLD_BACK_TOSHIRO.description": "Deal {Damage:diff()} damage.\nIf the enemy intends to attack, generate {Ice:diff()} [gold]Ice[/gold]."
+,
+  "BLEACHMOD-REINFORCEMENTS_TOSHIRO.title": "Reinforcements",
+  "BLEACHMOD-REINFORCEMENTS_TOSHIRO.description": "Generate {Ice:diff()} [gold]Ice[/gold].\nDraw {Cards:diff()} cards."
 }
