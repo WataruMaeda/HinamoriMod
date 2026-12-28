@@ -235,4 +235,13 @@
   "BLEACHMOD-HELPLESSNESS_TOSHIRO.description": "手札のカードを1枚選び、[gold]廃棄[/gold]する。氷スロットを{IceCapacityPower:diff()}個得る。",
   "BLEACHMOD-SCATTERING_ICE_TOSHIRO.title": "氷の散る様",
   "BLEACHMOD-SCATTERING_ICE_TOSHIRO.description": "氷をすべて消費する。消費した氷1個につき、氷の人形{IceDoll:diff()}。"
+,
+  "BLEACHMOD-HOLD_BACK_TOSHIRO.title": "足止め",
+  "BLEACHMOD-HOLD_BACK_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n敵が攻撃予定なら、[gold]氷[/gold]{Ice:diff()}を生成する。"
+,
+  "BLEACHMOD-REINFORCEMENTS_TOSHIRO.title": "救援",
+  "BLEACHMOD-REINFORCEMENTS_TOSHIRO.description": "[gold]氷[/gold]{Ice:diff()}を生成する。\nカードを{Cards:diff()}枚引く。"
+,
+  "BLEACHMOD-UNCONTROLLABLE_ANGER_TOSHIRO.title": "抑えられない怒り",
+  "BLEACHMOD-UNCONTROLLABLE_ANGER_TOSHIRO.description": "自身にブロック不可の{SelfDamage:diff()}ダメージを与える。\n[gold]氷[/gold]{Ice:diff()}を生成する。\n{Energy:diff()}エナジーを獲得する。\nカードを{Cards:diff()}枚引く。"
 }
