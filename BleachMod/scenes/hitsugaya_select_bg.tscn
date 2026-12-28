@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://lhm031aoarr8"]
+
+[ext_resource type="Texture2D" uid="uid://cp6eqmm0rvof4" path="res://BleachMod/images/hinamori/background/bg1.png" id="1_fv1ek"]
+[ext_resource type="Texture2D" uid="uid://cxtdsdcttlv75" path="res://BleachMod/images/hitsugaya/character/hitsugaya_portrait.png" id="2_jkps7"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 267.0
+offset_top = 99.0
+offset_right = 1939.0
+offset_bottom = 1040.0
+scale = Vector2(1.2, 1.2)
+pivot_offset = Vector2(1, 0)
+texture = ExtResource("1_fv1ek")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1293.0
+offset_top = 101.0
+offset_right = 2225.0
+offset_bottom = 1702.0
+texture = ExtResource("2_jkps7")

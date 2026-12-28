@@ -47,5 +47,8 @@ public class HitsugayaMod : PlaceholderCharacterModel
     public override CardPoolModel CardPool => ModelDb.CardPool<HitsugayaModCardPool>();
     public override RelicPoolModel RelicPool => ModelDb.RelicPool<HitsugayaModRelicPool>();
     public override PotionPoolModel PotionPool => ModelDb.PotionPool<HitsugayaModPotionPool>();
-    
+
+    /// <summary>キャラクター選択画面の画像</summary>
+    public override string CustomCharacterSelectBg => "res://BleachMod/scenes/hitsugaya_select_bg.tscn";
+
 }
