@@ -13,7 +13,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace BleachMod.Hitsugaya.Powers;
 
-/// <summary>死者の行進。自ターン開始時、スタックごとに自傷2、筋力・敏捷各1、山札の先頭1枚の自動使用を順に行う。</summary>
+/// <summary>ゾンビ化。自ターン開始時、スタックごとに自傷2、筋力・敏捷各1、山札の先頭1枚の自動使用を順に行う。</summary>
 public class ZombiePower : CustomPowerModel
 {
     public override string CustomPackedIconPath => "zombie_power.png".PowerImagePath("hitsugaya");
