@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-ICE_VORTEX_TOSHIRO.title": "氷の渦",
+  "BLEACHMOD-ICE_VORTEX_TOSHIRO.description": "敵1体に{CalculatedDamage:diff()}ダメージを与える。\n保持している[gold]氷[/gold]1個につき、ダメージが{ExtraDamage:diff()}増加する。",
   "BLEACHMOD-PIERCING_FROST_TOSHIRO.title": "貫く氷牙",
   "BLEACHMOD-PIERCING_FROST_TOSHIRO.description": "敵1体に{CalculatedDamage:diff()}ダメージを与える。\n対象の[gold]氷結[/gold]1につき、ダメージが{ExtraDamage:diff()}増加する。",
   "BLEACHMOD-MERCILESS_CUT_TOSHIRO.title": "無慈悲な斬撃",

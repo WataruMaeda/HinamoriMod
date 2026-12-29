@@ -135,8 +135,8 @@
 - 対象の現在の氷結を参照する。氷結10なら通常18、強化後32ダメージ（他の補正を除く）。
 - カード画像は GitHub と Google Drive の通常・big に `piercing_frost_toshiro.png` として保存済み。
 
-## 氷の渦（未実装）
+## 氷の渦（IceVortexToshiro / Ice Vortex・実機未確認）
 
 敵1体に3ダメージを与える。自分が保持している氷1個につきダメージが3増加する。単発攻撃で、卍解中を含め氷を消費しない。「一触即発」は発動しない。
 
-コモン・アタック・1ENを想定。強化案は基礎3のまま氷1個につき＋4。保持氷3なら通常12、強化後15。画像は Google Drive の通常・big に `ice_vortex_toshiro.png` として保存済み。
+コモン・アタック・1EN。強化後は基礎3のまま氷1個につき＋4。保持氷3なら通常12、強化後15。画像は GitHub と Google Drive の通常・big に `ice_vortex_toshiro.png` として保存済み。

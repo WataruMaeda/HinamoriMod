@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-ICE_VORTEX_TOSHIRO.title": "Ice Vortex",
+  "BLEACHMOD-ICE_VORTEX_TOSHIRO.description": "Deal {CalculatedDamage:diff()} damage.\nDeal {ExtraDamage:diff()} additional damage for each [gold]Ice[/gold] you have.",
   "BLEACHMOD-PIERCING_FROST_TOSHIRO.title": "Piercing Frost",
   "BLEACHMOD-PIERCING_FROST_TOSHIRO.description": "Deal {CalculatedDamage:diff()} damage.\nDeal {ExtraDamage:diff()} additional damage per [gold]Chill[/gold] on the target.",
   "BLEACHMOD-MERCILESS_CUT_TOSHIRO.title": "Merciless Cut",
