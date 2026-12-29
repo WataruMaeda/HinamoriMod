@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-BLIZZARD_TOSHIRO.title": "Creeping Cold",
+  "BLEACHMOD-BLIZZARD_TOSHIRO.description": "Apply {Chill:diff()} [gold]Chill[/gold], plus 3 more for every 5 [gold]Chill[/gold] already on the enemy.{IsTargeting:\n(Apply {TotalChill:diff()} [gold]Chill[/gold].)|}",
   "BLEACHMOD-ICE_VORTEX_TOSHIRO.title": "Ice Vortex",
   "BLEACHMOD-ICE_VORTEX_TOSHIRO.description": "Deal {CalculatedDamage:diff()} damage.\nDeal {ExtraDamage:diff()} additional damage for each [gold]Ice[/gold] you have.",
   "BLEACHMOD-PIERCING_FROST_TOSHIRO.title": "Piercing Frost",

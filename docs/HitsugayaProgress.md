@@ -260,3 +260,8 @@ IceDollCmd.Summon は初回のみ棘1を付与。IceThornsPower は人形死亡�
 ## 2026-12-29 氷の渦
 
 コモン・1EN、敵1体に1ヒット。貫く氷牙と同様に CalculatedDamageVar で表示と攻撃の計算を共有する。IceCmd.Count は所有者の IcePower.Amount を読み取る。基礎3＋保持氷×3（強化後×4）。消費処理を呼ばないため一触即発は発動しない。日英翻訳・通常とbigの画像を追加。ビルド・実機表示・マルチ未確認。
+
+## 侵食する冷気（BlizzardToshiro / Creeping Cold）
+
+アンコモン、スキル、1EN。敵1体に氷結5（強化後8）を付与。付与前の氷結5ごとに追加で3。氷消費なし。氷結10の敵には11（14）を付与し、合計21（24）。通常・big画像は blizzard_toshiro.png。実装済み、実機未確認。
+2026-12-29 氷輪丸の UpdateCardPreview を参考に、対象選択時と使用時に同じ計算を使用。ChillPower.Amount を整数除算し、氷の拘束と同じ PowerCmd.Apply で合計を一度だけ付与。日英翻訳を追加。ビルド・対象切替時の表示・マルチ同期は未確認。
