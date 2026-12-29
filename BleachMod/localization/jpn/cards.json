@@ -207,7 +207,7 @@
   "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.title": "氷輪丸の真の力",
   "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.description": "{Damage:diff()}ダメージを与える。\n[gold]氷[/gold]{Ice:diff()}を生成する。\n氷結{Chill:diff()}を付与する。",
   "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.title": "大紅蓮氷輪丸",
-  "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.description": "[gold]卍解[/gold]し、氷を上限まで満たす。[gold]氷の棘[/gold]3を得る。\n強化時：生成される卍解専用カードも強化済みになる。",
+  "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.description": "[gold]卍解[/gold]し、氷を上限まで満たす。卍解中は[gold]氷の棘[/gold]3、完成中は5を得る。\n強化時：生成される卍解専用カードも強化済みになる。",
   "BLEACHMOD-COMPLETED_BANKAI_TOSHIRO.title": "完成した卍解",
   "BLEACHMOD-COMPLETED_BANKAI_TOSHIRO.description": "以後2ターン、アタックのダメージとブロック獲得が1.5倍になる。",
   "BLEACHMOD-AGED_TOSHIRO.title": "少し老ける",

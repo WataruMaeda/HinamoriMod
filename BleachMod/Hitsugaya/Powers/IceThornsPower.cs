@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace BleachMod.Hitsugaya.Powers;
 
 /// <summary>
-/// 氷の棘。敵からHPダメージを受けたとき、プレイヤーはブロック時にも、棘の数だけダメージと氷結を返す。
+/// 氷の棘。プレイヤーは本体のトゲと同じく攻撃のブロック判定前に、人形はHP損失後に反撃する。
 /// 氷の人形は破壊された一撃でも発動し、復活後もスタックを維持する。
 /// </summary>
 public class IceThornsPower : CustomPowerModel
@@ -22,15 +22,40 @@ public class IceThornsPower : CustomPowerModel
     public override string CustomBigIconPath => ModelDb.Power<ThornsPower>().ResolvedBigIconPath;
     public override bool ShouldPowerBeRemovedAfterOwnerDeath() => Owner.Monster is not IceDoll;
 
-    // 肩代わり時も本人の結果にブロック量と超過分がまとまる。部分ブロックでも反撃は各所有者につき1回。
-    public override async Task AfterDamageGiven(PlayerChoiceContext choiceContext, Creature? dealer,
-        DamageResult result, ValueProp props, Creature target, CardModel? cardSource)
+    // 完成を先に付与してから通常卍解を外すため、両方がある間は完成を優先し、差分だけ増減する。
+    internal static async Task ChangeBankaiBonus(Creature owner, bool completed, bool entering)
     {
-        if (target != Owner || dealer is not { IsAlive: true } || dealer.Side == Owner.Side || Amount <= 0)
+        if (!owner.IsPlayer || (!completed && owner.GetPower<CompletedBankaiPower>() != null))
             return;
 
-        bool blocked = Owner.IsPlayer && result.BlockedDamage > 0;
-        if (!blocked && result.UnblockedDamage <= 0)
+        const int normalBonus = 3;
+        const int completedBonus = 5;
+        int change = completed
+            ? completedBonus - (owner.GetPower<BankaiPower>() != null ? normalBonus : 0)
+            : normalBonus;
+        var context = new ThrowingPlayerChoiceContext();
+        if (entering)
+            await PowerCmd.Apply<IceThornsPower>(context, owner, change, owner, null);
+        else if (owner.GetPower<IceThornsPower>() is { } thorns)
+            await PowerCmd.ModifyAmount(context, thorns, -Math.Min(change, thorns.Amount), owner, null);
+    }
+
+    public override Task BeforeDamageReceived(PlayerChoiceContext choiceContext, Creature target,
+        decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource) =>
+        Owner.IsPlayer && target == Owner && props.IsPoweredAttack()
+            ? Retaliate(choiceContext, dealer)
+            : Task.CompletedTask;
+
+    // 致死時も通知されるので、人形が破壊されたヒットも拾える。本人への超過分には反応しない。
+    public override Task AfterDamageGiven(PlayerChoiceContext choiceContext, Creature? dealer,
+        DamageResult result, ValueProp props, Creature target, CardModel? cardSource) =>
+        target == Owner && Owner.Monster is IceDoll && result.UnblockedDamage > 0
+            ? Retaliate(choiceContext, dealer)
+            : Task.CompletedTask;
+
+    private async Task Retaliate(PlayerChoiceContext choiceContext, Creature? dealer)
+    {
+        if (dealer is not { IsAlive: true } || dealer.Side == Owner.Side || Amount <= 0)
             return;
 
         int stacks = Amount;

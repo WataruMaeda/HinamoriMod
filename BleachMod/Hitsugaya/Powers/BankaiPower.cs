@@ -23,6 +23,12 @@ public class BankaiPower : CustomPowerModel
 
     private bool _generateThisTurn;
 
+    public override Task AfterApplied(Creature? applier, CardModel? cardSource) =>
+        IceThornsPower.ChangeBankaiBonus(Owner, completed: false, entering: true);
+
+    public override Task AfterRemoved(Creature oldOwner) =>
+        IceThornsPower.ChangeBankaiBonus(oldOwner, completed: false, entering: false);
+
     public override async Task BeforeSideTurnStart(PlayerChoiceContext choiceContext, CombatSide side,
         IReadOnlyList<Creature> participants, ICombatState combatState)
     {

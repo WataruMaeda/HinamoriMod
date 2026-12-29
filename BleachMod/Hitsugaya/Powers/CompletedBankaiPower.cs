@@ -20,6 +20,12 @@ public class CompletedBankaiPower : CustomPowerModel
     public override string CustomPackedIconPath => "power.png".PowerImagePath();
     public override string CustomBigIconPath => "power.png".BigPowerImagePath();
 
+    public override Task AfterApplied(Creature? applier, CardModel? cardSource) =>
+        IceThornsPower.ChangeBankaiBonus(Owner, completed: true, entering: true);
+
+    public override Task AfterRemoved(Creature oldOwner) =>
+        IceThornsPower.ChangeBankaiBonus(oldOwner, completed: true, entering: false);
+
     public override async Task AfterSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side,
         IEnumerable<Creature> participants)
     {
