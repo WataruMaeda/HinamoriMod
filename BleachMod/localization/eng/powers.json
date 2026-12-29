@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-PENDING_DOLL_THORNS_POWER.title": "Pending Ice Thorns",
+  "BLEACHMOD-PENDING_DOLL_THORNS_POWER.description": "Your Ice Doll gains {Amount} Ice Thorns when next summoned.",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.title": "Operation Mille-Feuille",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.description": "Gain {Amount} additional Block per [gold]Ice[/gold] at the end of your turn and whenever Ice is released.",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.smartDescription": "Gain {Amount} additional Block per [gold]Ice[/gold] at the end of your turn and whenever Ice is released.",

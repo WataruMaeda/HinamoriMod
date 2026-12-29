@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-FROZEN_TOUCH_TOSHIRO.title": "触れて只で済むと思うのか？",
+  "BLEACHMOD-FROZEN_TOUCH_TOSHIRO.description": "自身と氷の人形に[gold]氷の棘[/gold]{IceThornsPower:diff()}を付与する。\n人形がいない場合、人形の分は次の召喚時に付与する。",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.title": "ミルフィーユ大作戦",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.description": "ターン終了時と氷の解放時、[gold]氷[/gold]1個につき追加で{OperationMilleFeuillePower:diff()}ブロックを得る。",
   "BLEACHMOD-SLASH_MOMO.title": "斬撃",

@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-FROZEN_TOUCH_TOSHIRO.title": "Think You Can Touch Me Unscathed?",
+  "BLEACHMOD-FROZEN_TOUCH_TOSHIRO.description": "You and your Ice Doll gain {IceThornsPower:diff()} [gold]Ice Thorns[/gold].\nIf your Ice Doll is absent, it gains them when next summoned.",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.title": "Operation Mille-Feuille",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.description": "Gain {OperationMilleFeuillePower:diff()} additional Block per [gold]Ice[/gold] at the end of your turn and whenever Ice is released.",
   "BLEACHMOD-SLASH_MOMO.title": "Slash",

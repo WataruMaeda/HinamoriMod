@@ -33,6 +33,13 @@ public static class IceDollCmd
 
         await CreatureCmd.SetMaxHp(doll, amount);
         await CreatureCmd.Heal(doll, amount, reviving);
+
+        if (doll.IsAlive && owner.Creature.GetPower<PendingDollThornsPower>() is { Amount: > 0 } pending)
+        {
+            var bonus = pending.Amount;
+            await PowerCmd.ModifyAmount(context, pending, -bonus, owner.Creature, null);
+            await PowerCmd.Apply<IceThornsPower>(context, doll, bonus, owner.Creature, null);
+        }
     }
     /// <summary>生存中の人形のみ回復する。最大HP増加・復活は行わない。</summary>
     public static async Task Heal(Player owner, decimal amount)
