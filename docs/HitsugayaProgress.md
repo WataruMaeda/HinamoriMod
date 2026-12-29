@@ -278,3 +278,6 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 
 ## 捨て身の策（DesperateGambitToshiro）
 1EN・アンコモン・スキル。使用時の他の手札を廃棄し、廃棄札に移った枚数×4（強化後6）を IceDollCmd.Summon にまとめて渡す。0枚なら召喚しない。自身に廃棄なし。日英翻訳追加。画像 desperate_gambit_toshiro.png は後日追加。ビルド、廃棄時ドロー、召喚・復活、マルチ同期は実機未確認。
+
+## コモンスキル追加（表示名は仮）
+戦況把握（1EN、5→8ブロック後に2枚引く）、見切り（0EN、4→7ブロック）、氷の鎧（1EN、4→7＋保持氷×2）。氷の鎧は氷を消費せず、合計にブロック補正を一度適用。日英翻訳追加。画像は battlefield_awareness_toshiro.png、parry_toshiro.png、ice_armor_toshiro.png が未追加。ビルド、実機でのドロー・敏捷・卍解中の補正は未確認。
