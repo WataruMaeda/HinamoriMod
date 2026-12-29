@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-MERCILESS_CUT_TOSHIRO.title": "Merciless Cut",
+  "BLEACHMOD-MERCILESS_CUT_TOSHIRO.description": "Deal {Damage:diff()} damage.\nThe enemy loses {StrengthLoss:diff()} [gold]Strength[/gold].",
   "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.title": "Merciless Attack",
   "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.description": "Deal {Damage:diff()} damage {Strikes:diff()} times.\nEach time you play Merciless Attack, all copies hit 1 additional time for the rest of combat.",
   "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.title": "Merciless Slash",

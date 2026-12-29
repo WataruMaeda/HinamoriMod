@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-MERCILESS_CUT_TOSHIRO.title": "無慈悲な斬撃",
+  "BLEACHMOD-MERCILESS_CUT_TOSHIRO.description": "敵1体に{Damage:diff()}ダメージを与える。\n対象は[gold]筋力[/gold]を{StrengthLoss:diff()}失う。",
   "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.title": "無慈悲な攻撃",
   "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.description": "敵1体に{Damage:diff()}ダメージを{Strikes:diff()}回与える。\nこの戦闘中、無慈悲な攻撃を使うたび、すべての無慈悲な攻撃の攻撃回数が1増える。",
   "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.title": "無慈悲な一閃",
