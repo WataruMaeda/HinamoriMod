@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.title": "Merciless Slash",
+  "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies.\nIf played automatically, deal this damage twice instead.",
   "BLEACHMOD-ZOMBIE_TOSHIRO.title": "Zombification",
   "BLEACHMOD-ZOMBIE_TOSHIRO.description": "At the start of your turn, lose 2 HP, gain 1 Strength and 1 Dexterity, then play the top card of your draw pile.",
   "BLEACHMOD-FROZEN_TOUCH_TOSHIRO.title": "Think You Can Touch Me Unscathed?",

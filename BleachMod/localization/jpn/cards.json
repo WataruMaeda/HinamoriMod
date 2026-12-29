@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.title": "無慈悲な一閃",
+  "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。\n自動使用された場合、代わりにこの攻撃を2回行う。",
   "BLEACHMOD-ZOMBIE_TOSHIRO.title": "ゾンビ化",
   "BLEACHMOD-ZOMBIE_TOSHIRO.description": "毎ターン開始時、HPを2失う。筋力1と敏捷1を得て、山札の一番上のカードを自動使用する。",
   "BLEACHMOD-FROZEN_TOUCH_TOSHIRO.title": "触れて只で済むと思うのか？",
