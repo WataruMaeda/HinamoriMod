@@ -269,3 +269,6 @@ IceDollCmd.Summon は初回のみ棘1を付与。IceThornsPower は人形死亡�
 ## 2026-12-29 斬魄刀の解放
 
 レア・スキル。HasEnergyCostX でX払いを指定。支払い後の残量は使わず ResolveEnergyXValue() に強化時のみ1を加算する。GameReference/API/CardPileCmd.md の AutoPlayFromDrawPile に枚数をまとめて渡し、Top、強制廃棄なしで自動使用。氷の追加処理なし。日英翻訳と通常・big画像を追加。対象DLLでのビルド・X補正・山札補充・自動使用時の挙動・マルチは未確認。
+
+## 日番谷の火種表示
+HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側のコード変更なし。初回獲得・増減・0からの再獲得・マルチでの所有者判定は実機未確認。
