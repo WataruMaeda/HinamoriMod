@@ -11,16 +11,16 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 無慈悲な斬撃。1EN。敵1体に9ダメージを与え、筋力を1下げる。
-/// 強化後は13ダメージ、筋力低下2。自動使用でも同じ効果で、ターン終了時に筋力を戻さない。
+/// 無慈悲な斬撃。1EN。敵1体に8ダメージを与え、筋力を2下げる。
+/// 強化で筋力低下のみ3に増加。自動使用でも同じ効果で、ターン終了時に筋力を戻さない。
 /// </summary>
 public class MercilessCutToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(9m, ValueProp.Move), new DynamicVar("StrengthLoss", 1m)];
+        [new DamageVar(8m, ValueProp.Move), new DynamicVar("StrengthLoss", 2m)];
 
     public MercilessCutToshiro()
-        : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
+        : base(1, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
@@ -39,7 +39,6 @@ public class MercilessCutToshiro : HitsugayaModCard
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(4m);
         DynamicVars["StrengthLoss"].UpgradeValueBy(1m);
     }
 }
