@@ -113,11 +113,11 @@
 
 強化後は13（自動使用時13×2）。画像は GitHub と Google Drive の通常・big に `merciless_slash_toshiro.png` として保存済み。
 
-## 無慈悲な攻撃（仕様確定・未実装）
+## 無慈悲な攻撃（MercilessAttackToshiro / Merciless Attack・実機未確認）
 
 アンコモン、アタック、1EN。敵1体に1ヒットあたり5ダメージ。攻撃回数は通常1回、強化後2回を基準に、この戦闘で自分がそれまでに使用した「無慈悲な攻撃」の枚数分だけ増える。
 
 - 通常版と強化版で使用回数を共有する。強化による初期回数の増加はそのカードだけに適用する。
 - 手動・自動使用ともに使用1回につき次回から＋1回。ヒット数に応じた加算はしない。上限なし。戦闘終了時にリセットし、他プレイヤーとは共有しない。
 - 例：通常版 → 強化版 → 別の通常版なら、5×1 → 5×3 → 5×3。
-- 画像は Google Drive の通常・big に `merciless_attack_toshiro.png` として保存済み。
+- 画像は GitHub と Google Drive の通常・big に `merciless_attack_toshiro.png` として保存済み。

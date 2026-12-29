@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.title": "Merciless Attack",
+  "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.description": "Deal {Damage:diff()} damage {Strikes:diff()} times.\nEach time you play Merciless Attack, all copies hit 1 additional time for the rest of combat.",
   "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.title": "Merciless Slash",
   "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies.\nIf played automatically, deal this damage twice instead.",
   "BLEACHMOD-ZOMBIE_TOSHIRO.title": "Zombification",

@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.title": "無慈悲な攻撃",
+  "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.description": "敵1体に{Damage:diff()}ダメージを{Strikes:diff()}回与える。\nこの戦闘中、無慈悲な攻撃を使うたび、すべての無慈悲な攻撃の攻撃回数が1増える。",
   "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.title": "無慈悲な一閃",
   "BLEACHMOD-MERCILESS_SLASH_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。\n自動使用された場合、代わりにこの攻撃を2回行う。",
   "BLEACHMOD-ZOMBIE_TOSHIRO.title": "ゾンビ化",
