@@ -45,8 +45,8 @@
 | 帰ってきた力 | Skill | Uncommon | 2→1 | 氷を上限まで生成、1→2枚ドロー | 通常処理・卍解連携追加済・未検証 |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 氷を上限まで満たし、卍解中は自身に氷の棘3、完成中は5。強化時は生成専用カードも強化 | C#・日英翻訳追加済・未検証（DaigurenHyorinmaruToshiro） |
 | 天相従臨 | Power | Uncommon | 2→1 | 毎ターン開始時、敵全体に氷結3、重複可 | C#・日英翻訳追加済・未検証（TensoJurinToshiro、Tenso Jurin、画像Drive保存済） |
-| 戦闘態勢 | Power | Uncommon | 1→1 | 氷スロット2→3増加、戦闘中重複可 | C#・日英翻訳追加済・未検証（BattleStanceToshiro、Battle Stance） |
-| 一触即発 | Power | Rare | 1→1（強化で天賦） | 毎ターン初回の氷消費で1EN、重複加算 | C#・日英翻訳追加済・未検証（FlashpointToshiro、Flashpoint） |
+| 戦闘態勢 | Power | Common | 1→1 | 氷スロット2→3増加、戦闘中重複可 | C#・日英翻訳追加済・未検証（BattleStanceToshiro、Battle Stance） |
+| 一触即発 | Power | Uncommon | 1→1（強化で天賦） | 毎ターン初回の氷消費で1EN、重複加算 | C#・日英翻訳追加済・未検証（FlashpointToshiro、Flashpoint） |
 | 助けに行く | Skill | Uncommon | 1→1 | 山札から1枚選び手札へ、強化で捨て札からも1枚、手札1枚選択廃棄 | C#・日英翻訳追加済・未検証（GoingToHelpToshiro、Going to Help） |
 | 氷の修復 | Skill | Common | 1→1 | 生存中の人形HP8→12回復、最大HP増加・復活なし | C#・日英翻訳追加済・未検証（IceRepairToshiro） |
 | 二重の備え | Power | Common | 1→1 | 使用時に人形5（強化後も固定）、毎ターン初回の人形破壊時に人形5→8 | 実装済み・実機未確認（DoublePrecautionToshiro） |
@@ -106,7 +106,7 @@
 
 ## 氷の棘の強化（2026-12-29）
 
-触れて只で済むと思うのか？（FrozenTouchToshiro）アンコモン、パワー、1EN。本人と本人の氷の人形に氷の棘2（強化後3）をそれぞれ加算。人形がいない場合は人形分を保留し、次の召喚・復活時にまとめて一度だけ付与。
+触れて只で済むと思うのか？（FrozenTouchToshiro）コモン、パワー、1EN。本人と本人の氷の人形に氷の棘2（強化後3）をそれぞれ加算。人形がいない場合は人形分を保留し、次の召喚・復活時にまとめて一度だけ付与。
 
 ## ゾンビ化（ZombieToshiro / Zombification）
 

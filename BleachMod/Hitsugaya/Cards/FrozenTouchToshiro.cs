@@ -16,7 +16,7 @@ public class FrozenTouchToshiro : HitsugayaModCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new PowerVar<IceThornsPower>(2m)];
 
-    public FrozenTouchToshiro() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
+    public FrozenTouchToshiro() : base(1, CardType.Power, CardRarity.Common, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

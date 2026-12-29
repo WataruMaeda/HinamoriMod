@@ -14,7 +14,7 @@ public class FlashpointToshiro : HitsugayaModCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new PowerVar<FlashpointPower>(1m)];
 
-    public FlashpointToshiro() : base(1, CardType.Power, CardRarity.Rare, TargetType.Self) { }
+    public FlashpointToshiro() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

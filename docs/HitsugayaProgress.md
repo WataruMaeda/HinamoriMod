@@ -149,10 +149,10 @@ Common Attack、1EN、全体5→8ダメージ、全体氷結3。氷消費・卍�
 単体5ダメージ後、生存している敵に DarkShacklesPower を5→7付与。対象側ターン終了時に筋力が戻る。
 
 ## 戦闘態勢（2026-12-27）
-Uncommon Power、1EN、氷スロット2→3増加。IceCapacityPower の戦闘中スタックを IceCmd.Capacity に加算。現在の氷は変化しない。卍解・完成中も使用可。TODO: 頭上スロットの即時更新・多数枠の表示、重複、戦闘終了リセット、卍解開始時の満杯処理・発動中の保持数不変、他キャラ生成・リプレイ・マルチ同期・ビルド・実機確認。画像未作成。
+Common Power、1EN、氷スロット2→3増加。IceCapacityPower の戦闘中スタックを IceCmd.Capacity に加算。現在の氷は変化しない。卍解・完成中も使用可。TODO: 頭上スロットの即時更新・多数枠の表示、重複、戦闘終了リセット、卍解開始時の満杯処理・発動中の保持数不変、他キャラ生成・リプレイ・マルチ同期・ビルド・実機確認。画像未作成。
 
 ## 一触即発（2026-12-27）
-Rare Power、1EN（強化で天賦）、毎ターン初回の実氷コスト消費で1EN、重複時はスタック数分。IceCmd.Spend 成功後に FlashpointPower を通知。超過解放・卍解自動減少・無料化は対象外。既存 BeforeSideTurnStart と GameReference/API/PlayerCmd.md の GainEnergy を利用。TODO: 同一ターンの追加付与・再付与、敵ターン自動使用、消費通知順、リプレイ・マルチ同期、現行DLL・ビルド・実機確認。画像・専用パワーアイコン未作成。
+Uncommon Power、1EN（強化で天賦）、毎ターン初回の実氷コスト消費で1EN、重複時はスタック数分。IceCmd.Spend 成功後に FlashpointPower を通知。超過解放・卍解自動減少・無料化は対象外。既存 BeforeSideTurnStart と GameReference/API/PlayerCmd.md の GainEnergy を利用。TODO: 同一ターンの追加付与・再付与、敵ターン自動使用、消費通知順、リプレイ・マルチ同期、現行DLL・ビルド・実機確認。画像・専用パワーアイコン未作成。
 
 ## 助けに行く（2026-12-27）
 Uncommon Skill、1EN、山札から1枚選び手札に加え、強化時は捨て札からも1枚選ぶ。その後手札1枚を選択廃棄。雛森 ResoluteActionMomo の現行処理・説明に準拠し、日番谷専用クラスで実装。雛森専用Prayer演出は移植せず、日番谷の演出はTODO。空パイル、手札満杯時の捨て札回収、選択同期、リプレイ・自動使用、ビルド・実機確認は未実施。画像未作成。
@@ -233,7 +233,7 @@ IcePower.AfterSideTurnEnd と IceCmd.Generate で所有者のスタックを参�
 
 ## 氷の棘の強化（2026-12-29）
 
-触れて只で済むと思うのか？（FrozenTouchToshiro）アンコモン、パワー、1EN。本人と本人の氷の人形に氷の棘2（強化後3）をそれぞれ加算。人形がいない場合は人形分を保留し、次の召喚・復活時にまとめて一度だけ付与。
+触れて只で済むと思うのか？（FrozenTouchToshiro）コモン、パワー、1EN。本人と本人の氷の人形に氷の棘2（強化後3）をそれぞれ加算。人形がいない場合は人形分を保留し、次の召喚・復活時にまとめて一度だけ付与。
 IceDollCmd.Summon は初回のみ棘1を付与。IceThornsPower は人形死亡時に残り、本人の卍解解除時は形態差分のみ減る。既存の反撃処理を利用。日英翻訳と画像を追加。ビルド・実機・同期未確認。
 
 ## ゾンビ化（ZombieToshiro / Zombification）
@@ -287,3 +287,4 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 
 ## パワーのレアリティ調整
 天相従臨・逆鱗・氷輪丸の咆哮を Rare から Uncommon、二重の備えを Uncommon から暫定で Common に変更。効果・コスト・強化内容は維持。ビルド・実機での報酬表示は未確認。
+戦闘態勢・触れて只で済むと思うのか？を Common、一触即発を Uncommon に変更。パワー13種の内訳は Common 3、Uncommon 7、Rare 3。

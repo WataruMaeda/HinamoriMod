@@ -14,7 +14,7 @@ public class BattleStanceToshiro : HitsugayaModCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new PowerVar<IceCapacityPower>(2m)];
 
-    public BattleStanceToshiro() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
+    public BattleStanceToshiro() : base(1, CardType.Power, CardRarity.Common, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
