@@ -18,8 +18,8 @@ namespace BleachMod.Hitsugaya.Powers;
 /// <summary>逆鱗。本人と自分の人形のHP損失ごとにスタック分の筋力を得る。回数制限なし。</summary>
 public class WrathPower : CustomPowerModel
 {
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "wrath_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 

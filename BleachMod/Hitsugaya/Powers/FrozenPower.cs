@@ -14,8 +14,8 @@ public class FrozenPower : CustomPowerModel
     // 行動停止は本体のスタンで適用済み。表示用の状態でアーティファクトを再消費しない。
     public override PowerType Type => PowerType.None;
     public override PowerStackType StackType => PowerStackType.Single;
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "frozen_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
 
     public override Task AfterSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side,
         IEnumerable<Creature> participants) =>

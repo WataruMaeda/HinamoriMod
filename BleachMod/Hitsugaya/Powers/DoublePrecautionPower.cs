@@ -17,8 +17,8 @@ namespace BleachMod.Hitsugaya.Powers;
 /// <summary>二重の備え。自ターン開始から一度だけ、破壊された自分の人形を合計スタック分のHPで復活させる。</summary>
 public class DoublePrecautionPower : CustomPowerModel
 {
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "double_precaution_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 

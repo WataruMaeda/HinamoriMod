@@ -17,8 +17,8 @@ public class CompletedBankaiPower : CustomPowerModel
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "completed_bankai_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
 
     public override Task AfterApplied(Creature? applier, CardModel? cardSource) =>
         IceThornsPower.ChangeBankaiBonus(Owner, completed: true, entering: true);

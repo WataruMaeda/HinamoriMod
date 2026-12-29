@@ -16,8 +16,8 @@ namespace BleachMod.Hitsugaya.Powers;
 /// <summary>霊圧の乱れ。次の自ターンのドロー前に混乱し、終了時に自身が付与した個体だけを解除する。混乱によるEN補正もそのターン限り。</summary>
 public class DisturbancePower : CustomPowerModel
 {
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "disturbance_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Single;
 

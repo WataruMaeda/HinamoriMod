@@ -8,8 +8,8 @@ namespace BleachMod.Hitsugaya.Powers;
 public class IceCapacityPower : CustomPowerModel
 {
     protected override bool IsVisibleInternal => false;
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "ice_capacity_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 }

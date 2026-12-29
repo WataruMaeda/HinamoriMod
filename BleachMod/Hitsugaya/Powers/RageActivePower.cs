@@ -17,8 +17,8 @@ namespace BleachMod.Hitsugaya.Powers;
 /// <summary>激昂の発動中。アタックダメージ2倍（重複不可）、ブロック獲得禁止。所有者のターン終了処理がすべて終わった次のサイド開始時に解除する。</summary>
 public class RageActivePower : CustomPowerModel
 {
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "rage_active_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 

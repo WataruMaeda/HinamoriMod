@@ -14,5 +14,5 @@ public abstract class HitsugayaModRelic : CustomRelicModel
 {
     public override string PackedIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".RelicImagePath("hitsugaya");
     protected override string PackedIconOutlinePath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}_outline.png".RelicImagePath("hitsugaya");
-    protected override string BigIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigRelicImagePath("hitsugaya");
+    protected override string BigIconPath => PackedIconPath;
 }

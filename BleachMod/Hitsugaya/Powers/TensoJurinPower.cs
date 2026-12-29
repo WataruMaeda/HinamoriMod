@@ -14,8 +14,8 @@ namespace BleachMod.Hitsugaya.Powers;
 /// <summary>天相従臨。所有者のターン開始時、敵全体にスタック数分の氷結を付与する。</summary>
 public class TensoJurinPower : CustomPowerModel
 {
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "tenso_jurin_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 

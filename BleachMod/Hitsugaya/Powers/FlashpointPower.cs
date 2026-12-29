@@ -16,8 +16,8 @@ namespace BleachMod.Hitsugaya.Powers;
 public class FlashpointPower : CustomPowerModel
 {
     private bool _triggered;
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "flashpoint_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 

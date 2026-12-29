@@ -17,8 +17,8 @@ namespace BleachMod.Hitsugaya.Powers;
 /// <summary>激昂の予約。次の所有者ターン開始時に発動し、予約を全解除する。</summary>
 public class RagePendingPower : CustomPowerModel
 {
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "rage_pending_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 

@@ -40,8 +40,8 @@ public class ChillPower : CustomPowerModel
         await PowerCmd.Apply<FrozenPower>(new ThrowingPlayerChoiceContext(), target, 1m, null, null);
     }
 
-    public override string CustomPackedIconPath => "power.png".PowerImagePath();
-    public override string CustomBigIconPath => "power.png".BigPowerImagePath();
+    public override string CustomPackedIconPath => "chill_power.png".PowerImagePath("hitsugaya");
+    public override string CustomBigIconPath => CustomPackedIconPath;
 
     public override PowerType Type => PowerType.Debuff;
 
