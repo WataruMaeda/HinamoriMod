@@ -9,7 +9,7 @@ namespace BleachMod.Hitsugaya.Cards;
 /// <summary>氷輪丸の咆哮。2EN。氷1個の解放ごとにランダムな敵に5ダメージと氷結2。強化で1EN。</summary>
 public class HyorinmaruRoarToshiro : HitsugayaModCard
 {
-    public HyorinmaruRoarToshiro() : base(2, CardType.Power, CardRarity.Rare, TargetType.Self) { }
+    public HyorinmaruRoarToshiro() : base(2, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

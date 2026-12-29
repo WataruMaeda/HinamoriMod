@@ -9,7 +9,7 @@ namespace BleachMod.Hitsugaya.Cards;
 /// <summary>逆鱗。2EN、自身または氷の人形がHPダメージを受けるたび筋力1。強化で1EN。</summary>
 public class WrathToshiro : HitsugayaModCard
 {
-    public WrathToshiro() : base(2, CardType.Power, CardRarity.Rare, TargetType.Self) { }
+    public WrathToshiro() : base(2, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

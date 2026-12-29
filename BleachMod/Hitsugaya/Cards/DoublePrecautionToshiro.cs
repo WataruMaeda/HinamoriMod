@@ -11,7 +11,7 @@ namespace BleachMod.Hitsugaya.Cards;
 public class DoublePrecautionToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("InitialIceDoll", 5m), new DynamicVar("IceDoll", 5m)];
-    public DoublePrecautionToshiro() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
+    public DoublePrecautionToshiro() : base(1, CardType.Power, CardRarity.Common, TargetType.Self) { }
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         await IceDollCmd.Summon(choiceContext, Owner, DynamicVars["InitialIceDoll"].BaseValue);

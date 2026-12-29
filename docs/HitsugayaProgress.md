@@ -140,7 +140,7 @@ Common Attack、1EN、単体9ダメージ、1→2枚ドロー後に手札から1
 - 日番谷専用 Harmony パッチで ConfusedPower.AfterCardDrawn 内の対象カードの SetThisCombat を SetThisTurnOrUntilPlayed に限定置換。抽選・X/特殊カードの本体判定は維持。TODO: 捨て札・山札・保留・廃棄からの次ターン再取得、同ターン再ドロー、既存混乱、複数回使用、他コスト補正、マルチ同期、ビルド・実機確認。
 
 ## 2026-12-27 天相従臨
-Rare Power、2→1EN、毎ターン開始時敵全体に氷結3。重複時加算、卍解条件・氷消費なし。既存 BankaiPower の BeforeSideTurnStart と氷天百華葬の氷結付与を利用し、ChillPower の AfterSideTurnStart 抽選前に付与する設計。カード・パワー・日英翻訳追加。画像Drive保存済、GitHub画像未反映。ビルド・実機・重複・同期・抽選順未検証。
+Uncommon Power、2→1EN、毎ターン開始時敵全体に氷結3。重複時加算、卍解条件・氷消費なし。既存 BankaiPower の BeforeSideTurnStart と氷天百華葬の氷結付与を利用し、ChillPower の AfterSideTurnStart 抽選前に付与する設計。カード・パワー・日英翻訳追加。画像Drive保存済、GitHub画像未反映。ビルド・実機・重複・同期・抽選順未検証。
 
 ## 2026-12-27 氷の奔流
 Common Attack、1EN、全体5→8ダメージ、全体氷結3。氷消費・卍解条件・廃棄・エセリアルなし。既存の氷竜旋尾・絶空の全体攻撃と氷結付与を流用し、生存かつ攻撃可能な敵に付与。日英翻訳追加。ビルド・実機・リプレイ・同期未検証、画像未作成。
@@ -284,3 +284,6 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 
 ## 氷輪丸の共鳴・氷輪丸の咆哮
 カード・パワー各2種と日英翻訳を追加。共鳴は AfterCardPlayed で所有者のパワー使用に反応し、今回の共鳴の加算分を除く。咆哮は IceCmd.Generate で超過・即時解放時のみ発動。カード画像未追加、パワーは共通の氷アイコンを仮使用。ビルド、リプレイ、自動使用、マルチの抽選同期、撃破時の再抽選は実機未確認。
+
+## パワーのレアリティ調整
+天相従臨・逆鱗・氷輪丸の咆哮を Rare から Uncommon、二重の備えを Uncommon から暫定で Common に変更。効果・コスト・強化内容は維持。ビルド・実機での報酬表示は未確認。

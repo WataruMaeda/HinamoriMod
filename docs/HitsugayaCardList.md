@@ -30,7 +30,7 @@
 | 激昂 | Skill | Rare | 1→0 | 次ターンのアタックダメージ2倍、ブロック獲得不可。廃棄 | 予約・倍率・ブロック禁止追加、未検証（RageToshiro、Rage） |
 | とどめの一撃 | Attack | Rare | 1→1 | 15→20ダメージ、リーサル時追加カード報酬。廃棄 | 狩猟準拠の報酬実装済み・実機未確認（FinishingBlowToshiro、Finishing Blow） |
 | 冬の花火 | Power | Uncommon | 2→1 | 受けるダメージを1軽減（自傷・毒・火傷を含む） | 軽減実装済み・実機未確認（WinterFireworksToshiro、Winter Fireworks） |
-| 逆鱗 | Power | Rare | 2→1 | 自身または氷の人形がHPダメージを受けるたび筋力1。自傷含む、完全ブロック除外、各ヒット判定、回数制限なし | 実装済み・実機未確認（WrathToshiro、Wrath） |
+| 逆鱗 | Power | Uncommon | 2→1 | 自身または氷の人形がHPダメージを受けるたび筋力1。自傷含む、完全ブロック除外、各ヒット判定、回数制限なし | 実装済み・実機未確認（WrathToshiro、Wrath） |
 | 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
 | 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | 人形生成実装済み・実機未確認 |
 | 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | 人形生成実装済み・実機未確認 |
@@ -44,12 +44,12 @@
 | 騙し討ち | Attack | Uncommon | 2→2 | 人形の現在HP→最大HPに等しい単体ダメージ、氷・HP消費なし | 実装済み・実機未確認（DeceptionToshiro、Deception） |
 | 帰ってきた力 | Skill | Uncommon | 2→1 | 氷を上限まで生成、1→2枚ドロー | 通常処理・卍解連携追加済・未検証 |
 | 大紅蓮氷輪丸 | Power | Rare | 3→2 | 氷を上限まで満たし、卍解中は自身に氷の棘3、完成中は5。強化時は生成専用カードも強化 | C#・日英翻訳追加済・未検証（DaigurenHyorinmaruToshiro） |
-| 天相従臨 | Power | Rare | 2→1 | 毎ターン開始時、敵全体に氷結3、重複可 | C#・日英翻訳追加済・未検証（TensoJurinToshiro、Tenso Jurin、画像Drive保存済） |
+| 天相従臨 | Power | Uncommon | 2→1 | 毎ターン開始時、敵全体に氷結3、重複可 | C#・日英翻訳追加済・未検証（TensoJurinToshiro、Tenso Jurin、画像Drive保存済） |
 | 戦闘態勢 | Power | Uncommon | 1→1 | 氷スロット2→3増加、戦闘中重複可 | C#・日英翻訳追加済・未検証（BattleStanceToshiro、Battle Stance） |
 | 一触即発 | Power | Rare | 1→1（強化で天賦） | 毎ターン初回の氷消費で1EN、重複加算 | C#・日英翻訳追加済・未検証（FlashpointToshiro、Flashpoint） |
 | 助けに行く | Skill | Uncommon | 1→1 | 山札から1枚選び手札へ、強化で捨て札からも1枚、手札1枚選択廃棄 | C#・日英翻訳追加済・未検証（GoingToHelpToshiro、Going to Help） |
 | 氷の修復 | Skill | Common | 1→1 | 生存中の人形HP8→12回復、最大HP増加・復活なし | C#・日英翻訳追加済・未検証（IceRepairToshiro） |
-| 二重の備え | Power | Uncommon | 1→1 | 使用時に人形5（強化後も固定）、毎ターン初回の人形破壊時に人形5→8 | 実装済み・実機未確認（DoublePrecautionToshiro） |
+| 二重の備え | Power | Common | 1→1 | 使用時に人形5（強化後も固定）、毎ターン初回の人形破壊時に人形5→8 | 実装済み・実機未確認（DoublePrecautionToshiro） |
 | 無力感 | Skill | Uncommon | 1→0 | 手札1枚選択廃棄、氷スロット1増加、自身は廃棄なし | C#・日英翻訳追加済・未検証（HelplessnessToshiro） |
 | 氷の散る様 | Skill | Uncommon | 0→0 | 保持氷全消費、1個につき人形3→4、廃棄なし | C#・日英翻訳追加済・未検証（ScatteringIceToshiro） |
 
@@ -160,4 +160,4 @@
 
 ## 氷輪丸の咆哮（HyorinmaruRoarToshiro・実機未確認）
 
-レア・パワー、2EN（強化後1EN）。氷を1個解放するたびにランダムな敵1体に筋力の影響を受けない5ダメージを与え、生存した同じ敵に氷結2を付与。解放個数×重複数だけ対象を再抽選する。通常の上限超過、卍解・完成中の即時解放が対象。激昂中も発動。卍解開始時の補充、保持氷の終了時防御、コスト消費は対象外。
+アンコモン・パワー、2EN（強化後1EN）。氷を1個解放するたびにランダムな敵1体に筋力の影響を受けない5ダメージを与え、生存した同じ敵に氷結2を付与。解放個数×重複数だけ対象を再抽選する。通常の上限超過、卍解・完成中の即時解放が対象。激昂中も発動。卍解開始時の補充、保持氷の終了時防御、コスト消費は対象外。

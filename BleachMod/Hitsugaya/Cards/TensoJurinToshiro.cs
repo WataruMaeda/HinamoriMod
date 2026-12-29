@@ -14,7 +14,7 @@ public class TensoJurinToshiro : HitsugayaModCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new PowerVar<TensoJurinPower>(3m)];
 
-    public TensoJurinToshiro() : base(2, CardType.Power, CardRarity.Rare, TargetType.Self) { }
+    public TensoJurinToshiro() : base(2, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
