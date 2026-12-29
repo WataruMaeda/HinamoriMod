@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.title": "ミルフィーユ大作戦",
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.description": "ターン終了時と氷の解放時、[gold]氷[/gold]1個につき追加で{OperationMilleFeuillePower:diff()}ブロックを得る。",
   "BLEACHMOD-SLASH_MOMO.title": "斬撃",
   "BLEACHMOD-SLASH_MOMO.description": "{Damage:diff()}ダメージを与える。",
   "BLEACHMOD-SHUNPO_MOMO.title": "瞬歩",

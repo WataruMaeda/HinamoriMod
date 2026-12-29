@@ -1,4 +1,7 @@
 {
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.title": "ミルフィーユ大作戦",
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.description": "ターン終了時と氷の解放時、[gold]氷[/gold]1個につき追加で{Amount}ブロックを得る。",
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.smartDescription": "ターン終了時と氷の解放時、[gold]氷[/gold]1個につき追加で{Amount}ブロックを得る。",
   "BLEACHMOD-ICE_THORNS_POWER.title": "氷の棘",
   "BLEACHMOD-ICE_THORNS_POWER.description": "攻撃を受けるたび、棘の数だけダメージと[gold]氷結[/gold]を返す。氷の人形はHPダメージを受けたときのみ発動する。",
   "BLEACHMOD-ICE_THORNS_POWER.smartDescription": "{OnPlayer:ブロックの有無にかかわらず敵の攻撃を受ける|氷の人形が敵からHPダメージを受ける}たび、その敵に[blue]{Amount}[/blue]ダメージを与え、[gold]氷結[/gold][blue]{Amount}[/blue]を付与する。",

@@ -1,4 +1,7 @@
 {
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.title": "Operation Mille-Feuille",
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.description": "Gain {Amount} additional Block per [gold]Ice[/gold] at the end of your turn and whenever Ice is released.",
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.smartDescription": "Gain {Amount} additional Block per [gold]Ice[/gold] at the end of your turn and whenever Ice is released.",
   "BLEACHMOD-ICE_THORNS_POWER.title": "Ice Thorns",
   "BLEACHMOD-ICE_THORNS_POWER.description": "When attacked, deal damage equal to Ice Thorns and apply that much [gold]Chill[/gold] to the attacker. The Ice Doll must lose HP to trigger this.",
   "BLEACHMOD-ICE_THORNS_POWER.smartDescription": "Whenever {OnPlayer:an enemy attacks you, even if blocked|the Ice Doll loses HP from an enemy}, deal [blue]{Amount}[/blue] damage to that enemy and apply [blue]{Amount}[/blue] [gold]Chill[/gold].",

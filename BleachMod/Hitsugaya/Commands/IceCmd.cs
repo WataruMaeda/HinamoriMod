@@ -59,7 +59,7 @@ public static class IceCmd
             // 生成個数ごとに丸めず、一度の生成合計に対して切り捨てる。
             if (!RageActivePower.PreventsBlock(creature))
                 await CreatureCmd.GainBlock(creature,
-                    new BlockVar(Math.Floor(amount * 7.5m), ValueProp.Unpowered), cardPlay);
+                    new BlockVar(Math.Floor(amount * OperationMilleFeuillePower.PerIce(creature, 7.5m)), ValueProp.Unpowered), cardPlay);
             return;
         }
 
@@ -69,6 +69,6 @@ public static class IceCmd
             await PowerCmd.Apply<IcePower>(context, creature, stored, creature, cardPlay.Card);
         var overflow = amount - stored;
         if (overflow > 0 && !RageActivePower.PreventsBlock(creature))
-            await CreatureCmd.GainBlock(creature, new BlockVar(overflow * 5m, ValueProp.Unpowered), cardPlay);
+            await CreatureCmd.GainBlock(creature, new BlockVar(overflow * OperationMilleFeuillePower.PerIce(creature, 5m), ValueProp.Unpowered), cardPlay);
     }
 }

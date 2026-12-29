@@ -29,7 +29,7 @@ public class IcePower : CustomPowerModel
             return;
         var bankai = Owner.GetPower<BankaiPower>() != null;
         if (!RageActivePower.PreventsBlock(Owner))
-            await CreatureCmd.GainBlock(Owner, new BlockVar(Amount * (bankai ? 3m : 2m), ValueProp.Unpowered), null);
+            await CreatureCmd.GainBlock(Owner, new BlockVar(Amount * OperationMilleFeuillePower.PerIce(Owner, bankai ? 3m : 2m), ValueProp.Unpowered), null);
 
         // 激昂で防御を得られなくても、卍解の持続ターンは消費する。
         if (bankai && Owner.IsAlive && !CombatManager.Instance.IsOverOrEnding &&

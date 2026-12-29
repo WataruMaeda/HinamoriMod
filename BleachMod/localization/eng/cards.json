@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.title": "Operation Mille-Feuille",
+  "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.description": "Gain {OperationMilleFeuillePower:diff()} additional Block per [gold]Ice[/gold] at the end of your turn and whenever Ice is released.",
   "BLEACHMOD-SLASH_MOMO.title": "Slash",
   "BLEACHMOD-SLASH_MOMO.description": "{Damage:diff()} damage.",
   "BLEACHMOD-SHUNPO_MOMO.title": "Shunpo",
