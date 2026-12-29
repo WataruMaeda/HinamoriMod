@@ -1,4 +1,7 @@
 {
+  "BLEACHMOD-ZOMBIE_POWER.title": "March of the Dead",
+  "BLEACHMOD-ZOMBIE_POWER.description": "At the start of your turn, lose 2 HP, gain 1 Strength and 1 Dexterity, then play the top card of your draw pile.",
+  "BLEACHMOD-ZOMBIE_POWER.smartDescription": "At the start of your turn, lose 2 HP, gain 1 Strength and 1 Dexterity, then play the top card of your draw pile.\nPerform this effect {Amount} time(s).",
   "BLEACHMOD-PENDING_DOLL_THORNS_POWER.title": "Pending Ice Thorns",
   "BLEACHMOD-PENDING_DOLL_THORNS_POWER.description": "Your Ice Doll gains {Amount} Ice Thorns when next summoned.",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.title": "Operation Mille-Feuille",

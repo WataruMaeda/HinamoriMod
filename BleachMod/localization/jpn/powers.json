@@ -1,4 +1,7 @@
 {
+  "BLEACHMOD-ZOMBIE_POWER.title": "死者の行進",
+  "BLEACHMOD-ZOMBIE_POWER.description": "毎ターン開始時、HPを2失う。筋力1と敏捷1を得て、山札の一番上のカードを自動使用する。",
+  "BLEACHMOD-ZOMBIE_POWER.smartDescription": "毎ターン開始時、HPを2失う。筋力1と敏捷1を得て、山札の一番上のカードを自動使用する。\nこの効果を{Amount}回行う。",
   "BLEACHMOD-PENDING_DOLL_THORNS_POWER.title": "氷の棘の保留",
   "BLEACHMOD-PENDING_DOLL_THORNS_POWER.description": "次の召喚時、氷の人形に氷の棘{Amount}を付与する。",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_POWER.title": "ミルフィーユ大作戦",

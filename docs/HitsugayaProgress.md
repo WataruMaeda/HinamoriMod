@@ -235,3 +235,8 @@ IcePower.AfterSideTurnEnd と IceCmd.Generate で所有者のスタックを参�
 
 触れて只で済むと思うのか？（FrozenTouchToshiro）アンコモン、パワー、1EN。本人と本人の氷の人形に氷の棘2（強化後3）をそれぞれ加算。人形がいない場合は人形分を保留し、次の召喚・復活時にまとめて一度だけ付与。
 IceDollCmd.Summon は初回のみ棘1を付与。IceThornsPower は人形死亡時に残り、本人の卍解解除時は形態差分のみ減る。既存の反撃処理を利用。日英翻訳と画像を追加。ビルド・実機・同期未確認。
+
+## 死者の行進（ZombieToshiro / March of the Dead）
+
+レア・パワー、2EN（強化後1EN）。自ターン開始時、重複数だけ「ブロック不可の自傷2 → 筋力1・敏捷1を得る → 山札の一番上を1枚自動使用」を繰り返す。攻撃限定なし。自動使用で増えた分は次ターンから。死亡・戦闘終了時は中断する。
+2026-12-29 実装。GameReference/Powers/MayhemPower.md の解析どおり AfterAutoPrePlayPhaseEntered で所有者を判定し、AutoPlayFromDrawPile の Top、強制廃棄なしを使用。山札補充・使用禁止は本体準拠。日番谷の氷コストは既存の IsAutoPlay 判定に従う。自傷は抑えられない怒りと同じ属性で、冬の花火による軽減と逆鱗の実HP損失判定を維持。日英翻訳、通常・big画像、専用アイコン追加。ビルド・実機・マルチ未確認。
