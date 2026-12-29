@@ -6,15 +6,44 @@ using MegaCrit.Sts2.Core.Nodes.Rooms;
 namespace BleachMod.Hitsugaya.Pets;
 
 /// <summary>
-/// 氷の人形を所有者の前方（右側）に置く。ビャードなどが増えて本体側の配置が
-/// 更新されても、表示幅を調べて空いている位置に人形全体を移す。
+/// 氷の人形を所有者の左斜め後ろに置き、最大HPに合わせて拡大する。
+/// 他の味方や画面端で左に収まらない場合だけ右側を探す。
 /// </summary>
 internal partial class IceDollLayout : Node
 {
     internal Creature? Doll { get; init; }
 
     private double _wait;
-    private float? _pendingCenter;
+    private Tween? _growth;
+    private int _maxHp = -1;
+    private float _baseScale;
+
+    // オスティと同じく最大HP150で2倍。足元を原点として表示と当たり判定を一緒に更新する。
+    private void UpdateSize(NCreature self, int maxHp)
+    {
+        if (_maxHp == maxHp)
+            return;
+
+        bool first = _maxHp < 0;
+        if (_baseScale <= 0f)
+            _baseScale = self.Visuals.DefaultScale;
+        _maxHp = maxHp;
+        float target = _baseScale * (1f + Mathf.Clamp(maxHp / 150f, 0f, 1f));
+        if (_growth?.IsValid() == true)
+            _growth.Kill();
+        _growth = null;
+        if (first || target < self.Visuals.DefaultScale)
+        {
+            // 再接続や低HPでの復活時に、古い大きさのまま表示しない。
+            self.SetScaleAndHue(target, 0f);
+            return;
+        }
+
+        _growth = CreateTween();
+        _growth.TweenMethod(Callable.From<float>(scale => self.SetScaleAndHue(scale, 0f)),
+                self.Visuals.DefaultScale, target, 0.75)
+            .SetTrans(Tween.TransitionType.Sine).SetEase(Tween.EaseType.InOut);
+    }
 
     public override void _Process(double delta)
     {
@@ -26,7 +55,10 @@ internal partial class IceDollLayout : Node
         if (Doll is not { IsAlive: true, PetOwner: { } owner } ||
             NCombatRoom.Instance is not { } room || !GodotObject.IsInstanceValid(room))
         {
-            _pendingCenter = null;
+            if (_growth?.IsValid() == true)
+                _growth.Kill();
+            _growth = null;
+            _maxHp = -1;
             return;
         }
 
@@ -38,10 +70,9 @@ internal partial class IceDollLayout : Node
         var self = nodes.FirstOrDefault(n => n.Entity == Doll);
         var player = nodes.FirstOrDefault(n => n.Entity == owner.Creature);
         if (self == null || player == null || self.GetParent() is not CanvasItem parent)
-        {
-            _pendingCenter = null;
             return;
-        }
+
+        UpdateSize(self, Doll.MaxHp);
 
         // 画面（ビューポート）の座標で比較するため、親の拡縮や解像度にも追従する。
         var mine = DisplaySpan(self);
@@ -54,48 +85,31 @@ internal partial class IceDollLayout : Node
             .Select(n => (Node: n, Span: DisplaySpan(n))).ToArray();
         var occupied = other.Select(x => x.Span).ToArray();
 
-        // 敵陣を越えない範囲で探す。右側に空きがない場合だけ所有者の左側を使う。
+        // 座標を反転して、所有者の左端から画面左端に向かって空きを探す。
         float rightLimit = viewport.End.X - gap;
         foreach (var x in other)
             if (x.Node.Entity.IsEnemy && x.Span.Center > ownerSpan.Center)
                 rightLimit = Math.Min(rightLimit, x.Span.Left - gap);
 
-        float? center = FindFreeCenter(
-            Math.Max(viewport.Position.X + gap, ownerSpan.Right + gap),
+        float? center = -FindFreeCenter(-ownerSpan.Left + gap, -viewport.Position.X - gap,
+            mine.Width, gap, occupied.Select(x => new Span(-x.Right, -x.Left)));
+        center ??= FindFreeCenter(Math.Max(viewport.Position.X + gap, ownerSpan.Right + gap),
             rightLimit, mine.Width, gap, occupied);
-        if (center == null)
-        {
-            // 左方向の探索は座標を反転して同じ処理を使用する。
-            var reversed = occupied.Select(x => new Span(-x.Right, -x.Left)).ToArray();
-            var leftCenter = FindFreeCenter(
-                -ownerSpan.Left + gap, -viewport.Position.X - gap,
-                mine.Width, gap, reversed);
-            if (leftCenter.HasValue)
-                center = -leftCenter.Value;
-        }
+        if (center is not { } target)
+            return;
 
-        // 空きがない場合は画面外へ移さない。攻撃中などの瞬間的な配置変化も避ける。
-        if (center is not { } target || Math.Abs(target - mine.Center) <= tolerance)
-        {
-            _pendingCenter = null;
+        float ownerY = player.GetGlobalTransformWithCanvas().Origin.Y;
+        float selfY = self.GetGlobalTransformWithCanvas().Origin.Y;
+        float top = selfY - self.Visuals.Bounds.GetGlobalTransformWithCanvas().Origin.Y;
+        float targetY = Math.Max(viewport.Position.Y + top + gap, ownerY - 75f * scale);
+        var offset = new Vector2(target - mine.Center, targetY - selfY);
+        if (offset.Length() <= tolerance)
             return;
-        }
-        if (_pendingCenter is not { } previous || Math.Abs(previous - target) > tolerance)
-        {
-            _pendingCenter = target;
-            return;
-        }
-        _pendingCenter = null;
 
         // 固定オフセットの累積ではなく、現在の表示中心から目標までの差分だけ移動。
         // NCreature 全体を動かすため、HPバー・当たり判定も一緒に移る。
         var inverse = parent.GetGlobalTransformWithCanvas().AffineInverse();
-        var localDelta = inverse * new Vector2(target - mine.Center, 0f) - inverse * Vector2.Zero;
-        Node node = self;
-        if (node is Control control)
-            control.Position += localDelta;
-        else if (node is Node2D root)
-            root.Position += localDelta;
+        self.Position += inverse * offset - inverse * Vector2.Zero;
     }
 
     private readonly record struct Span(float Left, float Right)
