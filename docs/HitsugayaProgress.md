@@ -272,3 +272,6 @@ IceDollCmd.Summon は初回のみ棘1を付与。IceThornsPower は人形死亡�
 
 ## 日番谷の火種表示
 HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側のコード変更なし。初回獲得・増減・0からの再獲得・マルチでの所有者判定は実機未確認。
+
+## 違和感（UneaseToshiro）
+コモンの0ENスキル。2枚（強化後3枚）引いてから手札を1枚選んで捨てる。選択可能なカードがない場合は選択を省略。氷消費なし。日英翻訳と通常・bigの unease_toshiro.png を追加。ビルド・実機での手札満杯、ドロー禁止、自動使用、マルチ同期は未確認。
