@@ -41,7 +41,7 @@
 | 六衣氷結陣 | Attack | Uncommon | 2→2 | 単体12→15ダメージ、氷結10 | C#・日英翻訳追加済・未検証 |
 | 氷の五芒星 | Attack | Common | 2→2 | 単体15→18ダメージ、氷結8、氷消費なし | C#・日英翻訳追加済・未検証（IcePentagramToshiro、Ice Pentagram、画像未反映） |
 | 氷の拘束 | Attack | Common | 1→1 | 単体5→8ダメージ、氷結7、氷消費なし | C#・日英翻訳追加済・未検証（IceRestraintToshiro、Ice Restraint、画像未反映） |
-| 氷の奔流 | Attack | Common | 1→1 | 全体5→8ダメージ、全体氷結3、氷消費なし | C#・日英翻訳追加済・未検証（IceTorrentToshiro、Ice Torrent、画像未作成） |
+| 氷の奔流 | Attack | Common | 1→1 | 全体6ダメージ、全体氷結3→5、氷消費なし | C#・日英翻訳追加済・未検証（IceTorrentToshiro、Ice Torrent、画像未作成） |
 | 終わりだ | Attack | Uncommon | 1→1 | 単体5ダメージ、一時筋力減少5→7 | 実装済み・実機未確認（ItsOverToshiro、It's Over） |
 | 咄嗟の一撃 | Attack | Common | 1→1 | 単体9ダメージ、1→2枚ドロー後に手札1枚を選んで捨てる、氷消費なし | C#・日英翻訳追加済・未検証（ReflexiveStrikeToshiro、Reflexive Strike、画像未作成） |
 | 霊圧の乱れ | Skill | Uncommon | 1→0 | 次ターン3EN獲得、次ターンのみ混乱（変更ENもそのターン限り） | 実装済み・実機未確認（SpiritualPressureDisturbanceToshiro、Spiritual Pressure Disturbance） |

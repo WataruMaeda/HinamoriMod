@@ -11,13 +11,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 氷の奔流。1EN。敵全体に5ダメージと氷結3（強化で8ダメージ）。
+/// 氷の奔流。1EN。敵全体に6ダメージと氷結3（強化で氷結5）。
 /// 氷消費・卍解条件なし。
 /// </summary>
 public class IceTorrentToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(5m, ValueProp.Move), new DynamicVar("Chill", 3)];
+        [new DamageVar(6m, ValueProp.Move), new DynamicVar("Chill", 3)];
 
     public IceTorrentToshiro()
         : base(1, CardType.Attack, CardRarity.Common, TargetType.AllEnemies) { }
@@ -47,6 +47,6 @@ public class IceTorrentToshiro : HitsugayaModCard
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(3m);
+        DynamicVars["Chill"].UpgradeValueBy(2m);
     }
 }
