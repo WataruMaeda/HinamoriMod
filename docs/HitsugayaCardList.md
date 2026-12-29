@@ -128,9 +128,9 @@
 
 自動使用時も同じ効果。通常・big画像は merciless_cut_toshiro.png。
 
-## 貫く氷牙（仕様確定・未実装）
+## 貫く氷牙（PiercingFrostToshiro / Piercing Frost・実機未確認）
 
 レア、アタック、1EN。敵1体に8ダメージを与える。対象の氷結1につきダメージが1増加する。強化後は基礎ダメージ12、氷結1につき＋2。氷結は消費しない。
 
 - 対象の現在の氷結を参照する。氷結10なら通常18、強化後32ダメージ（他の補正を除く）。
-- カード画像は Google Drive の通常・big に `piercing_frost_toshiro.png` として保存済み。
+- カード画像は GitHub と Google Drive の通常・big に `piercing_frost_toshiro.png` として保存済み。

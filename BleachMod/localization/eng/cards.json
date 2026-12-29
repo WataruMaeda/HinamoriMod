@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-PIERCING_FROST_TOSHIRO.title": "Piercing Frost",
+  "BLEACHMOD-PIERCING_FROST_TOSHIRO.description": "Deal {CalculatedDamage:diff()} damage.\nDeal {ExtraDamage:diff()} additional damage per [gold]Chill[/gold] on the target.",
   "BLEACHMOD-MERCILESS_CUT_TOSHIRO.title": "Merciless Cut",
   "BLEACHMOD-MERCILESS_CUT_TOSHIRO.description": "Deal {Damage:diff()} damage.\nThe enemy loses {StrengthLoss:diff()} [gold]Strength[/gold].",
   "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.title": "Merciless Attack",

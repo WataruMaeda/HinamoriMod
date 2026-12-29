@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-PIERCING_FROST_TOSHIRO.title": "貫く氷牙",
+  "BLEACHMOD-PIERCING_FROST_TOSHIRO.description": "敵1体に{CalculatedDamage:diff()}ダメージを与える。\n対象の[gold]氷結[/gold]1につき、ダメージが{ExtraDamage:diff()}増加する。",
   "BLEACHMOD-MERCILESS_CUT_TOSHIRO.title": "無慈悲な斬撃",
   "BLEACHMOD-MERCILESS_CUT_TOSHIRO.description": "敵1体に{Damage:diff()}ダメージを与える。\n対象は[gold]筋力[/gold]を{StrengthLoss:diff()}失う。",
   "BLEACHMOD-MERCILESS_ATTACK_TOSHIRO.title": "無慈悲な攻撃",
