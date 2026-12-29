@@ -265,3 +265,7 @@ IceDollCmd.Summon は初回のみ棘1を付与。IceThornsPower は人形死亡�
 
 アンコモン、スキル、1EN。敵1体に氷結5（強化後8）を付与。付与前の氷結5ごとに追加で3。氷消費なし。氷結10の敵には11（14）を付与し、合計21（24）。通常・big画像は blizzard_toshiro.png。実装済み、実機未確認。
 2026-12-29 氷輪丸の UpdateCardPreview を参考に、対象選択時と使用時に同じ計算を使用。ChillPower.Amount を整数除算し、氷の拘束と同じ PowerCmd.Apply で合計を一度だけ付与。日英翻訳を追加。ビルド・対象切替時の表示・マルチ同期は未確認。
+
+## 2026-12-29 斬魄刀の解放
+
+レア・スキル。HasEnergyCostX でX払いを指定。支払い後の残量は使わず ResolveEnergyXValue() に強化時のみ1を加算する。GameReference/API/CardPileCmd.md の AutoPlayFromDrawPile に枚数をまとめて渡し、Top、強制廃棄なしで自動使用。氷の追加処理なし。日英翻訳と通常・big画像を追加。対象DLLでのビルド・X補正・山札補充・自動使用時の挙動・マルチは未確認。

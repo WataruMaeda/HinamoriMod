@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-ZANPAKUTO_RELEASE_TOSHIRO.title": "Zanpakuto Release",
+  "BLEACHMOD-ZANPAKUTO_RELEASE_TOSHIRO.description": "Play the top X{IfUpgraded:show:+1} cards of your [gold]Draw Pile[/gold].",
   "BLEACHMOD-BLIZZARD_TOSHIRO.title": "Creeping Cold",
   "BLEACHMOD-BLIZZARD_TOSHIRO.description": "Apply {Chill:diff()} [gold]Chill[/gold], plus 3 more for every 5 [gold]Chill[/gold] already on the enemy.{IsTargeting:\n(Apply {TotalChill:diff()} [gold]Chill[/gold].)|}",
   "BLEACHMOD-ICE_VORTEX_TOSHIRO.title": "Ice Vortex",

@@ -1,4 +1,6 @@
 {
+  "BLEACHMOD-ZANPAKUTO_RELEASE_TOSHIRO.title": "斬魄刀の解放",
+  "BLEACHMOD-ZANPAKUTO_RELEASE_TOSHIRO.description": "[gold]山札[/gold]の上からX{IfUpgraded:show:+1}枚のカードをプレイする。",
   "BLEACHMOD-BLIZZARD_TOSHIRO.title": "侵食する冷気",
   "BLEACHMOD-BLIZZARD_TOSHIRO.description": "[gold]氷結[/gold]{Chill:diff()}を付与する。\n対象にすでに付与されている[gold]氷結[/gold]5につき、追加で[gold]氷結[/gold]3を付与する。{IsTargeting:\n（付与量：{TotalChill:diff()}）|}",
   "BLEACHMOD-ICE_VORTEX_TOSHIRO.title": "氷の渦",

@@ -145,6 +145,6 @@
 
 アンコモン、スキル、1EN。敵1体に氷結5（強化後8）を付与。付与前の氷結5ごとに追加で3。氷消費なし。氷結10の敵には11（14）を付与し、合計21（24）。通常・big画像は blizzard_toshiro.png。実装済み、実機未確認。
 
-## 斬魄刀の解放（仕様確定・未実装）
+## 斬魄刀の解放（ZanpakutoReleaseToshiro / Zanpakuto Release・実機未確認）
 
-レア、スキル、Xエナジー。アイアンクラッドの「カスケード」と同じ効果で、山札の上からX枚（強化後はX＋1枚）のカードをプレイする。このカード自体は氷を消費・生成しない。画像は Google Drive の通常・big に `zanpakuto_release_toshiro.png` として保存済み。
+レア、スキル、Xエナジー。アイアンクラッドの「カスケード」と同じ効果で、山札の上からX枚（強化後はX＋1枚）のカードをプレイする。このカード自体は氷を消費・生成しない。画像は GitHub と Google Drive の通常・big に `zanpakuto_release_toshiro.png` として保存済み。
