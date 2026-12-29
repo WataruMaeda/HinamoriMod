@@ -8,12 +8,12 @@ using BleachMod.Hitsugaya.Powers;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 氷の拘束。1EN、敵1体に3ダメージと氷結5。強化で氷結8。氷消費なし。
+/// 氷の拘束。1EN、敵1体に5ダメージと氷結7。強化でダメージのみ8に増加。氷消費なし。
 /// </summary>
 public class IceRestraintToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(3m, ValueProp.Move), new DynamicVar("Chill", 5)];
+        [new DamageVar(5m, ValueProp.Move), new DynamicVar("Chill", 7)];
 
     public IceRestraintToshiro() : base(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy) { }
 
@@ -31,6 +31,6 @@ public class IceRestraintToshiro : HitsugayaModCard
 
     protected override void OnUpgrade()
     {
-        DynamicVars["Chill"].UpgradeValueBy(3m);
+        DynamicVars.Damage.UpgradeValueBy(3m);
     }
 }

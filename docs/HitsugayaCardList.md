@@ -34,9 +34,9 @@
 | 綾陣氷壁 | Skill | Common | 1→1 | 5→8ブロック、敵1体に脱力1、氷消費なし | C#・日英翻訳追加済・未検証（RyojinHyohekiToshiro、Ryojin Hyoheki） |
 | 虚像 | Skill | Common | 1→1 | 氷の人形5→8 | 人形生成実装済み・実機未確認 |
 | 奇襲 | Attack | Common | 1→1 | 氷の人形3→5、7→10ダメージ | 人形生成実装済み・実機未確認 |
-| 六衣氷結陣 | Attack | Uncommon | 2→2 | 単体10→14ダメージ、氷結10→15 | C#・日英翻訳追加済・未検証 |
-| 氷の五芒星 | Attack | Common | 2→2 | 単体12→15ダメージ、氷結6→7、氷消費なし | C#・日英翻訳追加済・未検証（IcePentagramToshiro、Ice Pentagram、画像未反映） |
-| 氷の拘束 | Attack | Common | 1→1 | 単体3ダメージ、氷結5→8、氷消費なし | C#・日英翻訳追加済・未検証（IceRestraintToshiro、Ice Restraint、画像未反映） |
+| 六衣氷結陣 | Attack | Uncommon | 2→2 | 単体12→15ダメージ、氷結10 | C#・日英翻訳追加済・未検証 |
+| 氷の五芒星 | Attack | Common | 2→2 | 単体15→18ダメージ、氷結8、氷消費なし | C#・日英翻訳追加済・未検証（IcePentagramToshiro、Ice Pentagram、画像未反映） |
+| 氷の拘束 | Attack | Common | 1→1 | 単体5→8ダメージ、氷結7、氷消費なし | C#・日英翻訳追加済・未検証（IceRestraintToshiro、Ice Restraint、画像未反映） |
 | 氷の奔流 | Attack | Common | 1→1 | 全体5→8ダメージ、全体氷結3、氷消費なし | C#・日英翻訳追加済・未検証（IceTorrentToshiro、Ice Torrent、画像未作成） |
 | 終わりだ | Attack | Uncommon | 1→1 | 単体5ダメージ、一時筋力減少5→7 | 実装済み・実機未確認（ItsOverToshiro、It's Over） |
 | 咄嗟の一撃 | Attack | Common | 1→1 | 単体9ダメージ、1→2枚ドロー後に手札1枚を選んで捨てる、氷消費なし | C#・日英翻訳追加済・未検証（ReflexiveStrikeToshiro、Reflexive Strike、画像未作成） |
@@ -92,7 +92,7 @@
 
 虚像（IllusionToshiro、Illusion）：Common、Skill、1EN、氷の人形5→8。奇襲（AmbushToshiro、Ambush）：Common、Attack、1EN、氷の人形3→5、単体7→10ダメージ。両カードのC#・日英翻訳追加。IceDollCmdで召喚・復活・HP増加を実装。奇襲は攻撃前に処理。ビルド成功、実機未確認。虚像画像Drive保存済み、奇襲画像未作成。
 
-六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体10→14ダメージ、氷結10→15、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選実装済み・実機未確認。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
+六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体12→15ダメージ、氷結10、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選実装済み・実機未確認。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
 
 帰ってきた力（ReturnedPowerToshiro、Returned Power）：Uncommon、Skill、2→1EN、氷を上限まで生成、1→2枚ドロー、廃棄なし。通常時は max(0, 最大容量−現在の氷) を生成。卍解・完成した卍解中は同じ差分を即時解放（1個7.5ブロック、保持氷不変、端数処理は共通仕様）。通常生成・ドロー・強化・日英翻訳、卍解・完成中の即時解放への接続を追加済み（合計後切り捨て）。リプレイ・同期・ビルド・実機確認はTODO。画像はGitHub通常・bigに配置済み。
 

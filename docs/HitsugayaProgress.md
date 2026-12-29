@@ -86,7 +86,7 @@
 
 虚像（IllusionToshiro、Illusion）：Common、Skill、1EN、氷の人形5→8。奇襲（AmbushToshiro、Ambush）：Common、Attack、1EN、氷の人形3→5、単体7→10ダメージ。両カードのC#・日英翻訳追加。IceDollCmdで召喚・復活・HP増加を実装。奇襲は攻撃前に処理。ビルド成功、実機未確認。虚像画像Drive保存済み、奇襲画像未作成。
 
-六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体10→14ダメージ、氷結10→15、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選実装済み・実機未確認。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
+六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体12→15ダメージ、氷結10、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選実装済み・実機未確認。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
 
 帰ってきた力（ReturnedPowerToshiro、Returned Power）：Uncommon、Skill、2→1EN、氷を上限まで生成、1→2枚ドロー、廃棄なし。通常時は max(0, 最大容量−現在の氷) を生成。卍解・完成した卍解中は同じ差分を即時解放（1個7.5ブロック、保持氷不変、端数処理は共通仕様）。通常生成・ドロー・強化・日英翻訳、卍解・完成中の即時解放への接続を追加済み（合計後切り捨て）。リプレイ・同期・ビルド・実機確認はTODO。画像はGitHub通常・bigに配置済み。
 
@@ -119,10 +119,10 @@ IcePower を非表示に設定。頭上のスロット・防御処理は維持�
 AttackIntent 経由の計算のみ冬の花火を除外。仲裁と実ダメージの軽減順は維持。実機で予告10→実ヒット9、複数ヒット、毒・火傷・自傷、スタック取得負荷と最適化によるフレーム省略の有無を確認する。ビルド未実施。
 
 ## 2026-12-27 氷の五芒星
-Common、Attack、2EN、単体12→15ダメージ、氷結6→7、氷消費・卍解条件なし。IcePentagramToshiro のC#・日英翻訳を追加。六衣氷結陣と同じ攻撃・氷結付与APIを使用。通常報酬への出現、強化表示、ビルド・実機未検証。画像 ice_pentagram_toshiro.png は未反映。
+Common、Attack、2EN、単体15→18ダメージ、氷結8、氷消費・卍解条件なし。IcePentagramToshiro のC#・日英翻訳を追加。六衣氷結陣と同じ攻撃・氷結付与APIを使用。通常報酬への出現、強化表示、ビルド・実機未検証。画像 ice_pentagram_toshiro.png は未反映。
 
 ## 2026-12-27 氷の拘束
-Common、Attack、1EN、単体3ダメージ、氷結5→8、氷消費・卍解条件なし。IceRestraintToshiro のC#・日英翻訳追加。氷の五芒星と同じAPIを使用。画像未反映、ビルド・実機未検証。
+Common、Attack、1EN、単体5→8ダメージ、氷結7、氷消費・卍解条件なし。IceRestraintToshiro のC#・日英翻訳追加。氷の五芒星と同じAPIを使用。画像未反映、ビルド・実機未検証。
 
 ## 2026-12-27 騙し討ち（実装済み・実機未確認）
 2EN。CalculatedDamageVar で生存中の人形の現在HP→最大HPを参照。人形不在・死亡時は攻撃しない。

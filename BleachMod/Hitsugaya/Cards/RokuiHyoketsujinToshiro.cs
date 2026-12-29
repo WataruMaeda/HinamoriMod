@@ -8,12 +8,12 @@ using BleachMod.Hitsugaya.Powers;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 六衣氷結陣。2EN、敵1体に10ダメージと氷結10。強化で14ダメージと氷結15。
+/// 六衣氷結陣。2EN、敵1体に12ダメージと氷結10。強化でダメージのみ15に増加。氷消費なし。
 /// </summary>
 public class RokuiHyoketsujinToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(10m, ValueProp.Move), new DynamicVar("Chill", 10)];
+        [new DamageVar(12m, ValueProp.Move), new DynamicVar("Chill", 10)];
 
     public RokuiHyoketsujinToshiro() : base(2, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
 
@@ -31,7 +31,6 @@ public class RokuiHyoketsujinToshiro : HitsugayaModCard
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(4m);
-        DynamicVars["Chill"].UpgradeValueBy(5m);
+        DynamicVars.Damage.UpgradeValueBy(3m);
     }
 }

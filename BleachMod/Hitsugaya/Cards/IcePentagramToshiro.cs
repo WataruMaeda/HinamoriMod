@@ -8,12 +8,12 @@ using BleachMod.Hitsugaya.Powers;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 氷の五芒星。2EN、敵1体に12ダメージと氷結6。強化で15ダメージと氷結7。氷消費なし。
+/// 氷の五芒星。2EN、敵1体に15ダメージと氷結8。強化でダメージのみ18に増加。氷消費なし。
 /// </summary>
 public class IcePentagramToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(12m, ValueProp.Move), new DynamicVar("Chill", 6)];
+        [new DamageVar(15m, ValueProp.Move), new DynamicVar("Chill", 8)];
 
     public IcePentagramToshiro() : base(2, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy) { }
 
@@ -32,6 +32,5 @@ public class IcePentagramToshiro : HitsugayaModCard
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(3m);
-        DynamicVars["Chill"].UpgradeValueBy(1m);
     }
 }
