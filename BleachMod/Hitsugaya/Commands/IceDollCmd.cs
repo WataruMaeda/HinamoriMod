@@ -1,4 +1,5 @@
 ﻿using BleachMod.Hitsugaya.Pets;
+using BleachMod.Hitsugaya.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -21,12 +22,13 @@ public static class IceDollCmd
             return;
         }
 
-        // DieForYouPower が死亡後も個体と肩代わり能力を保持する。復活時は再付与しない。
+        // 身代わりと氷の棘は死亡後も残る。復活時に初期値を重ねない。
         bool reviving = doll != null;
         if (doll == null)
         {
             doll = await PlayerCmd.AddPet<IceDoll>(owner);
             await PowerCmd.Apply<DieForYouPower>(context, doll, 1m, null, null);
+            await PowerCmd.Apply<IceThornsPower>(context, doll, 1m, null, null);
         }
 
         await CreatureCmd.SetMaxHp(doll, amount);
