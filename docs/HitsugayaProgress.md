@@ -275,3 +275,6 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 
 ## 違和感（UneaseToshiro）
 コモンの0ENスキル。2枚（強化後3枚）引いてから手札を1枚選んで捨てる。選択可能なカードがない場合は選択を省略。氷消費なし。日英翻訳と通常・bigの unease_toshiro.png を追加。ビルド・実機での手札満杯、ドロー禁止、自動使用、マルチ同期は未確認。
+
+## 捨て身の策（DesperateGambitToshiro）
+1EN・アンコモン・スキル。使用時の他の手札を廃棄し、廃棄札に移った枚数×4（強化後6）を IceDollCmd.Summon にまとめて渡す。0枚なら召喚しない。自身に廃棄なし。日英翻訳追加。画像 desperate_gambit_toshiro.png は後日追加。ビルド、廃棄時ドロー、召喚・復活、マルチ同期は実機未確認。

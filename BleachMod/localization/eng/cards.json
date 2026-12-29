@@ -206,6 +206,8 @@
   "BLEACHMOD-WINTER_FIREWORKS_TOSHIRO.description": "Reduce damage you receive by 1.",
   "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.title": "Ryojin Hyoheki",
   "BLEACHMOD-RYOJIN_HYOHEKI_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply 1 [gold]Weak[/gold].",
+  "BLEACHMOD-DESPERATE_GAMBIT_TOSHIRO.title": "Desperate Gambit",
+  "BLEACHMOD-DESPERATE_GAMBIT_TOSHIRO.description": "[gold]Exhaust[/gold] your hand.\nGain {IceDoll:diff()} [gold]Ice Doll[/gold] for each card exhausted.",
   "BLEACHMOD-ILLUSION_TOSHIRO.title": "Illusion",
   "BLEACHMOD-ILLUSION_TOSHIRO.description": "[gold]Ice Doll[/gold] {IceDoll:diff()}.",
   "BLEACHMOD-AMBUSH_TOSHIRO.title": "Ambush",
