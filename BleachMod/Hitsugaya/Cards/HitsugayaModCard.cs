@@ -20,6 +20,7 @@ public abstract class HitsugayaModCard(int cost, CardType type, CardRarity rarit
         return ResourceLoader.Exists(path) ? path : fallback;
     }
     public override string PortraitPath => Resolve("", "card.png".CardImagePath());
-    public override string CustomPortraitPath => Resolve("big/", "card.png".BigCardImagePath());
+    // 拡大版が未配置でも通常版の絵を使い、両方ない場合だけ拡大用の仮画像を表示する。
+    public override string CustomPortraitPath => Resolve("big/", Resolve("", "card.png".BigCardImagePath()));
     public override string BetaPortraitPath => Resolve("beta/", PortraitPath);
 }

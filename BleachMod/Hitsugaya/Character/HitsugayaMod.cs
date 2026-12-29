@@ -67,7 +67,7 @@ public class HitsugayaMod : PlaceholderCharacterModel
 
     public override string CustomIconTexturePath => "res://BleachMod/images/hitsugaya/character/hitsugaya_icon.png";
     public override string CustomMapMarkerPath => CustomIconTexturePath;
-    public override string CustomCharacterSelectIconPath => "res://BleachMod/images/hitsugaya/character/hitsugaya_icon_256.png";
+    public override string CustomCharacterSelectIconPath => "res://BleachMod/images/hitsugaya/character/hitsugaya_icon_preview.png";
     public override string CustomCharacterSelectLockedIconPath => "char_select_char_name_locked.png".CharacterUiPath();
 
     /// <summary>キャラクター選択画面の画像</summary>
