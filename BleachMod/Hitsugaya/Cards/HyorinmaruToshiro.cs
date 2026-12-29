@@ -11,12 +11,12 @@ using BleachMod.Hitsugaya.Powers;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 氷輪丸。1ENと氷1を消費し10ダメージ、氷結3（強化5）。EN無料・卍解・自動使用・リプレイでは氷を消費しない。
+/// 氷輪丸。1ENと氷1を消費し10ダメージ、氷結5（強化8）。EN無料・卍解・自動使用・リプレイでは氷を消費しない。
 /// </summary>
 public class HyorinmaruToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(10m, ValueProp.Move), new IceCostVar(), new DynamicVar("Chill", 3)];
+        [new DamageVar(10m, ValueProp.Move), new IceCostVar(), new DynamicVar("Chill", 5)];
 
     public HyorinmaruToshiro() : base(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy) { }
 
@@ -56,5 +56,5 @@ public class HyorinmaruToshiro : HitsugayaModCard
             await PowerCmd.Apply<ChillPower>(choiceContext, cardPlay.Target, DynamicVars["Chill"].BaseValue, Owner.Creature, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars["Chill"].UpgradeValueBy(2m);
+    protected override void OnUpgrade() => DynamicVars["Chill"].UpgradeValueBy(3m);
 }
