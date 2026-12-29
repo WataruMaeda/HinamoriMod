@@ -1,7 +1,7 @@
 {
   "BLEACHMOD-ICE_THORNS_POWER.title": "Ice Thorns",
-  "BLEACHMOD-ICE_THORNS_POWER.description": "Whenever the Ice Doll loses HP from an enemy, deal damage to that enemy equal to Ice Thorns and apply that much [gold]Chill[/gold].",
-  "BLEACHMOD-ICE_THORNS_POWER.smartDescription": "Whenever the Ice Doll loses HP from an enemy, deal [blue]{Amount}[/blue] damage to that enemy and apply [blue]{Amount}[/blue] [gold]Chill[/gold].",
+  "BLEACHMOD-ICE_THORNS_POWER.description": "Whenever an enemy causes HP loss, deal damage to that enemy equal to Ice Thorns and apply that much [gold]Chill[/gold]. Players also trigger this when blocking damage.",
+  "BLEACHMOD-ICE_THORNS_POWER.smartDescription": "Whenever {OnPlayer:you block damage or lose HP|the Ice Doll loses HP} from an enemy, deal [blue]{Amount}[/blue] damage to that enemy and apply [blue]{Amount}[/blue] [gold]Chill[/gold].",
   "BLEACHMOD-ICE_DOLL_GUARD.description": "[gold]Ice Doll[/gold] absorbs all unblocked attack damage.",
   "BLEACHMOD-CHANT_POWER.title": "Chant",
   "BLEACHMOD-CHANT_POWER.description": "Consumed when playing Hado or Bakudo cards.",

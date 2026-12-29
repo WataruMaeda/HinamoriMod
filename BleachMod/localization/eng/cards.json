@@ -207,7 +207,7 @@
   "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.title": "True Power of Hyorinmaru",
   "BLEACHMOD-TRUE_HYORINMARU_TOSHIRO.description": "Deal {Damage:diff()} damage.\nGenerate {Ice:diff()} [gold]Ice[/gold].\nApply {Chill:diff()} Chill.",
   "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.title": "Daiguren Hyorinmaru",
-  "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.description": "Enter [gold]Bankai[/gold]. Fill your Ice capacity.\nIf Upgraded, generated Bankai cards are also Upgraded.",
+  "BLEACHMOD-DAIGUREN_HYORINMARU_TOSHIRO.description": "Enter [gold]Bankai[/gold]. Fill your Ice capacity. Gain 3 [gold]Ice Thorns[/gold].\nIf Upgraded, generated Bankai cards are also Upgraded.",
   "BLEACHMOD-COMPLETED_BANKAI_TOSHIRO.title": "Completed Bankai",
   "BLEACHMOD-COMPLETED_BANKAI_TOSHIRO.description": "For the next 2 turns, deal 1.5 times Attack damage and gain 1.5 times Block.",
   "BLEACHMOD-AGED_TOSHIRO.title": "A Little Older",

@@ -1,7 +1,7 @@
 {
   "BLEACHMOD-ICE_THORNS_POWER.title": "氷の棘",
-  "BLEACHMOD-ICE_THORNS_POWER.description": "氷の人形が敵からHPダメージを受けるたび、その敵に棘の数だけダメージを与え、同じ数の[gold]氷結[/gold]を付与する。",
-  "BLEACHMOD-ICE_THORNS_POWER.smartDescription": "氷の人形が敵からHPダメージを受けるたび、その敵に[blue]{Amount}[/blue]ダメージを与え、[gold]氷結[/gold][blue]{Amount}[/blue]を付与する。",
+  "BLEACHMOD-ICE_THORNS_POWER.description": "敵からHPダメージを受けるたび、その敵に棘の数だけダメージと[gold]氷結[/gold]を与える。プレイヤーはブロック時も発動する。",
+  "BLEACHMOD-ICE_THORNS_POWER.smartDescription": "{OnPlayer:敵のダメージをブロックするか、敵からHPダメージを受ける|氷の人形が敵からHPダメージを受ける}たび、その敵に[blue]{Amount}[/blue]ダメージを与え、[gold]氷結[/gold][blue]{Amount}[/blue]を付与する。",
   "BLEACHMOD-ICE_DOLL_GUARD.description": "[gold]氷の人形[/gold]はブロックで防げなかったアタックダメージをすべて吸収する。",
   "BLEACHMOD-CHANT_POWER.title": "詠唱",
   "BLEACHMOD-CHANT_POWER.description": "破道・縛道の使用時に消費する。",
