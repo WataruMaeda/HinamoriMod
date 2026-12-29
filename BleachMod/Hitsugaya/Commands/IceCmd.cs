@@ -60,6 +60,8 @@ public static class IceCmd
             if (!RageActivePower.PreventsBlock(creature))
                 await CreatureCmd.GainBlock(creature,
                     new BlockVar(Math.Floor(amount * OperationMilleFeuillePower.PerIce(creature, 7.5m)), ValueProp.Unpowered), cardPlay);
+            if (creature.GetPower<HyorinmaruRoarPower>() is { } bankaiRoar)
+                await bankaiRoar.OnIceReleased(context, cardPlay, amount);
             return;
         }
 
@@ -70,5 +72,8 @@ public static class IceCmd
         var overflow = amount - stored;
         if (overflow > 0 && !RageActivePower.PreventsBlock(creature))
             await CreatureCmd.GainBlock(creature, new BlockVar(overflow * OperationMilleFeuillePower.PerIce(creature, 5m), ValueProp.Unpowered), cardPlay);
+        // 激昂はブロックだけを禁止する。超過分の解放は発生する。
+        if (overflow > 0 && creature.GetPower<HyorinmaruRoarPower>() is { } roar)
+            await roar.OnIceReleased(context, cardPlay, (int)overflow);
     }
 }

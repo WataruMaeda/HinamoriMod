@@ -281,3 +281,6 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 
 ## コモンスキル追加（表示名は仮）
 戦況把握（1EN、5→8ブロック後に2枚引く）、見切り（0EN、4→7ブロック）、氷の鎧（1EN、4→7＋保持氷×2）。氷の鎧は氷を消費せず、合計にブロック補正を一度適用。日英翻訳追加。画像は battlefield_awareness_toshiro.png、parry_toshiro.png、ice_armor_toshiro.png が未追加。ビルド、実機でのドロー・敏捷・卍解中の補正は未確認。
+
+## 氷輪丸の共鳴・氷輪丸の咆哮
+カード・パワー各2種と日英翻訳を追加。共鳴は AfterCardPlayed で所有者のパワー使用に反応し、今回の共鳴の加算分を除く。咆哮は IceCmd.Generate で超過・即時解放時のみ発動。カード画像未追加、パワーは共通の氷アイコンを仮使用。ビルド、リプレイ、自動使用、マルチの抽選同期、撃破時の再抽選は実機未確認。
