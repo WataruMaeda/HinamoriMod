@@ -300,3 +300,16 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 
 ## 氷の還元（IceReclamationToshiro）
 レアスキル、2→1EN、廃棄。生存中の自分の人形の現在HPを半分にして切り捨て、破壊後に本人を回復。二重の備えの復活より前に回復量を確定。HP1でも破壊し回復は0。日英翻訳追加。画像 ice_reclamation_toshiro.png は未追加。ビルド、復活、マルチ同期、自動使用時の挙動は未確認。
+
+## アタック5種・スキル4種追加
+- 氷壁の反撃（IceWallCounterToshiro）
+- 渾身の一撃（MightyBlowToshiro）
+- 氷雪の嵐（SnowstormToshiro）
+- 一刀両断（CleaveInTwoToshiro）
+- 瞬間凍結（FlashFreezeToshiro）
+- 仕切り直し（RegroupToshiro）
+- 凍てつく風（FreezingWindToshiro）
+- 蘇る記憶（RevivedMemoryToshiro）
+- 精巧な氷像（IntricateIceSculptureToshiro）
+
+日英翻訳とカード本体を追加。画像は未追加。仕切り直しは DiscardAndDraw で手札を一括処理し、引き直し後にスライを解決。蘇る記憶は廃棄札を1枚選んで本体の AutoPlay で使用し、自身に廃棄なし。精巧な氷像はレア・3EN・保留で召喚後の最大HPまで回復。ビルド、ブロック参照の表示、スライ複数枚、廃棄札の選択と使用後の移動、復活・マルチ同期は実機未確認。
