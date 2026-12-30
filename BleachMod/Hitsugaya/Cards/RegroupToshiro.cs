@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>仕切り直し。1EN。手札をすべて捨て、同じ枚数引く。強化で0EN。</summary>
+/// <summary>無言の誓い。1EN。手札をすべて捨て、同じ枚数引く。強化で0EN。</summary>
 public class RegroupToshiro : HitsugayaModCard
 {
     public RegroupToshiro() : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self) { }

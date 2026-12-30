@@ -185,7 +185,7 @@
   "BLEACHMOD-CLEAVE_IN_TWO_TOSHIRO.description": "敵1体に{Damage:diff()}ダメージを与える。",
   "BLEACHMOD-FLASH_FREEZE_TOSHIRO.title": "瞬間凍結",
   "BLEACHMOD-FLASH_FREEZE_TOSHIRO.description": "敵1体に{Damage:diff()}ダメージを与え、氷結{Chill:diff()}を付与する。",
-  "BLEACHMOD-REGROUP_TOSHIRO.title": "仕切り直し",
+  "BLEACHMOD-REGROUP_TOSHIRO.title": "無言の誓い",
   "BLEACHMOD-REGROUP_TOSHIRO.description": "手札をすべて捨て、捨てた枚数分カードを引く。",
   "BLEACHMOD-FREEZING_WIND_TOSHIRO.title": "凍てつく風",
   "BLEACHMOD-FREEZING_WIND_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。敵1体に氷結{Chill:diff()}を付与する。",
