@@ -177,7 +177,7 @@
   "BLEACHMOD-RECKLESS_STRIKE_TOSHIRO.description": "自身にブロック不可の{SelfDamage:diff()}ダメージを与える。\n敵1体に{Damage:diff()}ダメージを与える。",
   "BLEACHMOD-ICE_WALL_COUNTER_TOSHIRO.title": "警告",
   "BLEACHMOD-ICE_WALL_COUNTER_TOSHIRO.description": "現在の[gold]ブロック[/gold]に等しいダメージを与える（{CalculatedDamage:diff()}）。",
-  "BLEACHMOD-MIGHTY_BLOW_TOSHIRO.title": "渾身の一撃",
+  "BLEACHMOD-MIGHTY_BLOW_TOSHIRO.title": "竜霰架の一撃",
   "BLEACHMOD-MIGHTY_BLOW_TOSHIRO.description": "敵1体に{Damage:diff()}ダメージを与える。",
   "BLEACHMOD-SNOWSTORM_TOSHIRO.title": "氷雪の嵐",
   "BLEACHMOD-SNOWSTORM_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。",

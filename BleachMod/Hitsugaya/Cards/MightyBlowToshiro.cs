@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>渾身の一撃。3EN。敵1体に32ダメージ。強化で42。</summary>
+/// <summary>竜霰架の一撃。3EN。敵1体に32ダメージ。強化で42。</summary>
 public class MightyBlowToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>

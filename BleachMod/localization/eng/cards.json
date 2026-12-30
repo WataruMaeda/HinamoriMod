@@ -177,7 +177,7 @@
   "BLEACHMOD-RECKLESS_STRIKE_TOSHIRO.description": "Deal {SelfDamage:diff()} unblockable damage to yourself.\nDeal {Damage:diff()} damage.",
   "BLEACHMOD-ICE_WALL_COUNTER_TOSHIRO.title": "Warning",
   "BLEACHMOD-ICE_WALL_COUNTER_TOSHIRO.description": "Deal damage equal to your current [gold]Block[/gold] ({CalculatedDamage:diff()}).",
-  "BLEACHMOD-MIGHTY_BLOW_TOSHIRO.title": "Mighty Blow",
+  "BLEACHMOD-MIGHTY_BLOW_TOSHIRO.title": "Ryusenka Strike",
   "BLEACHMOD-MIGHTY_BLOW_TOSHIRO.description": "Deal {Damage:diff()} damage.",
   "BLEACHMOD-SNOWSTORM_TOSHIRO.title": "Snowstorm",
   "BLEACHMOD-SNOWSTORM_TOSHIRO.description": "Deal {Damage:diff()} damage to ALL enemies.",

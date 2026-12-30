@@ -303,7 +303,7 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 
 ## アタック5種・スキル4種追加
 - 警告（IceWallCounterToshiro）
-- 渾身の一撃（MightyBlowToshiro）
+- 竜霰架の一撃（MightyBlowToshiro）
 - 氷雪の嵐（SnowstormToshiro）
 - 一刀両断（CleaveInTwoToshiro）
 - 瞬間凍結（FlashFreezeToshiro）
