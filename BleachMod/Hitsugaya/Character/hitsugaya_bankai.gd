@@ -1,6 +1,8 @@
 extends "res://BleachMod/Hitsugaya/Character/hitsugaya_combat_sprite.gd"
 
+@export var completed_frames: SpriteFrames
 @onready var bankai: AnimatedSprite2D = $"../BankaiSprite"
+@onready var standard_frames := bankai.sprite_frames
 var active := false
 var dead := false
 var rescue: Tween
@@ -29,11 +31,15 @@ func _ready() -> void:
     animation_changed.connect(_forward_motion)
     bankai.animation_finished.connect(_finish_bankai_motion)
 
-func set_bankai(enabled: bool, initial := false) -> void:
-    if dead or active == enabled:
+func set_bankai(enabled: bool, completed: bool, initial := false) -> void:
+    var frames := completed_frames if completed else standard_frames
+    # 完成直後の通常卍解の削除通知では変身を再開しない。
+    if dead or (active == enabled and (not enabled or bankai.sprite_frames == frames)):
         return
     active = enabled
     if active:
+        bankai.stop()
+        bankai.sprite_frames = frames
         hide()
         bankai.show()
         bankai.play(&"idle" if initial else &"transform")
@@ -53,13 +59,13 @@ func on_death() -> void:
     elif bankai.animation != &"destroy":
         bankai.play(&"destroy")
 
-func on_revive(enabled: bool) -> void:
+func on_revive(enabled: bool, completed: bool) -> void:
     dead = false
     bankai.stop()
     bankai.hide()
     show()
     play(&"idle")
-    set_bankai(enabled, true)
+    set_bankai(enabled, completed, true)
 
 func _forward_motion() -> void:
     if animation == &"die":

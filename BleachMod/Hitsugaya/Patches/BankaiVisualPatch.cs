@@ -21,18 +21,20 @@ internal static class BankaiVisualPatch
             !sprite.HasMethod("set_bankai"))
             return;
 
+        bool IsCompleted() => creature.GetPower<CompletedBankaiPower>() != null;
+
         void UpdateForm(PowerModel power)
         {
             // 完成への移行では二つのパワーが一時的に共存する。
             if (power is BankaiPower or CompletedBankaiPower)
-                sprite.Call("set_bankai", IceCmd.IsBankai(player));
+                sprite.Call("set_bankai", IceCmd.IsBankai(player), IsCompleted());
         }
 
         void OnDeath(Creature _) => sprite.Call("on_death");
-        void OnRevive(Creature _) => sprite.Call("on_revive", IceCmd.IsBankai(player));
+        void OnRevive(Creature _) => sprite.Call("on_revive", IceCmd.IsBankai(player), IsCompleted());
 
         if (creature.IsAlive)
-            sprite.Call("set_bankai", IceCmd.IsBankai(player), true);
+            sprite.Call("set_bankai", IceCmd.IsBankai(player), IsCompleted(), true);
         creature.PowerApplied += UpdateForm;
         creature.PowerRemoved += UpdateForm;
         creature.Died += OnDeath;
