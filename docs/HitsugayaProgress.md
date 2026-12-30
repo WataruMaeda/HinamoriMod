@@ -306,7 +306,7 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 - 竜霰架の一撃（MightyBlowToshiro）
 - 氷雪の嵐（SnowstormToshiro）
 - 一刀両断（CleaveInTwoToshiro）
-- 瞬間凍結（FlashFreezeToshiro）
+- 氷結の刃（FlashFreezeToshiro）
 - 無言の誓い（RegroupToshiro）
 - 凍てつく風（FreezingWindToshiro）
 - 守りたかったもの（RevivedMemoryToshiro）

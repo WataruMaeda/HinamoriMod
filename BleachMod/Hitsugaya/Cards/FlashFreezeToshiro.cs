@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>瞬間凍結。1EN。敵1体に6ダメージと氷結5。強化で9ダメージと氷結7。スライ。</summary>
+/// <summary>氷結の刃。1EN。敵1体に6ダメージと氷結5。強化で9ダメージと氷結7。スライ。</summary>
 public class FlashFreezeToshiro : HitsugayaModCard
 {
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Sly];

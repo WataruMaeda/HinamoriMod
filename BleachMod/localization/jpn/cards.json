@@ -183,7 +183,7 @@
   "BLEACHMOD-SNOWSTORM_TOSHIRO.description": "敵全体に{Damage:diff()}ダメージを与える。",
   "BLEACHMOD-CLEAVE_IN_TWO_TOSHIRO.title": "一刀両断",
   "BLEACHMOD-CLEAVE_IN_TWO_TOSHIRO.description": "敵1体に{Damage:diff()}ダメージを与える。",
-  "BLEACHMOD-FLASH_FREEZE_TOSHIRO.title": "瞬間凍結",
+  "BLEACHMOD-FLASH_FREEZE_TOSHIRO.title": "氷結の刃",
   "BLEACHMOD-FLASH_FREEZE_TOSHIRO.description": "敵1体に{Damage:diff()}ダメージを与え、氷結{Chill:diff()}を付与する。",
   "BLEACHMOD-REGROUP_TOSHIRO.title": "無言の誓い",
   "BLEACHMOD-REGROUP_TOSHIRO.description": "手札をすべて捨て、捨てた枚数分カードを引く。",
