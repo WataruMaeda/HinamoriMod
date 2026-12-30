@@ -3,7 +3,7 @@
   "name": "Bleach Mod",
   "author": "Nasitaro",
   "description": "BLEACH character mod",
-  "version": "v0.1.0",
+  "version": "v1.2.0",
   "min_game_version": "0.107.0",
   "has_pck": true,
   "has_dll": true,
