@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 捨て身の一撃。0EN。自身にブロック不可の2ダメージを与え、敵1体に10ダメージ。
+/// 藍染.....！。0EN。自身にブロック不可の2ダメージを与え、敵1体に10ダメージ。
 /// 強化で敵へのダメージのみ14に増加する。
 /// </summary>
 public class RecklessStrikeToshiro : HitsugayaModCard
