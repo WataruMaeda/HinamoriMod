@@ -82,5 +82,8 @@
   "BLEACHMOD-FROST_CRYSTAL.flavor": "小さな結晶が次の結晶を呼ぶ。",
   "BLEACHMOD-AMANATTO.title": "甘納豆",
   "BLEACHMOD-AMANATTO.description": "休憩所を訪れるたび、最大HPを3増やす。",
-  "BLEACHMOD-AMANATTO.flavor": "休憩には、甘いものを少し。"
+  "BLEACHMOD-AMANATTO.flavor": "休憩には、甘いものを少し。",
+  "BLEACHMOD-ESSENCE_OF_HYORINMARU.title": "氷輪丸の真髄",
+  "BLEACHMOD-ESSENCE_OF_HYORINMARU.description": "氷スロットが追加で3個増える。戦闘開始時、氷スロットをすべて満たす。毎ターン開始時、空きがあれば氷1を生成する。",
+  "BLEACHMOD-ESSENCE_OF_HYORINMARU.flavor": "鍔を巡る氷龍が、静かに目を覚ます。"
 }

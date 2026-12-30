@@ -48,6 +48,7 @@ public static class IceCmd
     public static int Capacity(Player player) => 1 +
         (player.Relics.OfType<CrystalNecklace>().Any() ? 1 : 0) +
         (player.Relics.OfType<HyorinmaruGuard>().Any() ? HyorinmaruGuard.ExtraCapacity : 0) +
+        (player.Relics.OfType<EssenceOfHyorinmaru>().Any() ? EssenceOfHyorinmaru.AdditionalSlots : 0) +
         (player.Creature.GetPower<IceCapacityPower>()?.Amount ?? 0);
 
     private static async Task OnRelease(PlayerChoiceContext context, Player player, CardPlay play, int count)
