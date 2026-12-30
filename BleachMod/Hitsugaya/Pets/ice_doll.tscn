@@ -1,0 +1,109 @@
+[gd_scene load_steps=33 format=3]
+
+[ext_resource type="Script" path="res://BleachMod/Hitsugaya/Character/hitsugaya_combat_sprite.gd" id="combat_script"]
+
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/idle_00.png" id="idle0"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/idle_01.png" id="idle1"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/idle_02.png" id="idle2"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/idle_03.png" id="idle3"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/idle_04.png" id="idle4"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/idle_05.png" id="idle5"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/idle_06.png" id="idle6"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/idle_07.png" id="idle7"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/hurt_00.png" id="hurt0"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/hurt_01.png" id="hurt1"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/hurt_02.png" id="hurt2"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/hurt_03.png" id="hurt3"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/hurt_04.png" id="hurt4"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/hurt_05.png" id="hurt5"]
+
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_00.png" id="death00"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_01.png" id="death01"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_02.png" id="death02"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_03.png" id="death03"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_04.png" id="death04"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_05.png" id="death05"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_06.png" id="death06"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_07.png" id="death07"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_08.png" id="death08"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_09.png" id="death09"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_10.png" id="death10"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_11.png" id="death11"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_12.png" id="death12"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_13.png" id="death13"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_14.png" id="death14"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/icedoll/death_15.png" id="death15"]
+
+[sub_resource type="SpriteFrames" id="DollFrames"]
+animations = [{
+"frames": [{ "duration": 1.0, "texture": ExtResource("idle0") },
+{ "duration": 1.0, "texture": ExtResource("idle1") },
+{ "duration": 1.0, "texture": ExtResource("idle2") },
+{ "duration": 1.0, "texture": ExtResource("idle3") },
+{ "duration": 1.0, "texture": ExtResource("idle4") },
+{ "duration": 1.0, "texture": ExtResource("idle5") },
+{ "duration": 1.0, "texture": ExtResource("idle6") },
+{ "duration": 1.0, "texture": ExtResource("idle7") }],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}, {
+"frames": [{ "duration": 1.0, "texture": ExtResource("hurt0") },
+{ "duration": 1.0, "texture": ExtResource("hurt1") },
+{ "duration": 1.0, "texture": ExtResource("hurt2") },
+{ "duration": 1.0, "texture": ExtResource("hurt3") },
+{ "duration": 1.0, "texture": ExtResource("hurt4") },
+{ "duration": 1.0, "texture": ExtResource("hurt5") }],
+"loop": false,
+"name": &"hurt",
+"speed": 12.0
+}, {
+"frames": [
+{ "duration": 1.0, "texture": ExtResource("death00") },
+{ "duration": 1.0, "texture": ExtResource("death01") },
+{ "duration": 1.0, "texture": ExtResource("death02") },
+{ "duration": 1.0, "texture": ExtResource("death03") },
+{ "duration": 1.0, "texture": ExtResource("death04") },
+{ "duration": 1.0, "texture": ExtResource("death05") },
+{ "duration": 1.0, "texture": ExtResource("death06") },
+{ "duration": 1.0, "texture": ExtResource("death07") },
+{ "duration": 1.0, "texture": ExtResource("death08") },
+{ "duration": 1.0, "texture": ExtResource("death09") },
+{ "duration": 1.0, "texture": ExtResource("death10") },
+{ "duration": 1.0, "texture": ExtResource("death11") },
+{ "duration": 1.0, "texture": ExtResource("death12") },
+{ "duration": 1.0, "texture": ExtResource("death13") },
+{ "duration": 1.0, "texture": ExtResource("death14") },
+{ "duration": 1.0, "texture": ExtResource("death15") }],
+"loop": false,
+"name": &"die",
+"speed": 12.0
+}]
+
+[node name="IceDoll" type="Node2D"]
+
+[node name="Visuals" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="DollSprite" type="AnimatedSprite2D" parent="Visuals"]
+position = Vector2(0, -68.5)
+scale = Vector2(0.35, 0.35)
+sprite_frames = SubResource("DollFrames")
+animation = &"idle"
+autoplay = "idle"
+script = ExtResource("combat_script")
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+offset_left = -48.0
+offset_top = -135.0
+offset_right = 48.0
+mouse_filter = 2
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -68)
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -162)

@@ -1,4 +1,4 @@
-# HinamoriMod
+# BleachMod
 
 BLEACHの雛森桃をモチーフにした **Slay the Spire 2** 用MODの開発リポジトリです。
 
@@ -26,12 +26,16 @@ BLEACHの雛森桃をモチーフにした **Slay the Spire 2** 用MODの開発�
 
 ## 主なコード
 
-- `HinamoriModCode/Cards/` — 雛森カードと共通の詠唱処理
-- `HinamoriModCode/Powers/` — 独自パワー
-- `HinamoriModCode/Relics/` — 独自レリック
-- `HinamoriModCode/Patches/` — Harmonyパッチ
-- `HinamoriModCode/MainFile.cs` — MOD初期化
-- `HinamoriMod/localization/` — ローカライズ
+C# は BleachMod 配下で管理します。MOD ID、アセンブリ名、Godot のリソースルートは BleachMod です。旧 ID のセーブ互換性は未確認です。
+
+- `BleachMod/Hitsugaya/` — 日番谷のキャラクター、カード、パワー、レリックなど
+
+- `BleachMod/Hinamori/Cards/` — 雛森カードと共通の詠唱処理
+- `BleachMod/Hinamori/Powers/` — 独自パワー
+- `BleachMod/Hinamori/Relics/` — 独自レリック
+- `BleachMod/Hinamori/Patches/` — Harmonyパッチ
+- `BleachMod/Shared/MainFile.cs` — MOD初期化
+- `BleachMod/localization/` — ローカライズ
 
 ## ブランチについて
 

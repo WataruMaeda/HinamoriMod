@@ -1,4 +1,4 @@
-# HinamoriMod — AI 開発エージェント向け手順書
+# BleachMod — AI 開発エージェント向け手順書
 
 このファイルは、雛森桃をモチーフにした **Slay the Spire 2 MOD** の開発を、新しい会話・別のAIエージェントでも安全に引き継ぐための入口です。ユーザーがMODの開発・画像作成・画像加工・ZIP化を依頼したら、**作業前にこのファイルを読み、以下の順序でリポジトリの現状を確認**してください。過去の会話の記憶より、指定ブランチの実ファイルを優先します。
 
@@ -19,7 +19,7 @@
 3. **`WataruMaeda/Sts2BaseData` の `main` ブランチにある `GameReference/README.md`** を読み、調査済みAPI・処理フローの索引を把握する。
 4. **`GameReference/GameVersion.md`** で解析した `sts2.dll` のビルド番号・SHA-256・解析日時を確認する。現行ゲームDLLとの一致は別途検証が必要。記載されたバージョンでの静的解析結果を最新版の保証として扱わない。
 5. 依頼内容に応じ、**`GameReference/API/`、`GameReference/Mechanics/`、`GameReference/Powers/`** の該当ファイルを読む。全ファイルを無条件に読み込む必要はない。
-6. **指定ブランチの実コード**（例: `HinamoriModCode/Cards/`、`Powers/`、`Relics/`、`Patches/`、`MainFile.cs`）と、必要なローカライズ（`HinamoriMod/localization/`）を確認する。
+6. **指定ブランチの実コード**（例: `BleachMod/Hinamori/Cards/`、`Powers/`、`Relics/`、`Patches/`、`MainFile.cs`）と、必要なローカライズ（`BleachMod/localization/`）を確認する。
 7. 変更前に影響範囲・既存の無料化、リプレイ、自動プレイ、詠唱・火種・火傷との相互作用を確認する。
 8. 実装後、可能な範囲でビルド・テストを行い、未実施の検証は明確に未実施と報告する。GitHub上のソース閲覧だけで「ビルド成功」「ゲーム内動作確認済み」と言わない。
 
@@ -42,21 +42,21 @@
 ## 4. 実装上の重要な既存仕様
 
 ### 詠唱・カード使用
-- 基本処理: `HinamoriModCode/Cards/HinamoriModCard.cs` の `EffectiveChantCost`、`IsPlayable`、`SpendChant` を確認する。
+- 基本処理: `BleachMod/Hinamori/Cards/HinamoriModCard.cs` の `EffectiveChantCost`、`IsPlayable`、`SpendChant` を確認する。
 - リプレイでは詠唱を再消費しない（`CardPlay.IsFirstInSeries`）。
 - 騒乱（Mayhem）などの自動プレイは `CardPlay.IsAutoPlay` が true なら通常の詠唱消費を省略する。
-- **虚無化（Void Form）** は手動プレイのEN・スター無料化であり、`IsAutoPlay` は false。詠唱無料化は `VoidFormPower.TryModifyEnergyCostInCombatLate` の適用判定を用い、`CardModel.SpendResources` 直前に Harmony Prefix で記録する。参照: `GameReference/Powers/VoidFormPower.md`、`GameReference/Mechanics/CostCalculation.md`、`HinamoriModCode/Patches/CaptureVoidFormResourcePaymentPatch.cs`。
+- **虚無化（Void Form）** は手動プレイのEN・スター無料化であり、`IsAutoPlay` は false。詠唱無料化は `VoidFormPower.TryModifyEnergyCostInCombatLate` の適用判定を用い、`CardModel.SpendResources` 直前に Harmony Prefix で記録する。参照: `GameReference/Powers/VoidFormPower.md`、`GameReference/Mechanics/CostCalculation.md`、`BleachMod/Hinamori/Patches/CaptureVoidFormResourcePaymentPatch.cs`。
 - **黒棺**（`BlackCoffinMomo`）は固定詠唱コストを持たず、独自に現在の詠唱を全消費し、リプレイでは初回の消費量を再利用する。一般的な無料化の変更でこの仕様を暗黙に変更しない。
 - Xコストの虚無化対応は上記実装で対象外。根拠なしに対応済みと主張しない。
 
 ### 火種・火傷
 - 火種（Ember）は戦闘中に蓄積する設計。火種獲得や参照の処理は現在のコードを優先して確認する。
-- 火傷（BurnPower）は対象のターン開始時にスタック数に等しいHPダメージ、対象のターン終了時にスタックを1減らす。火傷中の攻撃ダメージは25%減（脱力と乗算）。変更時は `HinamoriModCode/Powers/BurnPower.cs` の実装を確認する。
+- 火傷（BurnPower）は対象のターン開始時にスタック数に等しいHPダメージ、対象のターン終了時にスタックを1減らす。火傷中の攻撃ダメージは25%減（脱力と乗算）。変更時は `BleachMod/Hinamori/Powers/BurnPower.cs` の実装を確認する。
 - 鬼道の独自コスト、無料化、火種・火傷、複数ヒット、全体攻撃、リプレイ、ターン開始・終了処理は互いに影響するため、単独のカードだけでなく関連フックも確認する。
 
 ### レリック・パッチ
-- レリック実装は `HinamoriModCode/Relics/`、Harmonyパッチは `HinamoriModCode/Patches/` を参照する。
-- `HinamoriModCode/MainFile.cs` の `Initialize()` が `harmony.PatchAll(assembly)` を実行する。
+- レリック実装は `BleachMod/Hinamori/Relics/`、Harmonyパッチは `BleachMod/Hinamori/Patches/` を参照する。
+- `BleachMod/Shared/MainFile.cs` の `Initialize()` が `harmony.PatchAll(assembly)` を実行する。
 - Harmonyで本体メソッドを変更する場合、DLLで正確な対象シグネチャとタイミングを確認する。マルチプレイやゲーム更新時の影響にも注意する。
 
 ## 5. 作業と検証の基本手順
@@ -88,12 +88,12 @@
 
 ## 8. 状態異常・パワーアイコンの画像制作規格
 
-- **火傷（BurnPower）の表示確認済み基準:** `HinamoriMod/images/icons/burn_icon.png`。2026-11-23にユーザーがゲーム画面で視認性を確認した、**64×64 px・背景透過PNG版**を基準とする。
+- **火傷（BurnPower）の表示確認済み基準:** `BleachMod/images/hinamori/icons/burn_icon.png`。2026-11-23にユーザーがゲーム画面で視認性を確認した、**64×64 px・背景透過PNG版**を基準とする。
 - **今後新規作成する状態異常・パワーアイコンも原則64×64 pxのRGBA透過PNGで出力する。** 高解像度の制作元を残す場合は別ファイルとし、ゲームで参照する画像は64×64版を用意する。
 - 炎などの**主要な絵柄はキャンバスの約80〜90%を占める**ようにする。大きな透明余白、薄い半透明背景、不要な黒背景を残さない。
 - 64×64に縮小しても一目で区別できるよう、シルエットを明瞭にし、細すぎる装飾や暗すぎる縁取りを避ける。火傷は紫炎、火種は別デザインとして区別する。
 - 出力前にアルファチャンネル・余白・縮小後の視認性を確認し、**実際のゲームUIに近い小サイズでプレビュー**する。画像ファイルの寸法が64×64でも絵柄が小さい場合は不合格。
-- この64×64規格は**状態異常・パワーアイコン専用**。キャラクターアニメーション画像（439×439）の規格とは混同しない。キャラクター側は `HinamoriMod/images/character/IMAGE_STANDARD.md` に従う。
+- この64×64規格は**状態異常・パワーアイコン専用**。キャラクターアニメーション画像（439×439）の規格とは混同しない。キャラクター側は `BleachMod/images/hinamori/character/IMAGE_STANDARD.md` に従う。
 - 表示確認済みの基準画像を変更する場合は、見た目の大きさを維持する。表示領域・リソース参照の実装変更は必要性を確認してから行う。
 
 ## 9. カードイラストの制作・保存規格
@@ -111,9 +111,9 @@
 - ZIP化はユーザーが明示的に依頼した場合のみ行う。その場合は以下の構造で同一PNGを2箇所に格納する。
 
 ```text
-HinamoriMod/
+BleachMod/
   images/
-    card_portraits/
+    {hinamori または hitsugaya}/card_portraits/
       {カードID}.png
       big/
         {カードID}.png
@@ -171,3 +171,27 @@ HinamoriMod/
 - パッチ・共通処理は対象API、介入するタイミング、目的、必要な例外を記載する。単純なプロパティや自明な代入に逐一コメントを付けない。
 - メソッドコメントは非自明な契約、処理順、状態管理、リプレイ・マルチプレイ等の注意点を中心とする。既存の有用な理由説明は維持する。
 - コメントのみの整理では実行コード、識別子、ローカライズを変更しない。実装と矛盾するコメントは現行実装を確認して修正する。
+
+
+## 12. 日番谷冬獅郎の設計資料管理
+
+日番谷の作業前に `docs/HitsugayaSpec.md`、`docs/HitsugayaCardList.md`、`docs/HitsugayaRelicList.md`、`docs/HitsugayaPotionList.md` を対象作業ブランチから確認する。仕様確定・変更の都度、該当資料を更新してコミットする。確定・検討中・未実装・検証済みを区別し、未確定事項を推測で確定しない。設計段階ではこれらを仕様の参照先とし、実装後はコード・ローカライズとの整合を確認する。既存雛森の仕様は維持する。
+
+
+## 13. キャラクター追加の進捗管理
+
+新規キャラクターの開発は `docs/CharacterDevelopmentFlow.md` に従い、キャラクター別進捗表を作成する。雛森は `docs/HinamoriProgress.md`、日番谷は `docs/HitsugayaProgress.md` を作業前に確認し、実装・検証の都度同じ作業ブランチで更新する。「次へ」等の指示では進捗表の次の作業を参照する。未検証を完了扱いしない。
+
+
+## 14. 本体ソース未提供期間の開発
+
+本体API・挙動が既存資料から確認できない場合は推測で実装せず、該当C#に TODO（必要なAPI、未実装の効果、検証条件）を残し、キャラクター別進捗表にも記録する。ユーザーが本体ソースを提供できるようになるまでは追加提出を都度求めず、確認済みの範囲で他の開発を継続する。TODOを実装済み・検証済みと扱わない。
+
+
+## 15. キャラクター間の実装分離・既存処理の保護
+
+- 日番谷の開発は原則 `BleachMod/Hitsugaya/` 内で完結させる。必要な日番谷専用ローカライズ・画像・設計資料の追加は許可するが、既存キャラクターの項目は変更しない。
+- 日番谷の開発を理由に雛森の既存コード・仕様・挙動を変更しない。既存処理の流用を目的とした共通化、リファクタリング、既存パッチへの分岐追加も無断で行わない。
+- 共通処理や既存キャラクターの変更が必要な場合は、変更理由・対象ファイル・影響範囲・代替案を事前に提示し、ユーザーの明示的な承認を得てから変更する。
+- 効果未確定のカード・レリック等は実装・初期所持設定を行わない。他キャラクターと同じ効果だと推測して確定しない。仕様書とユーザーの最新指示が矛盾する場合は最新指示を優先し、資料を修正する。
+- 作業前後に変更対象を確認し、対象外キャラクターのコードやローカライズに意図しない差分がないことを確認する。未確認の検証は明示する。
