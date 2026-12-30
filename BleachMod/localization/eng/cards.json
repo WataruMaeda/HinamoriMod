@@ -194,7 +194,7 @@
   "BLEACHMOD-REVIVED_MEMORY_TOSHIRO.title": "What I Wanted to Protect",
   "BLEACHMOD-REVIVED_MEMORY_TOSHIRO.description": "Choose 1 card from your Exhaust Pile and play it for free.",
   "BLEACHMOD-REVIVED_MEMORY_TOSHIRO.selectionScreenPrompt": "Choose a card from your Exhaust Pile to play.",
-  "BLEACHMOD-INTRICATE_ICE_SCULPTURE_TOSHIRO.title": "Intricate Ice Sculpture",
+  "BLEACHMOD-INTRICATE_ICE_SCULPTURE_TOSHIRO.title": "A False End",
   "BLEACHMOD-INTRICATE_ICE_SCULPTURE_TOSHIRO.description": "Gain {IceDoll:diff()} [gold]Ice Doll[/gold], then fully heal your Ice Doll.",
   "BLEACHMOD-ICE_PEBBLE_TOSHIRO.title": "Ice Pebble",
   "BLEACHMOD-ICE_PEBBLE_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold].",

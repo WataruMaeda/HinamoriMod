@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>精巧な氷像。3EN。氷の人形を8得てから全回復する。強化で12。保留。</summary>
+/// <summary>偽りの最後。3EN。氷の人形を8得てから全回復する。強化で12。保留。</summary>
 public class IntricateIceSculptureToshiro : HitsugayaModCard
 {
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Retain];

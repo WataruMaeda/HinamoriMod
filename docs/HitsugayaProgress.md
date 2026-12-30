@@ -310,9 +310,9 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 - 無言の誓い（RegroupToshiro）
 - 迫り来る脅威（FreezingWindToshiro、通常・拡大画像はDrive保存済み、GitHub未追加）
 - 守りたかったもの（RevivedMemoryToshiro）
-- 精巧な氷像（IntricateIceSculptureToshiro）
+- 偽りの最後（IntricateIceSculptureToshiro、通常・拡大画像はDrive保存済み、GitHub未追加）
 
-日英翻訳とカード本体を追加。画像は未追加。無言の誓いは DiscardAndDraw で手札を一括処理し、引き直し後にスライを解決。守りたかったものは廃棄札を1枚選んで本体の AutoPlay で使用し、自身に廃棄なし。精巧な氷像はレア・3EN・保留で召喚後の最大HPまで回復。ビルド、ブロック参照の表示、スライ複数枚、廃棄札の選択と使用後の移動、復活・マルチ同期は実機未確認。
+日英翻訳とカード本体を追加。画像は未追加。無言の誓いは DiscardAndDraw で手札を一括処理し、引き直し後にスライを解決。守りたかったものは廃棄札を1枚選んで本体の AutoPlay で使用し、自身に廃棄なし。偽りの最後はレア・3EN・保留で召喚後の最大HPまで回復。ビルド、ブロック参照の表示、スライ複数枚、廃棄札の選択と使用後の移動、復活・マルチ同期は実機未確認。
 
 ## 日番谷隊長だ（CaptainHitsugayaToshiro）
 
