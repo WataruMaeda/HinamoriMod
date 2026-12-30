@@ -1,6 +1,5 @@
 using BleachMod.Hitsugaya.Commands;
 using BleachMod.Hitsugaya.Powers;
-using BleachMod.Shared.Extensions;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -14,12 +13,9 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace BleachMod.Hitsugaya.Relics;
 
-// 専用画像が揃うまで同じプールの初期レリック画像を使う。
+/// <summary>日番谷の追加レリックで敵全体に氷結を付与する処理を共有する。</summary>
 public abstract class HitsugayaAdditionalRelic : HitsugayaModRelic
 {
-    public override string PackedIconPath => "hyorinmaru_guard.png".RelicImagePath("hitsugaya");
-    protected override string PackedIconOutlinePath => "hyorinmaru_guard_outline.png".RelicImagePath("hitsugaya");
-
     protected async Task ApplyChillToEnemies(int amount)
     {
         var hero = Owner.Creature;
