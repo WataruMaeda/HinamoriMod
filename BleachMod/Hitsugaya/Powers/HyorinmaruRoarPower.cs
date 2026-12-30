@@ -6,6 +6,7 @@ using BaseLib.Abstracts;
 using BleachMod.Shared.Extensions;
 using System.Threading.Tasks;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Entities.Powers;
 
@@ -19,9 +20,8 @@ public class HyorinmaruRoarPower : CustomPowerModel
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    internal async Task OnIceReleased(PlayerChoiceContext context, CardPlay play, int released)
+    internal async Task OnIceReleased(PlayerChoiceContext context, Player player, CardPlay? play, int released)
     {
-        var player = play.Card.Owner;
         int repeats = Amount;
         for (int ice = 0; ice < released; ice++)
         {
@@ -36,9 +36,9 @@ public class HyorinmaruRoarPower : CustomPowerModel
                     return;
 
                 var target = player.RunState.Rng.CombatTargets.NextItem(enemies)!;
-                await CreatureCmd.Damage(context, target, 5m, ValueProp.Unpowered, Owner, play.Card, play);
+                await CreatureCmd.Damage(context, target, 5m, ValueProp.Unpowered, Owner, play?.Card, play);
                 if (Owner.IsAlive && target.IsAlive && !CombatManager.Instance.IsOverOrEnding)
-                    await PowerCmd.Apply<ChillPower>(context, target, 2m, Owner, play.Card);
+                    await PowerCmd.Apply<ChillPower>(context, target, 2m, Owner, play?.Card);
             }
         }
     }

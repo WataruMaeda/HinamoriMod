@@ -19,7 +19,8 @@ public class BlizzardElixir : HitsugayaModPotion
 
     protected override async Task OnUse(PlayerChoiceContext choiceContext, Creature? target)
     {
-        foreach (var enemy in Owner.Creature.CombatState.GetOpponentsOf(Owner.Creature).Where(x => x.IsAlive).ToList())
+        if (Owner.Creature.CombatState is not { } combat) return;
+        foreach (var enemy in combat.GetOpponentsOf(Owner.Creature).Where(x => x.IsAlive).ToList())
             await PowerCmd.Apply<ChillPower>(choiceContext, enemy, 10m, Owner.Creature, null);
     }
 }

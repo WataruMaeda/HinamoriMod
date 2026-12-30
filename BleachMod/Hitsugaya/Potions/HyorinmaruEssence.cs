@@ -20,8 +20,6 @@ public class HyorinmaruEssence : HitsugayaModPotion
     protected override async Task OnUse(PlayerChoiceContext choiceContext, Creature? target)
     {
         await PowerCmd.Apply<IceCapacityPower>(choiceContext, Owner.Creature, 3m, Owner.Creature, null);
-        var missing = IceCmd.Capacity(Owner) - IceCmd.Count(Owner);
-        if (missing > 0) await PowerCmd.Apply<IcePower>(choiceContext, Owner.Creature, missing, Owner.Creature, null);
-        // TODO: 卍解・完成中の補充と持続時間を実機検証する。
+        await IceCmd.FillToCapacity(choiceContext, Owner, source: null);
     }
 }

@@ -23,7 +23,7 @@ public class DaigurenHyorinmaruToshiro : HitsugayaModCard
         var bankai = await PowerCmd.Apply<BankaiPower>(choiceContext, Owner.Creature,
             IsUpgraded ? 2m : 1m, Owner.Creature, this);
         if (bankai != null)
-            await IceCmd.FillForBankai(choiceContext, Owner, this);
+            await IceCmd.FillToCapacity(choiceContext, Owner, this);
     }
 
     protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);

@@ -25,8 +25,8 @@ public static class IceCmd
 
     public static bool CanSpend(Player player, int amount) => IsBankai(player) || Count(player) >= amount;
 
-    /// <summary>卍解発動時は通常生成と区別し、余剰解放なしで氷を容量まで満たす。</summary>
-    public static async Task FillForBankai(PlayerChoiceContext context, Player player, CardModel source)
+    /// <summary>卍解発動時と氷輪丸の霊髄では、卍解中も解放せず空きスロットを満たす。</summary>
+    public static async Task FillToCapacity(PlayerChoiceContext context, Player player, CardModel? source)
     {
         var missing = Math.Max(0, Capacity(player) - Count(player));
         if (missing > 0 && player.Creature.IsAlive && !CombatManager.Instance.IsOverOrEnding)
@@ -51,15 +51,15 @@ public static class IceCmd
         (player.Relics.OfType<EssenceOfHyorinmaru>().Any() ? EssenceOfHyorinmaru.AdditionalSlots : 0) +
         (player.Creature.GetPower<IceCapacityPower>()?.Amount ?? 0);
 
-    private static async Task OnRelease(PlayerChoiceContext context, Player player, CardPlay play, int count)
+    private static async Task OnRelease(PlayerChoiceContext context, Player player, CardPlay? play, int count)
     {
         if (player.Relics.OfType<SoulOfHyorinmaru>().FirstOrDefault() is { } soul)
             await soul.OnReleased(count);
         if (player.Creature.GetPower<HyorinmaruRoarPower>() is { } roar)
-            await roar.OnIceReleased(context, play, count);
+            await roar.OnIceReleased(context, player, play, count);
     }
 
-    public static async Task Generate(PlayerChoiceContext context, Player player, int amount, CardPlay cardPlay)
+    public static async Task Generate(PlayerChoiceContext context, Player player, int amount, CardPlay? cardPlay)
     {
         if (amount <= 0 || CombatManager.Instance.IsOverOrEnding || !player.Creature.IsAlive)
             return;
@@ -77,7 +77,7 @@ public static class IceCmd
         var current = creature.GetPower<IcePower>()?.Amount ?? 0;
         var stored = Math.Min((decimal)amount, Math.Max(0m, Capacity(player) - current));
         if (stored > 0)
-            await PowerCmd.Apply<IcePower>(context, creature, stored, creature, cardPlay.Card);
+            await PowerCmd.Apply<IcePower>(context, creature, stored, creature, cardPlay?.Card);
         var overflow = amount - stored;
         if (overflow > 0 && !RageActivePower.PreventsBlock(creature))
             await CreatureCmd.GainBlock(creature, new BlockVar(overflow * OperationMilleFeuillePower.PerIce(creature, 5m), ValueProp.Unpowered), cardPlay);

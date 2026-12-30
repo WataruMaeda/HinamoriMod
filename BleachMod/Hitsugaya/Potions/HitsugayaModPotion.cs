@@ -11,5 +11,5 @@ namespace BleachMod.Hitsugaya.Potions;
 public abstract class HitsugayaModPotion : CustomPotionModel
 {
     public override string? CustomPackedImagePath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PotionImagePath("hitsugaya");
-    public override string? CustomPackedOutlinePath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".PotionOutlineImagePath("hitsugaya");
+    public override string? CustomPackedOutlinePath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}_outline.png".PotionImagePath("hitsugaya");
 }
