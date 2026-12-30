@@ -208,7 +208,7 @@
   "BLEACHMOD-BATTLEFIELD_AWARENESS_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nDraw 2 cards.",
   "BLEACHMOD-PARRY_TOSHIRO.title": "A Blade Turned Against Me",
   "BLEACHMOD-PARRY_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].",
-  "BLEACHMOD-ICE_ARMOR_TOSHIRO.title": "Ice Armor",
+  "BLEACHMOD-ICE_ARMOR_TOSHIRO.title": "Icewing Guard",
   "BLEACHMOD-ICE_ARMOR_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nGain {PerIce} additional [gold]Block[/gold] for each [gold]Ice[/gold] you have.",
   "BLEACHMOD-ICE_SHIELD_TOSHIRO.title": "Ice Shield",
   "BLEACHMOD-ICE_SHIELD_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nGenerate {Ice} Ice.",

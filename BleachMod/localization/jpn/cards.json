@@ -208,7 +208,7 @@
   "BLEACHMOD-BATTLEFIELD_AWARENESS_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\nカードを2枚引く。",
   "BLEACHMOD-PARRY_TOSHIRO.title": "向けられた刃",
   "BLEACHMOD-PARRY_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。",
-  "BLEACHMOD-ICE_ARMOR_TOSHIRO.title": "氷の鎧",
+  "BLEACHMOD-ICE_ARMOR_TOSHIRO.title": "氷翼の守り",
   "BLEACHMOD-ICE_ARMOR_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n保持している[gold]氷[/gold]1個につき、ブロックが{PerIce}増加する。",
   "BLEACHMOD-ICE_SHIELD_TOSHIRO.title": "氷の盾",
   "BLEACHMOD-ICE_SHIELD_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n氷{Ice}を生成する。",

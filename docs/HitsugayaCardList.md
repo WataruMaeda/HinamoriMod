@@ -22,7 +22,7 @@
 | 違和感 | Skill | Common | 0→0 | 2→3枚引き、手札から1枚選んで捨てる。氷消費なし | C#・日英翻訳・通常／big画像追加済・実機未確認（UneaseToshiro、Unease） |
 | 冷静な分析 | Skill | Common | 1→1 | 5→8ブロック、2枚引く | 名称確定・実機未確認（BattlefieldAwarenessToshiro） |
 | 向けられた刃 | Skill | Common | 0→0 | 4→7ブロック | 名称確定・実機未確認（ParryToshiro） |
-| 氷の鎧 | Skill | Common | 1→1 | 4→7ブロック＋保持氷×2、氷消費なし | 仮名・実機未確認（IceArmorToshiro） |
+| 氷翼の守り | Skill | Common | 1→1 | 4→7ブロック＋保持氷×2、氷消費なし | 名称確定・実機未確認（IceArmorToshiro） |
 | 氷の盾 | Skill | Common | 1→1 | 6→8ブロック、氷1生成 | C#・日英翻訳追加済・未検証（IceShieldToshiro、Ice Shield） |
 | 悔恨 | Skill | Uncommon | 1→1 | 手札をすべて廃棄。廃棄1枚につき氷の人形4→6。自身は廃棄しない | C#・日英翻訳追加済、画像はDrive保存済・GitHub未追加・実機未確認（DesperateGambitToshiro） |
 | 氷の壁 | Skill | Uncommon | 2→2 | 10→12ブロック、氷2生成 | C#・日英翻訳追加済・未検証（IceWallToshiro、Ice Wall） |

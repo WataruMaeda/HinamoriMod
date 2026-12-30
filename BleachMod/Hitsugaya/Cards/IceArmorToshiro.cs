@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 氷の鎧。1ENで4ブロックに保持氷1個につき2を加算。強化で基礎値7。氷は消費しない。
+/// 氷翼の守り。1ENで4ブロックに保持氷1個につき2を加算。強化で基礎値7。氷は消費しない。
 /// </summary>
 public class IceArmorToshiro : HitsugayaModCard
 {
