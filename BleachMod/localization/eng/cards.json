@@ -173,7 +173,7 @@
   "BLEACHMOD-ICE_DRAGON_FLURRY_TOSHIRO.description": "Repeat X times: Deal {Damage:diff()} damage to a random enemy and generate {Ice} [gold]Ice[/gold].",
   "BLEACHMOD-ICE_GREATSWORD_TOSHIRO.title": "Head-On Clash",
   "BLEACHMOD-ICE_GREATSWORD_TOSHIRO.description": "Deal {Damage:diff()} damage.\nGenerate {Ice:diff()} [gold]Ice[/gold].",
-  "BLEACHMOD-ICE_BULLET_TOSHIRO.title": "Ice Bullet",
+  "BLEACHMOD-ICE_BULLET_TOSHIRO.title": "Hyorinmaru's Fang",
   "BLEACHMOD-ICE_BULLET_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nDeal {Damage:diff()} damage.",
   "BLEACHMOD-RECKLESS_STRIKE_TOSHIRO.title": "Aizen.....!",
   "BLEACHMOD-RECKLESS_STRIKE_TOSHIRO.description": "Deal {SelfDamage:diff()} unblockable damage to yourself.\nDeal {Damage:diff()} damage.",

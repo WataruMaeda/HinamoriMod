@@ -16,7 +16,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 俺の武器 | Attack | Rare | X | ランダムな敵1体に5→7ダメージ＋氷1生成をX回。毎回再抽選 | 実機未確認（IceDragonFlurryToshiro） |
 | 真っ向勝負 | Attack | Common | 2 | 単体14→18ダメージ、氷2生成 | 実機未確認（IceGreatswordToshiro） |
-| 氷の弾丸 | Attack | Common | 0 | 氷1消費、単体8→11ダメージ | 実機未確認（IceBulletToshiro） |
+| 氷輪丸の牙 | Attack | Common | 0 | 氷1消費、単体8→11ダメージ | 実機未確認（IceBulletToshiro） |
 | 氷の飛礫 | Attack | Common | 0 | 単体3ダメージ、氷結3→5、氷消費なし | 実機未確認（IcePebbleToshiro） |
 | 氷の刃 | Attack | Common | 1→1 | 6→9ダメージ、氷1生成 | 実装済・未検証（IceBladeToshiro、Ice Blade、画像 ice_blade_toshiro.png はDrive確定済） |
 | 違和感 | Skill | Common | 0→0 | 2→3枚引き、手札から1枚選んで捨てる。氷消費なし | C#・日英翻訳・通常／big画像追加済・実機未確認（UneaseToshiro、Unease） |

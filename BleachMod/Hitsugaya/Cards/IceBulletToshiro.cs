@@ -7,7 +7,7 @@ using BleachMod.Hitsugaya.Commands;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>氷の弾丸。0ENと氷1で敵1体に8ダメージ。強化で11ダメージ。自動使用・リプレイは氷を消費しない。</summary>
+/// <summary>氷輪丸の牙。0ENと氷1で敵1体に8ダメージ。強化で11ダメージ。自動使用・リプレイは氷を消費しない。</summary>
 public class IceBulletToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
