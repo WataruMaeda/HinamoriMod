@@ -46,8 +46,17 @@ public static class IceCmd
     }
 
     public static int Capacity(Player player) => 1 +
+        (player.Relics.OfType<CrystalNecklace>().Any() ? 1 : 0) +
         (player.Relics.OfType<HyorinmaruGuard>().Any() ? HyorinmaruGuard.ExtraCapacity : 0) +
         (player.Creature.GetPower<IceCapacityPower>()?.Amount ?? 0);
+
+    private static async Task OnRelease(PlayerChoiceContext context, Player player, CardPlay play, int count)
+    {
+        if (player.Relics.OfType<SoulOfHyorinmaru>().FirstOrDefault() is { } soul)
+            await soul.OnReleased(count);
+        if (player.Creature.GetPower<HyorinmaruRoarPower>() is { } roar)
+            await roar.OnIceReleased(context, play, count);
+    }
 
     public static async Task Generate(PlayerChoiceContext context, Player player, int amount, CardPlay cardPlay)
     {
@@ -59,9 +68,8 @@ public static class IceCmd
             // 生成個数ごとに丸めず、一度の生成合計に対して切り捨てる。
             if (!RageActivePower.PreventsBlock(creature))
                 await CreatureCmd.GainBlock(creature,
-                    new BlockVar(Math.Floor(amount * OperationMilleFeuillePower.PerIce(creature, 7.5m)), ValueProp.Unpowered), cardPlay);
-            if (creature.GetPower<HyorinmaruRoarPower>() is { } bankaiRoar)
-                await bankaiRoar.OnIceReleased(context, cardPlay, amount);
+                    new BlockVar(Math.Floor(amount * OperationMilleFeuillePower.PerIce(creature, 7.5m, boosted: true)), ValueProp.Unpowered), cardPlay);
+            await OnRelease(context, player, cardPlay, amount);
             return;
         }
 
@@ -73,7 +81,7 @@ public static class IceCmd
         if (overflow > 0 && !RageActivePower.PreventsBlock(creature))
             await CreatureCmd.GainBlock(creature, new BlockVar(overflow * OperationMilleFeuillePower.PerIce(creature, 5m), ValueProp.Unpowered), cardPlay);
         // 激昂はブロックだけを禁止する。超過分の解放は発生する。
-        if (overflow > 0 && creature.GetPower<HyorinmaruRoarPower>() is { } roar)
-            await roar.OnIceReleased(context, cardPlay, (int)overflow);
+        if (overflow > 0)
+            await OnRelease(context, player, cardPlay, (int)overflow);
     }
 }

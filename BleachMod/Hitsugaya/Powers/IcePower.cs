@@ -30,7 +30,7 @@ public class IcePower : CustomPowerModel
         int heldIce = Amount;
         var bankai = Owner.GetPower<BankaiPower>() != null;
         if (!RageActivePower.PreventsBlock(Owner))
-            await CreatureCmd.GainBlock(Owner, new BlockVar(Amount * OperationMilleFeuillePower.PerIce(Owner, bankai ? 3m : 2m), ValueProp.Unpowered), null);
+            await CreatureCmd.GainBlock(Owner, new BlockVar(Amount * OperationMilleFeuillePower.PerIce(Owner, bankai ? 3m : 2m, boosted: bankai), ValueProp.Unpowered), null);
 
         // 付与順に依存せず、卍解の減少前の保持数で処理する。激昂中も発動する。
         if (Owner.GetPower<CaptainHitsugayaPower>() is { } captain)

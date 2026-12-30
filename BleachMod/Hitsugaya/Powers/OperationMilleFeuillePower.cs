@@ -1,3 +1,4 @@
+using BleachMod.Hitsugaya.Relics;
 using BaseLib.Abstracts;
 using BleachMod.Shared.Extensions;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -13,6 +14,11 @@ public class OperationMilleFeuillePower : CustomPowerModel
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    internal static decimal PerIce(Creature owner, decimal baseBlock) =>
-        baseBlock + (owner.GetPower<OperationMilleFeuillePower>()?.Amount ?? 0);
+    internal static decimal PerIce(Creature owner, decimal baseBlock, bool boosted = false)
+    {
+        decimal bonus = owner.Player?.Relics.OfType<EverlastingIce>().Any() == true
+            ? (boosted ? 1.5m : 1m)
+            : 0m;
+        return baseBlock + bonus + (owner.GetPower<OperationMilleFeuillePower>()?.Amount ?? 0);
+    }
 }
