@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 見切り。0ENで4ブロックを得る。強化で7ブロック。
+/// 向けられた刃。0ENで4ブロックを得る。強化で7ブロック。
 /// </summary>
 public class ParryToshiro : HitsugayaModCard
 {
