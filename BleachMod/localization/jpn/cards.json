@@ -80,7 +80,7 @@
   "BLEACHMOD-ROUND_LOCK_FAN_MOMO.title": "縛道の三十九・円閘扇",
   "BLEACHMOD-ROUND_LOCK_FAN_MOMO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。",
   "BLEACHMOD-HITSUGAYA_KUN_MOMO.title": "日番谷くん！",
-  "BLEACHMOD-HITSUGAYA_KUN_MOMO.description": "日番谷のランダムな{IfUpgraded:show:強化済み}カード3枚から1枚を選び、コストを支払わずにプレイする。",
+  "BLEACHMOD-HITSUGAYA_KUN_MOMO.description": "日番谷のランダムな{IfUpgraded:show:強化済み}カード3枚から1枚を選び、手札に加える。\nそのカードはこのターン、コストを支払わずにプレイできる。",
   "BLEACHMOD-TRACING_SPARROW_MOMO.title": "縛道の五十八・掴趾追雀",
   "BLEACHMOD-TRACING_SPARROW_MOMO.description": "ランダムなカード3枚から1枚を選び、手札に加える。\nそのカードはこのターンコストを支払わずにプレイでき、[gold]リプレイ[/gold]{Replay:diff()}を得る。",
   "BLEACHMOD-SIX_ROD_LIGHT_PRISON_MOMO.title": "縛道の六十一・六杖光牢",

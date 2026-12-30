@@ -13,18 +13,18 @@ namespace BleachMod.Hitsugaya.Cards;
 public class ShinkuNoHyojinToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(20m, ValueProp.Move), new DynamicVar("Ice", 2)];
+        [new DamageVar(20m, ValueProp.Move), new FixedIceCostVar(2)];
 
     public ShinkuNoHyojinToshiro() : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
 
     protected override bool IsPlayable => base.IsPlayable &&
-        (!IsMutable || CombatState == null || IceCmd.CanSpend(Owner, (int)DynamicVars["Ice"].BaseValue));
+        (!IsMutable || CombatState == null || FreeFromHitsugayaKun || IceCmd.CanSpend(Owner, (int)DynamicVars["Ice"].BaseValue));
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
-        // 自動使用・リプレイは氷輪丸と同じ暫定仕様。
-        if (cardPlay.IsFirstInSeries && !cardPlay.IsAutoPlay &&
+        // 自動使用・リプレイ・「日番谷くん！」の無料使用では氷を消費しない。
+        if (cardPlay.IsFirstInSeries && !cardPlay.IsAutoPlay && !FreeFromHitsugayaKun &&
             !await IceCmd.Spend(choiceContext, Owner, (int)DynamicVars["Ice"].BaseValue, cardPlay))
             return;
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)

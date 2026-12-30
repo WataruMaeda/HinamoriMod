@@ -41,11 +41,12 @@ public partial class IceSlots : Node2D
         _wait = 0.05;
 
         int count = IceCmd.Count(player);
-        Visible = player.Character is HitsugayaMod || count > 0 || IceCmd.IsBankai(player);
+        int capacity = IceCmd.Capacity(player);
+        // 他キャラの初期枠は隠し、無力感などで容量が増えたら空でも表示する。
+        Visible = player.Character is HitsugayaMod || count > 0 || capacity > 1 || IceCmd.IsBankai(player);
         if (!Visible)
             return;
 
-        int capacity = IceCmd.Capacity(player);
         if (count != _count || capacity != _capacity)
         {
             _count = count;
