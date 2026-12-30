@@ -17,6 +17,8 @@
   "BLEACHMOD-ZOMBIE_TOSHIRO.description": "毎ターン開始時、HPを2失う。筋力1と敏捷1を得て、山札の一番上のカードを自動使用する。",
   "BLEACHMOD-FROZEN_TOUCH_TOSHIRO.title": "触れて只で済むと思うのか？",
   "BLEACHMOD-FROZEN_TOUCH_TOSHIRO.description": "自身と氷の人形に[gold]氷の棘[/gold]{IceThornsPower:diff()}を付与する。\n人形がいない場合、人形の分は次の召喚時に付与する。",
+  "BLEACHMOD-CAPTAIN_HITSUGAYA_TOSHIRO.title": "日番谷隊長だ",
+  "BLEACHMOD-CAPTAIN_HITSUGAYA_TOSHIRO.description": "自ターン終了時、保持している[gold]氷[/gold]1個につき、ランダムな敵1体に{CaptainHitsugayaPower:diff()}ダメージを与える。",
   "BLEACHMOD-HYORINMARU_RESONANCE_TOSHIRO.title": "氷輪丸の共鳴",
   "BLEACHMOD-HYORINMARU_RESONANCE_TOSHIRO.description": "パワーカードを使用するたびに[gold]氷[/gold]を{HyorinmaruResonancePower:diff()}個生成する。",
   "BLEACHMOD-HYORINMARU_ROAR_TOSHIRO.title": "咲き誇る氷華",

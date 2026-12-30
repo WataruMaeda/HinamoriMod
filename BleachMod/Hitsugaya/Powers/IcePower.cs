@@ -27,9 +27,14 @@ public class IcePower : CustomPowerModel
     {
         if (!participants.Contains(Owner) || !Owner.IsAlive || Amount <= 0 || CombatManager.Instance.IsOverOrEnding)
             return;
+        int heldIce = Amount;
         var bankai = Owner.GetPower<BankaiPower>() != null;
         if (!RageActivePower.PreventsBlock(Owner))
             await CreatureCmd.GainBlock(Owner, new BlockVar(Amount * OperationMilleFeuillePower.PerIce(Owner, bankai ? 3m : 2m), ValueProp.Unpowered), null);
+
+        // 付与順に依存せず、卍解の減少前の保持数で処理する。激昂中も発動する。
+        if (Owner.GetPower<CaptainHitsugayaPower>() is { } captain)
+            await captain.OnIceTurnEnd(choiceContext, heldIce);
 
         // 激昂で防御を得られなくても、卍解の持続ターンは消費する。
         if (bankai && Owner.IsAlive && !CombatManager.Instance.IsOverOrEnding &&
