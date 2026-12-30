@@ -20,7 +20,7 @@
 | 結晶の首飾り | Common | 氷スロットが1個増える。 | CrystalNecklace |
 | 雪の結晶 | Uncommon | 自分のターン開始時、敵全体に氷結2を付与する。 | SnowCrystal |
 | 万年氷 | Uncommon | 氷1個から得られるブロックが1増加する。 | EverlastingIce |
-| 身代わりの氷像 | Uncommon | 氷の人形が破壊されるたび、5ブロックを得る。 | DecoyIceStatue |
+| 身代わりの氷像 | Uncommon | 氷の人形の氷の棘が初期値1から3に増加する。 | DecoyIceStatue |
 | 氷輪丸の魂 | Rare | 戦闘中、氷を3個解放するたび、1エナジーを得る。 | SoulOfHyorinmaru |
 | 永久凍土 | Rare | 敵が凍結するたび、敵全体に10ダメージを与える。 | Permafrost |
 | 氷の核 | Rare | 自分のターン開始時、氷の人形3。 | IceCore |

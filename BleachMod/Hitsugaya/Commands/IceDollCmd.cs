@@ -1,4 +1,5 @@
 ﻿using BleachMod.Hitsugaya.Pets;
+using BleachMod.Hitsugaya.Relics;
 using BleachMod.Hitsugaya.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -28,7 +29,9 @@ public static class IceDollCmd
         {
             doll = await PlayerCmd.AddPet<IceDoll>(owner);
             await PowerCmd.Apply<DieForYouPower>(context, doll, 1m, null, null);
-            await PowerCmd.Apply<IceThornsPower>(context, doll, 1m, null, null);
+            // 人形の棘は死亡しても残るので、初回生成時だけ加算する。
+            var thorns = 1m + (owner.Relics.OfType<DecoyIceStatue>().Any() ? DecoyIceStatue.BonusThorns : 0m);
+            await PowerCmd.Apply<IceThornsPower>(context, doll, thorns, null, null);
         }
 
         await CreatureCmd.SetMaxHp(doll, amount);

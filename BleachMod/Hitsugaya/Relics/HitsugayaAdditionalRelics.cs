@@ -1,5 +1,4 @@
 using BleachMod.Hitsugaya.Commands;
-using BleachMod.Hitsugaya.Pets;
 using BleachMod.Hitsugaya.Powers;
 using BleachMod.Shared.Extensions;
 using MegaCrit.Sts2.Core.Combat;
@@ -8,7 +7,6 @@ using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
-using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Rewards;
 using MegaCrit.Sts2.Core.Rooms;
@@ -79,17 +77,7 @@ public class DecoyIceStatue : HitsugayaAdditionalRelic
 {
     public override RelicRarity Rarity => RelicRarity.Uncommon;
 
-    public override async Task AfterDeath(PlayerChoiceContext choiceContext, Creature creature,
-        CardModel? source, bool wasRemovalPrevented, float deathAnimLength)
-    {
-        if (wasRemovalPrevented || creature.IsAlive || !Owner.Creature.IsAlive ||
-            creature != Owner.PlayerCombatState?.GetPet<IceDoll>() ||
-            CombatManager.Instance.IsOverOrEnding || RageActivePower.PreventsBlock(Owner.Creature))
-            return;
-
-        Flash();
-        await CreatureCmd.GainBlock(Owner.Creature, new BlockVar(5m, ValueProp.Unpowered), null);
-    }
+    public const decimal BonusThorns = 2m;
 }
 
 /// <summary>氷輪丸の魂</summary>

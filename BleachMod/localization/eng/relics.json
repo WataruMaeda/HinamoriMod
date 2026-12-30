@@ -63,7 +63,7 @@
   "BLEACHMOD-EVERLASTING_ICE.description": "Gain 1 additional Block per Ice held or released.",
   "BLEACHMOD-EVERLASTING_ICE.flavor": "Ice that has never known spring.",
   "BLEACHMOD-DECOY_ICE_STATUE.title": "Decoy Ice Statue",
-  "BLEACHMOD-DECOY_ICE_STATUE.description": "Whenever your Ice Doll is destroyed, gain 5 Block.",
+  "BLEACHMOD-DECOY_ICE_STATUE.description": "Your Ice Doll starts with 2 additional [gold]Ice Thorns[/gold].",
   "BLEACHMOD-DECOY_ICE_STATUE.flavor": "The blade found only hollow ice.",
   "BLEACHMOD-SOUL_OF_HYORINMARU.title": "Soul of Hyorinmaru",
   "BLEACHMOD-SOUL_OF_HYORINMARU.description": "Every 3 Ice you release in a combat, gain 1 Energy.",

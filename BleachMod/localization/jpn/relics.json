@@ -63,7 +63,7 @@
   "BLEACHMOD-EVERLASTING_ICE.description": "氷1個から得られるブロックが1増加する。",
   "BLEACHMOD-EVERLASTING_ICE.flavor": "春を知らない氷。",
   "BLEACHMOD-DECOY_ICE_STATUE.title": "身代わりの氷像",
-  "BLEACHMOD-DECOY_ICE_STATUE.description": "氷の人形が破壊されるたび、5ブロックを得る。",
+  "BLEACHMOD-DECOY_ICE_STATUE.description": "氷の人形は追加で[gold]氷の棘[/gold]2を持って召喚される。",
   "BLEACHMOD-DECOY_ICE_STATUE.flavor": "刃が届いたのは、空っぽの氷だった。",
   "BLEACHMOD-SOUL_OF_HYORINMARU.title": "氷輪丸の魂",
   "BLEACHMOD-SOUL_OF_HYORINMARU.description": "戦闘中、氷を3個解放するたび、1エナジーを得る。",
