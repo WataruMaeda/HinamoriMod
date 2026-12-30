@@ -7,7 +7,7 @@ using BleachMod.Hitsugaya.Commands;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>氷の大剣。2ENで敵1体に14ダメージを与え、氷2を生成。強化で18ダメージ。</summary>
+/// <summary>真っ向勝負。2ENで敵1体に14ダメージを与え、氷2を生成。強化で18ダメージ。</summary>
 public class IceGreatswordToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
