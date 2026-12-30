@@ -24,7 +24,7 @@
 | 向けられた刃 | Skill | Common | 0→0 | 4→7ブロック | 名称確定・実機未確認（ParryToshiro） |
 | 氷の鎧 | Skill | Common | 1→1 | 4→7ブロック＋保持氷×2、氷消費なし | 仮名・実機未確認（IceArmorToshiro） |
 | 氷の盾 | Skill | Common | 1→1 | 6→8ブロック、氷1生成 | C#・日英翻訳追加済・未検証（IceShieldToshiro、Ice Shield） |
-| 捨て身の策 | Skill | Uncommon | 1→1 | 手札をすべて廃棄。廃棄1枚につき氷の人形4→6。自身は廃棄しない | C#・日英翻訳追加済、画像待ち・実機未確認（DesperateGambitToshiro） |
+| 悔恨 | Skill | Uncommon | 1→1 | 手札をすべて廃棄。廃棄1枚につき氷の人形4→6。自身は廃棄しない | C#・日英翻訳追加済、画像はDrive保存済・GitHub未追加・実機未確認（DesperateGambitToshiro） |
 | 氷の壁 | Skill | Uncommon | 2→2 | 10→12ブロック、氷2生成 | C#・日英翻訳追加済・未検証（IceWallToshiro、Ice Wall） |
 | 真空多層氷壁 | Skill | Uncommon | 1→1 | 氷2消費、18→24ブロック | C#・日英翻訳追加済・未検証（ShinkuTasoHyohekiToshiro、Shinku Taso Hyoheki、画像 shinku_taso_hyoheki_toshiro.png はDrive保存済） |
 | 捨て身の一撃 | Attack | Uncommon | 0→0 | 自身にブロック不可の2ダメージ後、敵1体に10→14ダメージ | 実機未確認（RecklessStrikeToshiro、Reckless Strike、画像未追加） |

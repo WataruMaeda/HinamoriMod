@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 捨て身の策。1ENで手札をすべて廃棄し、1枚につき氷の人形4（強化後6）を得る。
+/// 悔恨。1ENで手札をすべて廃棄し、1枚につき氷の人形4（強化後6）を得る。
 /// </summary>
 public class DesperateGambitToshiro : HitsugayaModCard
 {
