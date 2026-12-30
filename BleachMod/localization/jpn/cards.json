@@ -271,6 +271,8 @@
   "BLEACHMOD-GOING_TO_HELP_TOSHIRO.title": "助けに行く",
   "BLEACHMOD-GOING_TO_HELP_TOSHIRO.selectionScreenPrompt": "手札に加えるカードを1枚選択してください。",
   "BLEACHMOD-GOING_TO_HELP_TOSHIRO.description": "山札{IfUpgraded:show:と捨て札|}からカードを1枚{IfUpgraded:show:ずつ|}選び、手札に加える。\n手札のカードを1枚選び、[gold]廃棄[/gold]する。",
+  "BLEACHMOD-ICE_RECLAMATION_TOSHIRO.title": "氷の還元",
+  "BLEACHMOD-ICE_RECLAMATION_TOSHIRO.description": "[gold]氷の人形[/gold]を破壊する。\n破壊前の人形の現在HPの半分（端数切り捨て）だけ自身のHPを回復する。",
   "BLEACHMOD-ICE_REPAIR_TOSHIRO.title": "氷の修復",
   "BLEACHMOD-ICE_REPAIR_TOSHIRO.description": "氷の人形のHPを{Heal:diff()}回復する。",
   "BLEACHMOD-DOUBLE_PRECAUTION_TOSHIRO.title": "二重の備え",
