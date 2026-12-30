@@ -4,6 +4,8 @@ using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Nodes.Rooms;
+using Godot;
 
 namespace BleachMod.Hitsugaya.Cards;
 
@@ -24,7 +26,12 @@ public class GoingToHelpToshiro : HitsugayaModCard
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
-        // TODO: 日番谷専用の移動・救援モーションを実機確認後に追加。
+        // 選択画面が開く前に本人の絵だけを移動し、当たり判定や他のプレイヤーは動かさない。
+        var sprite = NCombatRoom.Instance?.GetCreatureNode(Owner.Creature)?.Visuals.Body
+            .GetNodeOrNull<AnimatedSprite2D>("IdleSprite");
+        if (sprite?.HasMethod("play_rescue") == true)
+            sprite.Call("play_rescue");
+        await Cmd.CustomScaledWait(0.12f, 0.36f);
 
         await RetrieveCard(choiceContext, PileType.Draw);
 

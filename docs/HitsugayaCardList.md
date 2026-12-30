@@ -58,7 +58,7 @@
 | 無力感 | Helplessness | Skill | Uncommon | 1→0 | 手札1枚選択廃棄、氷スロット1増加、自身は廃棄なし | C#・日英翻訳追加済・未検証（HelplessnessToshiro） |
 | 氷の散る様 | Scattering Ice | Skill | Uncommon | 0→0 | 保持氷全消費、1個につき人形3→4、廃棄なし | C#・日英翻訳追加済・未検証（ScatteringIceToshiro） |
 
-| 足止め | Hold Back | Attack | Common | 1→1 | 単体8→11ダメージ、対象が攻撃予定なら氷2生成 | 部分実装・報酬未登録（HoldBackToshiro、通常・拡大画像配置済み、攻撃予定判定TODO） |
+| 足止め | Hold Back | Attack | Common | 1→1 | 単体8→11ダメージ、対象が攻撃予定なら氷2生成 | 通常報酬対象・実機未確認（HoldBackToshiro、攻撃前の予告で判定） |
 | 救援 | Reinforcements | Skill | Uncommon | 1→1 | 氷1生成、2→3枚ドロー | C#・日英翻訳追加済・未検証（ReinforcementsToshiro、通常・拡大画像配置済み） |
 | 抑えられない怒り | Uncontrollable Anger | Skill | Rare | 0→0 | 自身にブロック不可3→2ダメージ、氷2生成、2EN獲得、2枚ドロー、廃棄なし | C#・日英翻訳追加済・未検証（UncontrollableAngerToshiro、通常・拡大画像配置済み） |
 
@@ -99,7 +99,7 @@
 
 六衣氷結陣（RokuiHyoketsujinToshiro、Rokui Hyoketsujin）：Uncommon、Attack、2EN、単体12→15ダメージ、氷結10、氷消費・卍解条件なし。竜霰架と同じ氷結付与APIを使用。C#・日英翻訳追加、凍結抽選実装済み・実機未確認。画像 `rokui_hyoketsujin_toshiro.png` は日番谷Drive保存済み。
 
-帰ってきた力（ReturnedPowerToshiro、Returned Power）：Uncommon、Skill、2→1EN、氷を上限まで生成、1→2枚ドロー、廃棄なし。通常時は max(0, 最大容量−現在の氷) を生成。卍解・完成した卍解中は同じ差分を即時解放（1個7.5ブロック、保持氷不変、端数処理は共通仕様）。通常生成・ドロー・強化・日英翻訳、卍解・完成中の即時解放への接続を追加済み（合計後切り捨て）。リプレイ・同期・ビルド・実機確認はTODO。画像はGitHub通常・bigに配置済み。
+帰ってきた力（ReturnedPowerToshiro、Returned Power）：Uncommon、Skill、2→1EN、氷を上限まで生成、1→2枚ドロー、廃棄なし。通常時は max(0, 最大容量−現在の氷) を生成。卍解・完成した卍解中は同じ差分を即時解放（1個7.5ブロック、保持氷不変、端数処理は共通仕様）。通常生成・ドロー・強化・日英翻訳、卍解・完成中の即時解放への接続を追加済み（合計後切り捨て）。ビルド成功。リプレイ・同期は実機未確認。画像はGitHub通常・bigに配置済み。
 
 ## エンシェントカード
 

@@ -3,6 +3,26 @@ extends "res://BleachMod/Hitsugaya/Character/hitsugaya_combat_sprite.gd"
 @onready var bankai: AnimatedSprite2D = $"../BankaiSprite"
 var active := false
 var dead := false
+var rescue: Tween
+
+# 救援中も形態が切り替わるため、両方の絵に同じ移動量を適用する。
+func play_rescue() -> void:
+    if dead:
+        return
+    _stop_rescue()
+    rescue = create_tween()
+    rescue.tween_method(_rescue_step, 0.0, 1.0, 0.14).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
+    rescue.tween_interval(0.06)
+    rescue.tween_method(_rescue_step, 1.0, 0.0, 0.16).set_trans(Tween.TRANS_SINE)
+
+func _rescue_step(progress: float) -> void:
+    offset = Vector2(96.0 * progress, -18.0 * sin(PI * progress))
+    bankai.offset = offset
+
+func _stop_rescue() -> void:
+    if rescue and rescue.is_valid():
+        rescue.kill()
+    _rescue_step(0.0)
 
 func _ready() -> void:
     super()
@@ -24,6 +44,7 @@ func on_death() -> void:
     if dead:
         return
     dead = true
+    _stop_rescue()
     active = false
     # 解除演出の途中で死亡した場合は破壊を先頭からやり直さない。
     if not bankai.visible:

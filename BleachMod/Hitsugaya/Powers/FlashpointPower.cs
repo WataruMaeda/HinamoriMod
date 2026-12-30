@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using System.Linq;
+using System.Runtime.CompilerServices;
 using System.Threading.Tasks;
 using BaseLib.Abstracts;
 using BleachMod.Shared.Extensions;
@@ -15,27 +15,22 @@ namespace BleachMod.Hitsugaya.Powers;
 /// <summary>一触即発。所有者のターンごとに最初の実氷消費でスタック数分のENを得る。</summary>
 public class FlashpointPower : CustomPowerModel
 {
-    private bool _triggered;
+    // 同一ターン中に解除・再付与されても再発動させない。戦闘・所有者ごとに独立する。
+    private static readonly ConditionalWeakTable<PlayerCombatState, StrongBox<int>> LastTurn = new();
     public override string CustomPackedIconPath => "flashpoint_power.png".PowerImagePath("hitsugaya");
     public override string CustomBigIconPath => CustomPackedIconPath;
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    public override Task BeforeSideTurnStart(PlayerChoiceContext choiceContext, CombatSide side,
-        IReadOnlyList<Creature> participants, ICombatState combatState)
-    {
-        if (participants.Contains(Owner))
-            _triggered = false;
-        return Task.CompletedTask;
-    }
-
     public async Task AfterIceSpent(Player player)
     {
-        if (_triggered || player.Creature != Owner || !Owner.IsAlive || Amount <= 0 ||
+        if (player.Creature != Owner || player.PlayerCombatState is not { } state || !Owner.IsAlive || Amount <= 0 ||
             CombatManager.Instance.IsOverOrEnding)
             return;
-        _triggered = true;
+        var last = LastTurn.GetOrCreateValue(state);
+        if (last.Value == state.TurnNumber)
+            return;
+        last.Value = state.TurnNumber;
         await PlayerCmd.GainEnergy(Amount, player);
     }
-    // TODO: 同一ターンのパワー再付与、敵ターン中の自動使用、リプレイ・マルチ同期を実機確認。
 }
