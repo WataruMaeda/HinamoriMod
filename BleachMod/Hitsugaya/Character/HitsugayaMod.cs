@@ -25,6 +25,9 @@ public class HitsugayaMod : PlaceholderCharacterModel
     public override CharacterGender Gender => CharacterGender.Masculine;
     public override string CustomVisualPath => "res://BleachMod/Hitsugaya/Character/hitsugaya_idle.tscn";
 
+    /// <summary>休憩所で焚き火に向かって座る専用シーン。</summary>
+    public override string CustomRestSiteAnimPath => "res://BleachMod/scenes/hitsugaya_rest.tscn";
+
     /// <summary>初期HP</summary>
     public override int StartingHp => 75;
     

@@ -83,4 +83,7 @@ public class HinamoriMod : PlaceholderCharacterModel
 
     /// <summary>戦闘画面の雛森桃：8フレームの待機アニメーションを表示</summary>
     public override string CustomVisualPath => "res://BleachMod/scenes/hinamori_idle.tscn";
+
+    /// <summary>休憩所で焚き火に向かって座る専用シーン。</summary>
+    public override string CustomRestSiteAnimPath => "res://BleachMod/scenes/hinamori_rest.tscn";
 }
