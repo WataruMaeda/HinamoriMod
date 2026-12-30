@@ -28,6 +28,9 @@ public class HitsugayaMod : PlaceholderCharacterModel
     /// <summary>休憩所で焚き火に向かって座る専用シーン。</summary>
     public override string CustomRestSiteAnimPath => "res://BleachMod/scenes/hitsugaya_rest.tscn";
 
+    /// <summary>ショップでは通常時の待機モーションを繰り返す。</summary>
+    public override string CustomMerchantAnimPath => "res://BleachMod/scenes/hitsugaya_merchant.tscn";
+
     /// <summary>初期HP</summary>
     public override int StartingHp => 75;
     

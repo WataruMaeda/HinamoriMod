@@ -86,4 +86,7 @@ public class HinamoriMod : PlaceholderCharacterModel
 
     /// <summary>休憩所で焚き火に向かって座る専用シーン。</summary>
     public override string CustomRestSiteAnimPath => "res://BleachMod/scenes/hinamori_rest.tscn";
+
+    /// <summary>ショップでは通常時の待機モーションを繰り返す。</summary>
+    public override string CustomMerchantAnimPath => "res://BleachMod/scenes/hinamori_merchant.tscn";
 }

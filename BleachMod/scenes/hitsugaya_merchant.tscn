@@ -1,0 +1,34 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_00.png" id="idle0"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_01.png" id="idle1"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_02.png" id="idle2"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_03.png" id="idle3"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_04.png" id="idle4"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_05.png" id="idle5"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_06.png" id="idle6"]
+[ext_resource type="Texture2D" path="res://BleachMod/images/hitsugaya/character/main/idle_07.png" id="idle7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_idle"]
+animations = [{
+"frames": [{ "duration": 1.0, "texture": ExtResource("idle0") },
+{ "duration": 1.0, "texture": ExtResource("idle1") },
+{ "duration": 1.0, "texture": ExtResource("idle2") },
+{ "duration": 1.0, "texture": ExtResource("idle3") },
+{ "duration": 1.0, "texture": ExtResource("idle4") },
+{ "duration": 1.0, "texture": ExtResource("idle5") },
+{ "duration": 1.0, "texture": ExtResource("idle6") },
+{ "duration": 1.0, "texture": ExtResource("idle7") }],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}]
+
+[node name="HitsugayaMerchant" type="Node2D"]
+
+[node name="Visuals" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -148)
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_idle")
+animation = &"idle"
+autoplay = "idle"
