@@ -202,7 +202,7 @@
   "BLEACHMOD-SOTEN_NI_ZASE_TOSHIRO.description": "Generate {Ice:diff()} Ice.",
   "BLEACHMOD-HYORINMARU_TOSHIRO.title": "Hyorinmaru",
   "BLEACHMOD-HYORINMARU_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nDeal {Damage:diff()} damage.\nApply {Chill:diff()} Chill.",
-  "BLEACHMOD-BATTLEFIELD_AWARENESS_TOSHIRO.title": "Battlefield Awareness",
+  "BLEACHMOD-BATTLEFIELD_AWARENESS_TOSHIRO.title": "Calm Analysis",
   "BLEACHMOD-BATTLEFIELD_AWARENESS_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].\nDraw 2 cards.",
   "BLEACHMOD-PARRY_TOSHIRO.title": "A Blade Turned Against Me",
   "BLEACHMOD-PARRY_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold].",

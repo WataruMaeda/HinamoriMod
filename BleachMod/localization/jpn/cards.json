@@ -202,7 +202,7 @@
   "BLEACHMOD-SOTEN_NI_ZASE_TOSHIRO.description": "氷{Ice:diff()}を生成する。",
   "BLEACHMOD-HYORINMARU_TOSHIRO.title": "氷輪丸",
   "BLEACHMOD-HYORINMARU_TOSHIRO.description": "氷{Ice:diff()}を消費する。\n{Damage:diff()}ダメージを与える。\n氷結{Chill:diff()}を付与する。",
-  "BLEACHMOD-BATTLEFIELD_AWARENESS_TOSHIRO.title": "戦況把握",
+  "BLEACHMOD-BATTLEFIELD_AWARENESS_TOSHIRO.title": "冷静な分析",
   "BLEACHMOD-BATTLEFIELD_AWARENESS_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\nカードを2枚引く。",
   "BLEACHMOD-PARRY_TOSHIRO.title": "向けられた刃",
   "BLEACHMOD-PARRY_TOSHIRO.description": "{Block:diff()}[gold]ブロック[/gold]を得る。",

@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 戦況把握。1ENで5ブロックを得て2枚引く。強化で8ブロック。
+/// 冷静な分析。1ENで5ブロックを得て2枚引く。強化で8ブロック。
 /// </summary>
 public class BattlefieldAwarenessToshiro : HitsugayaModCard
 {
