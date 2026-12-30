@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>氷壁の反撃。1EN。現在のブロックに等しいダメージを敵1体に与える。強化で0EN。ブロックは消費しない。</summary>
+/// <summary>警告。1EN。現在のブロックに等しいダメージを敵1体に与える。強化で0EN。ブロックは消費しない。</summary>
 public class IceWallCounterToshiro : HitsugayaModCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>

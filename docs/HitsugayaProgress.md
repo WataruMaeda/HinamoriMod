@@ -302,7 +302,7 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 レアスキル、2→1EN、廃棄。生存中の自分の人形の現在HPを半分にして切り捨て、破壊後に本人を回復。二重の備えの復活より前に回復量を確定。HP1でも破壊し回復は0。日英翻訳追加。画像 ice_reclamation_toshiro.png は未追加。ビルド、復活、マルチ同期、自動使用時の挙動は未確認。
 
 ## アタック5種・スキル4種追加
-- 氷壁の反撃（IceWallCounterToshiro）
+- 警告（IceWallCounterToshiro）
 - 渾身の一撃（MightyBlowToshiro）
 - 氷雪の嵐（SnowstormToshiro）
 - 一刀両断（CleaveInTwoToshiro）
