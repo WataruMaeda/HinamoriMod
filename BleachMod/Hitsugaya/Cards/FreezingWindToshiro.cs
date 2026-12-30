@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>凍てつく風。1EN。6ブロックを得て敵1体に氷結3を付与。強化で9ブロック。</summary>
+/// <summary>迫り来る脅威。1EN。6ブロックを得て敵1体に氷結3を付与。強化で9ブロック。</summary>
 public class FreezingWindToshiro : HitsugayaModCard
 {
     public override bool GainsBlock => true;

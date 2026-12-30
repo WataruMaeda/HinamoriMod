@@ -308,7 +308,7 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 - 一刀両断（CleaveInTwoToshiro）
 - 氷結の刃（FlashFreezeToshiro）
 - 無言の誓い（RegroupToshiro）
-- 凍てつく風（FreezingWindToshiro）
+- 迫り来る脅威（FreezingWindToshiro、通常・拡大画像はDrive保存済み、GitHub未追加）
 - 守りたかったもの（RevivedMemoryToshiro）
 - 精巧な氷像（IntricateIceSculptureToshiro）
 
