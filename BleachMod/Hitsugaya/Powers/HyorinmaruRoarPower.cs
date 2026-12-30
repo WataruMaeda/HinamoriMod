@@ -36,7 +36,7 @@ public class HyorinmaruRoarPower : CustomPowerModel
                     return;
 
                 var target = player.RunState.Rng.CombatTargets.NextItem(enemies)!;
-                await CreatureCmd.Damage(context, target, 5m, ValueProp.Unpowered, Owner, play.Card);
+                await CreatureCmd.Damage(context, target, 5m, ValueProp.Unpowered, Owner, play.Card, play);
                 if (Owner.IsAlive && target.IsAlive && !CombatManager.Instance.IsOverOrEnding)
                     await PowerCmd.Apply<ChillPower>(context, target, 2m, Owner, play.Card);
             }

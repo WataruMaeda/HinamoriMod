@@ -35,7 +35,7 @@ public class CaptainHitsugayaPower : CustomPowerModel
                 return;
 
             var target = player.RunState.Rng.CombatTargets.NextItem(enemies)!;
-            await CreatureCmd.Damage(context, target, damage, ValueProp.Unpowered, Owner, null);
+            await CreatureCmd.Damage(context, target, damage, ValueProp.Unpowered, Owner);
         }
     }
 }
