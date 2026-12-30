@@ -298,8 +298,8 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 ## 藍染.....！（RecklessStrikeToshiro）
 0EN・アンコモン。抑えられない怒りと同じ属性で自傷2を先に処理し、生存・戦闘継続・対象を確認して単体10（強化14）ダメージ。日英翻訳追加。画像 reckless_strike_toshiro.png は通常・bigともにDrive保存済み。GitHubには未追加。ビルド、冬の花火による軽減、逆鱗の筋力反映、自傷致死時の中断、自動使用は実機未確認。
 
-## 氷の還元（IceReclamationToshiro）
-レアスキル、2→1EN、廃棄。生存中の自分の人形の現在HPを半分にして切り捨て、破壊後に本人を回復。二重の備えの復活より前に回復量を確定。HP1でも破壊し回復は0。日英翻訳追加。画像 ice_reclamation_toshiro.png は未追加。ビルド、復活、マルチ同期、自動使用時の挙動は未確認。
+## 氷の代償（IceReclamationToshiro）
+レアスキル、2→1EN、廃棄。生存中の自分の人形の現在HPを半分にして切り捨て、破壊後に本人を回復。二重の備えの復活より前に回復量を確定。HP1でも破壊し回復は0。日英翻訳追加。画像 ice_reclamation_toshiro.png は通常・bigともにDrive保存済み。GitHub未追加。ビルド、復活、マルチ同期、自動使用時の挙動は未確認。
 
 ## アタック5種・スキル4種追加
 - 警告（IceWallCounterToshiro）

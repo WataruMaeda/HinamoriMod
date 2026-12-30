@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 namespace BleachMod.Hitsugaya.Cards;
 
 /// <summary>
-/// 氷の還元。2ENで氷の人形を破壊し、現在HPの半分を切り捨てて自身を回復する。
+/// 氷の代償。2ENで氷の人形を破壊し、現在HPの半分を切り捨てて自身を回復する。
 /// 強化で1EN。廃棄。生きた人形が必要。
 /// </summary>
 public class IceReclamationToshiro : HitsugayaModCard
