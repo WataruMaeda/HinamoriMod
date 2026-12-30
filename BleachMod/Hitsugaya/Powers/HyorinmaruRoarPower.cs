@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.Entities.Powers;
 
 namespace BleachMod.Hitsugaya.Powers;
 
-/// <summary>氷輪丸の咆哮。解放した氷1個につき、スタック数だけ5ダメージと氷結2を繰り返す。</summary>
+/// <summary>咲き誇る氷華。解放した氷1個につき、スタック数だけ5ダメージと氷結2を繰り返す。</summary>
 public class HyorinmaruRoarPower : CustomPowerModel
 {
     public override string CustomPackedIconPath => "ice_power.png".PowerImagePath("hitsugaya");

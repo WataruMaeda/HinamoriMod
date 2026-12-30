@@ -6,7 +6,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>氷輪丸の咆哮。2EN。氷1個の解放ごとにランダムな敵に5ダメージと氷結2。強化で1EN。</summary>
+/// <summary>咲き誇る氷華。2EN。氷1個の解放ごとにランダムな敵に5ダメージと氷結2。強化で1EN。</summary>
 public class HyorinmaruRoarToshiro : HitsugayaModCard
 {
     public HyorinmaruRoarToshiro() : base(2, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }

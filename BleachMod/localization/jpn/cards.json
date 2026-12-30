@@ -19,7 +19,7 @@
   "BLEACHMOD-FROZEN_TOUCH_TOSHIRO.description": "自身と氷の人形に[gold]氷の棘[/gold]{IceThornsPower:diff()}を付与する。\n人形がいない場合、人形の分は次の召喚時に付与する。",
   "BLEACHMOD-HYORINMARU_RESONANCE_TOSHIRO.title": "氷輪丸の共鳴",
   "BLEACHMOD-HYORINMARU_RESONANCE_TOSHIRO.description": "パワーカードを使用するたびに[gold]氷[/gold]を{HyorinmaruResonancePower:diff()}個生成する。",
-  "BLEACHMOD-HYORINMARU_ROAR_TOSHIRO.title": "氷輪丸の咆哮",
+  "BLEACHMOD-HYORINMARU_ROAR_TOSHIRO.title": "咲き誇る氷華",
   "BLEACHMOD-HYORINMARU_ROAR_TOSHIRO.description": "[gold]氷[/gold]を1個解放するたびに、ランダムな敵1体に5ダメージを与え、氷結2を付与する。",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.title": "ミルフィーユ大作戦",
   "BLEACHMOD-OPERATION_MILLE_FEUILLE_TOSHIRO.description": "ターン終了時と氷の解放時、[gold]氷[/gold]1個につき追加で{OperationMilleFeuillePower:diff()}ブロックを得る。",
