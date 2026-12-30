@@ -294,3 +294,6 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 
 ## 初期カード「氷輪丸」の調整
 氷結を通常5、強化後8に変更。1EN、氷1消費、10ダメージは維持。日英の説明はChillを参照。ビルド・実機未確認。
+
+## 捨て身の一撃（RecklessStrikeToshiro）
+0EN・アンコモン。抑えられない怒りと同じ属性で自傷2を先に処理し、生存・戦闘継続・対象を確認して単体10（強化14）ダメージ。日英翻訳追加。画像 reckless_strike_toshiro.png は未追加。ビルド、冬の花火による軽減、逆鱗の筋力反映、自傷致死時の中断、自動使用は実機未確認。

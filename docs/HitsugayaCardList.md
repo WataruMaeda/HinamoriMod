@@ -27,6 +27,7 @@
 | 捨て身の策 | Skill | Uncommon | 1→1 | 手札をすべて廃棄。廃棄1枚につき氷の人形4→6。自身は廃棄しない | C#・日英翻訳追加済、画像待ち・実機未確認（DesperateGambitToshiro） |
 | 氷の壁 | Skill | Uncommon | 2→2 | 10→12ブロック、氷2生成 | C#・日英翻訳追加済・未検証（IceWallToshiro、Ice Wall） |
 | 真空多層氷壁 | Skill | Uncommon | 1→1 | 氷2消費、18→24ブロック | C#・日英翻訳追加済・未検証（ShinkuTasoHyohekiToshiro、Shinku Taso Hyoheki、画像 shinku_taso_hyoheki_toshiro.png はDrive保存済） |
+| 捨て身の一撃 | Attack | Uncommon | 0→0 | 自身にブロック不可の2ダメージ後、敵1体に10→14ダメージ | 実機未確認（RecklessStrikeToshiro、Reckless Strike、画像未追加） |
 | 真空の氷刃 | Attack | Uncommon | 1→1 | 氷2消費、20→26ダメージ | C#・日英翻訳追加済・未検証（ShinkuNoHyojinToshiro、Shinku no Hyojin、画像 shinku_no_hyojin_toshiro.png はDrive保存済） |
 | 氷の霧 | Skill | Uncommon | 1→1 | 7→10ブロック、次のターン開始時にブロックを失わない | C#・日英翻訳追加済・未検証（IceMistToshiro、Ice Mist、画像 ice_mist_toshiro.png はDrive保存済） |
 | 仲裁 | Power | Rare | 2→1 | 毎ターン最初の攻撃ヒットをブロック前に半減、重複で回数増加 | 軽減・回数管理実装済み・実機未確認（MediationToshiro、Mediation） |

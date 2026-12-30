@@ -173,6 +173,8 @@
   "BLEACHMOD-ICE_GREATSWORD_TOSHIRO.description": "Deal {Damage:diff()} damage.\nGenerate {Ice:diff()} [gold]Ice[/gold].",
   "BLEACHMOD-ICE_BULLET_TOSHIRO.title": "Ice Bullet",
   "BLEACHMOD-ICE_BULLET_TOSHIRO.description": "Spend {Ice:diff()} Ice.\nDeal {Damage:diff()} damage.",
+  "BLEACHMOD-RECKLESS_STRIKE_TOSHIRO.title": "Reckless Strike",
+  "BLEACHMOD-RECKLESS_STRIKE_TOSHIRO.description": "Deal {SelfDamage:diff()} unblockable damage to yourself.\nDeal {Damage:diff()} damage.",
   "BLEACHMOD-ICE_PEBBLE_TOSHIRO.title": "Ice Pebble",
   "BLEACHMOD-ICE_PEBBLE_TOSHIRO.description": "Deal {Damage:diff()} damage.\nApply {Chill:diff()} [gold]Chill[/gold].",
   "BLEACHMOD-ICE_BLADE_TOSHIRO.title": "Ice Blade",
