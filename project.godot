@@ -10,9 +10,9 @@ config_version=5
 
 [application]
 
-config/name="HinamoriMod"
+config/name="BleachMod"
 config/features=PackedStringArray("4.5", "C#", "Mobile")
-config/icon="res://HinamoriMod/mod_image.png"
+config/icon="res://BleachMod/mod_image.png"
 
 [display]
 
@@ -24,7 +24,7 @@ window/stretch/aspect="expand"
 
 [dotnet]
 
-project/assembly_name="HinamoriMod"
+project/assembly_name="BleachMod"
 
 [rendering]
 

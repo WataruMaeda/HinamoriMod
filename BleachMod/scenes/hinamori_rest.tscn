@@ -1,0 +1,40 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://BleachMod/images/hinamori/character/rest.png" id="1_rest"]
+
+[node name="HinamoriRestSite" type="Node2D"]
+
+[node name="Visuals" type="Sprite2D" parent="."]
+position = Vector2(44, 0)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("1_rest")
+
+[node name="ControlRoot" type="Control" parent="."]
+
+[node name="SelectionReticle" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+offset_left = -73.0
+offset_top = -235.0
+offset_right = 156.0
+offset_bottom = 235.0
+
+[node name="Hitbox" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+offset_left = -73.0
+offset_top = -235.0
+offset_right = 156.0
+offset_bottom = 235.0
+
+[node name="ThoughtBubbleLeft" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+offset_left = -60.0
+offset_top = -215.0
+offset_right = -60.0
+offset_bottom = -215.0
+
+[node name="ThoughtBubbleRight" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+offset_left = 145.0
+offset_top = -215.0
+offset_right = 145.0
+offset_bottom = -215.0
