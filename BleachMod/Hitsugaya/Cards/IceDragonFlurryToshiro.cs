@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>氷竜乱舞。X回、ランダムな敵に5ダメージを与えて氷1を生成。強化で各7ダメージ。</summary>
+/// <summary>俺の武器。X回、ランダムな敵に5ダメージを与えて氷1を生成。強化で各7ダメージ。</summary>
 public class IceDragonFlurryToshiro : HitsugayaModCard
 {
     protected override bool HasEnergyCostX => true;

@@ -14,7 +14,7 @@
 ## 通常カード
 | 名前 | タイプ | レアリティ | EN 通常→強化 | 効果 | 状態 |
 | --- | --- | --- | --- | --- | --- |
-| 氷竜乱舞 | Attack | Rare | X | ランダムな敵1体に5→7ダメージ＋氷1生成をX回。毎回再抽選 | 実機未確認（IceDragonFlurryToshiro） |
+| 俺の武器 | Attack | Rare | X | ランダムな敵1体に5→7ダメージ＋氷1生成をX回。毎回再抽選 | 実機未確認（IceDragonFlurryToshiro） |
 | 真っ向勝負 | Attack | Common | 2 | 単体14→18ダメージ、氷2生成 | 実機未確認（IceGreatswordToshiro） |
 | 氷の弾丸 | Attack | Common | 0 | 氷1消費、単体8→11ダメージ | 実機未確認（IceBulletToshiro） |
 | 氷の飛礫 | Attack | Common | 0 | 単体3ダメージ、氷結3→5、氷消費なし | 実機未確認（IcePebbleToshiro） |

@@ -169,7 +169,7 @@
   "BLEACHMOD-SLASH_TOSHIRO.description": "{Damage:diff()} damage.",
   "BLEACHMOD-SHUNPO_TOSHIRO.title": "Shunpo",
   "BLEACHMOD-SHUNPO_TOSHIRO.description": "Gain {Block:diff()} Block.",
-  "BLEACHMOD-ICE_DRAGON_FLURRY_TOSHIRO.title": "Ice Dragon Flurry",
+  "BLEACHMOD-ICE_DRAGON_FLURRY_TOSHIRO.title": "My Weapon",
   "BLEACHMOD-ICE_DRAGON_FLURRY_TOSHIRO.description": "Repeat X times: Deal {Damage:diff()} damage to a random enemy and generate {Ice} [gold]Ice[/gold].",
   "BLEACHMOD-ICE_GREATSWORD_TOSHIRO.title": "Head-On Clash",
   "BLEACHMOD-ICE_GREATSWORD_TOSHIRO.description": "Deal {Damage:diff()} damage.\nGenerate {Ice:diff()} [gold]Ice[/gold].",
