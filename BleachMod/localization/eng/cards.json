@@ -75,6 +75,8 @@
   "BLEACHMOD-ROUND_LOCK_FAN_MOMO.description": "Gain {Block:diff()} Block.",
   "BLEACHMOD-HANGING_STAR_MOMO.title": "Tsuriboshi",
   "BLEACHMOD-HANGING_STAR_MOMO.description": "Gain {Block:diff()} Block.\n[gold]Retain[/gold].\nReturn this card to your hand after playing it.\nAllied Rescue can automatically play each Tsuriboshi only once per turn.",
+  "BLEACHMOD-HITSUGAYA_KUN_MOMO.title": "Hitsugaya-kun!",
+  "BLEACHMOD-HITSUGAYA_KUN_MOMO.description": "Choose 1 of 3 random {IfUpgraded:show:upgraded }Hitsugaya cards and play it for free.",
   "BLEACHMOD-TRACING_SPARROW_MOMO.title": "Tracing Sparrow",
   "BLEACHMOD-TRACING_SPARROW_MOMO.description": "Choose 1 of 3 random cards and add it to your hand.\nIt costs 0 Energy and 0 Chant this turn and gains {Replay:diff()} [gold]Replay[/gold].",
   "BLEACHMOD-DEVOTED_HEART_MOMO.title": "Devoted Heart",
