@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace BleachMod.Hitsugaya.Cards;
 
-/// <summary>蘇る記憶。2EN。廃棄札から1枚選んで無料で使用する。強化で1EN。自身は廃棄しない。</summary>
+/// <summary>守りたかったもの。2EN。廃棄札から1枚選んで無料で使用する。強化で1EN。自身は廃棄しない。</summary>
 public class RevivedMemoryToshiro : HitsugayaModCard
 {
     protected override bool IsPlayable => base.IsPlayable &&

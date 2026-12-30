@@ -189,7 +189,7 @@
   "BLEACHMOD-REGROUP_TOSHIRO.description": "Discard your hand, then draw that many cards.",
   "BLEACHMOD-FREEZING_WIND_TOSHIRO.title": "Freezing Wind",
   "BLEACHMOD-FREEZING_WIND_TOSHIRO.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {Chill:diff()} Chill.",
-  "BLEACHMOD-REVIVED_MEMORY_TOSHIRO.title": "Revived Memory",
+  "BLEACHMOD-REVIVED_MEMORY_TOSHIRO.title": "What I Wanted to Protect",
   "BLEACHMOD-REVIVED_MEMORY_TOSHIRO.description": "Choose 1 card from your Exhaust Pile and play it for free.",
   "BLEACHMOD-REVIVED_MEMORY_TOSHIRO.selectionScreenPrompt": "Choose a card from your Exhaust Pile to play.",
   "BLEACHMOD-INTRICATE_ICE_SCULPTURE_TOSHIRO.title": "Intricate Ice Sculpture",

@@ -309,7 +309,7 @@ HitsugayaEmberCounterPatch と NHitsugayaEmberCounter を追加。雛森側の�
 - 瞬間凍結（FlashFreezeToshiro）
 - 仕切り直し（RegroupToshiro）
 - 凍てつく風（FreezingWindToshiro）
-- 蘇る記憶（RevivedMemoryToshiro）
+- 守りたかったもの（RevivedMemoryToshiro）
 - 精巧な氷像（IntricateIceSculptureToshiro）
 
-日英翻訳とカード本体を追加。画像は未追加。仕切り直しは DiscardAndDraw で手札を一括処理し、引き直し後にスライを解決。蘇る記憶は廃棄札を1枚選んで本体の AutoPlay で使用し、自身に廃棄なし。精巧な氷像はレア・3EN・保留で召喚後の最大HPまで回復。ビルド、ブロック参照の表示、スライ複数枚、廃棄札の選択と使用後の移動、復活・マルチ同期は実機未確認。
+日英翻訳とカード本体を追加。画像は未追加。仕切り直しは DiscardAndDraw で手札を一括処理し、引き直し後にスライを解決。守りたかったものは廃棄札を1枚選んで本体の AutoPlay で使用し、自身に廃棄なし。精巧な氷像はレア・3EN・保留で召喚後の最大HPまで回復。ビルド、ブロック参照の表示、スライ複数枚、廃棄札の選択と使用後の移動、復活・マルチ同期は実機未確認。
