@@ -154,5 +154,20 @@
   "BLEACHMOD-SECRETS_OF_STEALTH_POWER.smartDescription": "[gold]Hidden Blades[/gold] gain [gold]Retain[/gold].\nYour first [gold]Hidden Blade[/gold] each turn deals {Amount} additional damage.",
   "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.title": "Rain of Hidden Blades",
   "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.description": "[gold]Hidden Blades[/gold] target ALL enemies.",
-  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.smartDescription": "[gold]Hidden Blades[/gold] target ALL enemies."
+  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.smartDescription": "[gold]Hidden Blades[/gold] target ALL enemies.",
+  "BLEACHMOD-HAKUDA_MASTERY_POWER.title": "Hakuda Mastery",
+  "BLEACHMOD-HAKUDA_MASTERY_POWER.description": "Draw 1 cards the first time a card is played via [gold]Sly[/gold] each turn.",
+  "BLEACHMOD-HAKUDA_MASTERY_POWER.smartDescription": "Draw {Amount} cards the first time a card is played via [gold]Sly[/gold] each turn.",
+  "BLEACHMOD-FLASH_GODDESS_POWER.title": "Flash Goddess Yoruichi",
+  "BLEACHMOD-FLASH_GODDESS_POWER.description": "Add 2 [gold]Hidden Blades[/gold] to your hand the first time an Attack is played via [gold]Sly[/gold] each turn.",
+  "BLEACHMOD-FLASH_GODDESS_POWER.smartDescription": "Add {Amount} [gold]Hidden Blades[/gold] to your hand the first time an Attack is played via [gold]Sly[/gold] each turn.",
+  "BLEACHMOD-ONMITSUKIDO_TRAINING_POWER.title": "Onmitsukido Training",
+  "BLEACHMOD-ONMITSUKIDO_TRAINING_POWER.description": "Gain 1 [gold]Dexterity[/gold] for every 3 cards discarded in a turn.",
+  "BLEACHMOD-ONMITSUKIDO_TRAINING_POWER.smartDescription": "Gain {Amount} [gold]Dexterity[/gold] for every 3 cards discarded in a turn.",
+  "BLEACHMOD-UPGRADED_ONMITSUKIDO_TRAINING_POWER.title": "Onmitsukido Training+",
+  "BLEACHMOD-UPGRADED_ONMITSUKIDO_TRAINING_POWER.description": "Gain 1 [gold]Dexterity[/gold] for every 2 cards discarded in a turn.",
+  "BLEACHMOD-UPGRADED_ONMITSUKIDO_TRAINING_POWER.smartDescription": "Gain {Amount} [gold]Dexterity[/gold] for every 2 cards discarded in a turn.",
+  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.title": "Onmitsukido Mastery",
+  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.description": "Each Skill you play gains [gold]Sly[/gold] for this combat.",
+  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.smartDescription": "Each Skill you play gains [gold]Sly[/gold] for this combat."
 }

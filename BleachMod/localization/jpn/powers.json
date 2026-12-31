@@ -155,5 +155,20 @@
   "BLEACHMOD-SECRETS_OF_STEALTH_POWER.smartDescription": "[gold]暗剣[/gold]に[gold]保留[/gold]を付与する。\n毎ターン最初の[gold]暗剣[/gold]のダメージが{Amount}増える。",
   "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.title": "暗剣の雨",
   "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.description": "[gold]暗剣[/gold]が敵全体を攻撃するようになる。",
-  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.smartDescription": "[gold]暗剣[/gold]が敵全体を攻撃するようになる。"
+  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.smartDescription": "[gold]暗剣[/gold]が敵全体を攻撃するようになる。",
+  "BLEACHMOD-HAKUDA_MASTERY_POWER.title": "白打の極意",
+  "BLEACHMOD-HAKUDA_MASTERY_POWER.description": "毎ターン最初の[gold]スライ[/gold]による自動プレイ時にカードを1枚引く。",
+  "BLEACHMOD-HAKUDA_MASTERY_POWER.smartDescription": "毎ターン最初の[gold]スライ[/gold]による自動プレイ時にカードを{Amount}枚引く。",
+  "BLEACHMOD-FLASH_GODDESS_POWER.title": "瞬神夜一",
+  "BLEACHMOD-FLASH_GODDESS_POWER.description": "毎ターン最初の[gold]スライ[/gold]によるアタック自動プレイ時に[gold]暗剣[/gold]2枚を手札に加える。",
+  "BLEACHMOD-FLASH_GODDESS_POWER.smartDescription": "毎ターン最初の[gold]スライ[/gold]によるアタック自動プレイ時に[gold]暗剣[/gold]{Amount}枚を手札に加える。",
+  "BLEACHMOD-ONMITSUKIDO_TRAINING_POWER.title": "隠密機動の心得",
+  "BLEACHMOD-ONMITSUKIDO_TRAINING_POWER.description": "ターン中にカードを3枚捨てるごとに[gold]敏捷[/gold]1を得る。",
+  "BLEACHMOD-ONMITSUKIDO_TRAINING_POWER.smartDescription": "ターン中にカードを3枚捨てるごとに[gold]敏捷[/gold]{Amount}を得る。",
+  "BLEACHMOD-UPGRADED_ONMITSUKIDO_TRAINING_POWER.title": "隠密機動の心得＋",
+  "BLEACHMOD-UPGRADED_ONMITSUKIDO_TRAINING_POWER.description": "ターン中にカードを2枚捨てるごとに[gold]敏捷[/gold]1を得る。",
+  "BLEACHMOD-UPGRADED_ONMITSUKIDO_TRAINING_POWER.smartDescription": "ターン中にカードを2枚捨てるごとに[gold]敏捷[/gold]{Amount}を得る。",
+  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.title": "隠密機動の極意",
+  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.description": "この戦闘中、スキルを使用するたび、そのカードに[gold]スライ[/gold]を付与する。",
+  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.smartDescription": "この戦闘中、スキルを使用するたび、そのカードに[gold]スライ[/gold]を付与する。"
 }
