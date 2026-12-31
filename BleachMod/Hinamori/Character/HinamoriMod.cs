@@ -22,6 +22,10 @@ public class HinamoriMod : PlaceholderCharacterModel
     public static readonly Color Color = new("ff69b4");
 
     public override Color NameColor => Color;
+
+    /// <summary>マップの手描き線とピンに使う色。</summary>
+    public override Color MapDrawingColor => Color;
+
     public override CharacterGender Gender => CharacterGender.Feminine;
 
     /// <summary>初期HP</summary>

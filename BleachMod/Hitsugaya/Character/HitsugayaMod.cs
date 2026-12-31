@@ -22,6 +22,10 @@ public class HitsugayaMod : PlaceholderCharacterModel
     public static readonly Color Color = new("75d9ef");
 
     public override Color NameColor => Color;
+    
+    /// <summary>マップの手描き線とピンに使う色。</summary>
+    public override Color MapDrawingColor => Color;
+
     public override CharacterGender Gender => CharacterGender.Masculine;
     public override string CustomVisualPath => "res://BleachMod/Hitsugaya/Character/hitsugaya_idle.tscn";
 
