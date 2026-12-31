@@ -176,5 +176,8 @@
   "BLEACHMOD-SHUNKO_POWER.smartDescription": "[gold]スライ[/gold]でカードを自動プレイするたびに、カードを1枚引き、ランダムな敵1体に4ダメージを与える。",
   "BLEACHMOD-RAIJIN_SENKEI_POWER.title": "瞬閧・雷神戦形",
   "BLEACHMOD-RAIJIN_SENKEI_POWER.description": "自分のターン終了時、敵全体に自身の[gold]敏捷[/gold]に等しいダメージを与える。",
-  "BLEACHMOD-RAIJIN_SENKEI_POWER.smartDescription": "自分のターン終了時、敵全体に自身の[gold]敏捷[/gold]に等しいダメージを与える。"
+  "BLEACHMOD-RAIJIN_SENKEI_POWER.smartDescription": "自分のターン終了時、敵全体に自身の[gold]敏捷[/gold]に等しいダメージを与える。",
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.title": "瞬霳黒猫戦姫",
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.description": "戦闘終了まで混乱状態になる。自分のターン開始時、筋力2と敏捷2を得る。",
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.smartDescription": "戦闘終了まで混乱状態になる。自分のターン開始時、筋力2と敏捷2を得る。"
 }

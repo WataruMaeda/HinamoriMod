@@ -368,5 +368,7 @@
   "BLEACHMOD-SHUNKO_YORUICHI.title": "Shunko",
   "BLEACHMOD-SHUNKO_YORUICHI.description": "Gain 2 [gold]Dexterity[/gold].\nWhenever you automatically play a card with [gold]Sly[/gold], draw 1 card and deal 4 damage to a random enemy.",
   "BLEACHMOD-RAIJIN_SENKEI_YORUICHI.title": "Shunko: Raijin Senkei",
-  "BLEACHMOD-RAIJIN_SENKEI_YORUICHI.description": "At the end of your turn, deal damage equal to your [gold]Dexterity[/gold] to ALL enemies."
+  "BLEACHMOD-RAIJIN_SENKEI_YORUICHI.description": "At the end of your turn, deal damage equal to your [gold]Dexterity[/gold] to ALL enemies.\nAdd a Shunryu Kokubyo Senki to your hand.",
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_YORUICHI.title": "Shunryu Kokubyo Senki",
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_YORUICHI.description": "Become Confused for the rest of combat. At the start of your turn, gain 2 Strength and 2 Dexterity."
 }

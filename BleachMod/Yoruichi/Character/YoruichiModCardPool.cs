@@ -19,7 +19,7 @@ public class YoruichiModCardPool : CustomCardPoolModel
 
     // 均等抽選の報酬でも暗剣を候補に含めない。直接生成用のモデル登録は維持する。
     protected override IEnumerable<CardModel> FilterThroughEpochs(UnlockState unlockState, IEnumerable<CardModel> cards) =>
-        base.FilterThroughEpochs(unlockState, cards).Where(card => card is not HiddenBladeYoruichi);
+        base.FilterThroughEpochs(unlockState, cards).Where(card => card is not HiddenBladeYoruichi and not ShunryuKokubyoSenkiYoruichi);
 
     public override string BigEnergyIconPath => "Common/charui/big_energy.png".ImagePath();
     public override string TextEnergyIconPath => "Common/charui/text_energy.png".ImagePath();

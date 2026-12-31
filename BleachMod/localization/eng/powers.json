@@ -175,5 +175,8 @@
   "BLEACHMOD-SHUNKO_POWER.smartDescription": "Whenever you automatically play a card with [gold]Sly[/gold], draw 1 card and deal 4 damage to a random enemy.",
   "BLEACHMOD-RAIJIN_SENKEI_POWER.title": "Shunko: Raijin Senkei",
   "BLEACHMOD-RAIJIN_SENKEI_POWER.description": "At the end of your turn, deal damage equal to your [gold]Dexterity[/gold] to ALL enemies.",
-  "BLEACHMOD-RAIJIN_SENKEI_POWER.smartDescription": "At the end of your turn, deal damage equal to your [gold]Dexterity[/gold] to ALL enemies."
+  "BLEACHMOD-RAIJIN_SENKEI_POWER.smartDescription": "At the end of your turn, deal damage equal to your [gold]Dexterity[/gold] to ALL enemies.",
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.title": "Shunryu Kokubyo Senki",
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.description": "Become Confused for the rest of combat. At the start of your turn, gain 2 Strength and 2 Dexterity.",
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.smartDescription": "Become Confused for the rest of combat. At the start of your turn, gain 2 Strength and 2 Dexterity."
 }
