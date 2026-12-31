@@ -28,3 +28,5 @@
 日番谷の進捗: [HitsugayaProgress.md](HitsugayaProgress.md)
 
 雛森の進捗: [HinamoriProgress.md](HinamoriProgress.md)
+
+夜一の進捗: [YoruichiProgress.md](YoruichiProgress.md)

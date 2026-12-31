@@ -28,5 +28,20 @@
   "BLEACHMOD-HITSUGAYA_MOD.cardsModifierTitle": "日番谷冬獅郎のカード",
   "BLEACHMOD-HITSUGAYA_MOD.cardsModifierDescription": "日番谷冬獅郎専用のカードを使用します。",
   "BLEACHMOD-HITSUGAYA_MOD.banter.alive.endTurnPing": "次の手だ。",
-  "BLEACHMOD-HITSUGAYA_MOD.banter.dead.endTurnPing": "くそ……。"
+  "BLEACHMOD-HITSUGAYA_MOD.banter.dead.endTurnPing": "くそ……。",
+  "BLEACHMOD-YORUICHI_MOD.shortTitle": "夜一",
+  "BLEACHMOD-YORUICHI_MOD.title": "四楓院夜一",
+  "BLEACHMOD-YORUICHI_MOD.titleObject": "四楓院夜一",
+  "BLEACHMOD-YORUICHI_MOD.description": "素早い身のこなしで戦い、戦闘中に筋力と敏捷を高める。",
+  "BLEACHMOD-YORUICHI_MOD.pronounObject": "her",
+  "BLEACHMOD-YORUICHI_MOD.possessiveAdjective": "her",
+  "BLEACHMOD-YORUICHI_MOD.pronounPossessive": "hers",
+  "BLEACHMOD-YORUICHI_MOD.pronounSubject": "she",
+  "BLEACHMOD-YORUICHI_MOD.goldMonologue": "何かに使えそうじゃな。",
+  "BLEACHMOD-YORUICHI_MOD.eventDeathPrevention": "まだ終わりではない。",
+  "BLEACHMOD-YORUICHI_MOD.aromaPrinciple": "磨いた技で切り抜ける。",
+  "BLEACHMOD-YORUICHI_MOD.cardsModifierTitle": "四楓院夜一のカード",
+  "BLEACHMOD-YORUICHI_MOD.cardsModifierDescription": "四楓院夜一専用のカードを使用します。",
+  "BLEACHMOD-YORUICHI_MOD.banter.alive.endTurnPing": "次の手を考えよう。",
+  "BLEACHMOD-YORUICHI_MOD.banter.dead.endTurnPing": "ここまでか……。"
 }

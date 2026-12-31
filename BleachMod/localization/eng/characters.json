@@ -28,5 +28,20 @@
   "BLEACHMOD-HITSUGAYA_MOD.cardsModifierTitle": "Toshiro Hitsugaya's Cards",
   "BLEACHMOD-HITSUGAYA_MOD.cardsModifierDescription": "Use cards exclusive to Toshiro Hitsugaya.",
   "BLEACHMOD-HITSUGAYA_MOD.banter.alive.endTurnPing": "Next move.",
-  "BLEACHMOD-HITSUGAYA_MOD.banter.dead.endTurnPing": "Damn..."
+  "BLEACHMOD-HITSUGAYA_MOD.banter.dead.endTurnPing": "Damn...",
+  "BLEACHMOD-YORUICHI_MOD.shortTitle": "Yoruichi",
+  "BLEACHMOD-YORUICHI_MOD.title": "Yoruichi Shihoin",
+  "BLEACHMOD-YORUICHI_MOD.titleObject": "Yoruichi Shihoin",
+  "BLEACHMOD-YORUICHI_MOD.description": "A swift fighter who builds Strength and Dexterity throughout combat.",
+  "BLEACHMOD-YORUICHI_MOD.pronounObject": "her",
+  "BLEACHMOD-YORUICHI_MOD.possessiveAdjective": "her",
+  "BLEACHMOD-YORUICHI_MOD.pronounPossessive": "hers",
+  "BLEACHMOD-YORUICHI_MOD.pronounSubject": "she",
+  "BLEACHMOD-YORUICHI_MOD.goldMonologue": "This may be useful.",
+  "BLEACHMOD-YORUICHI_MOD.eventDeathPrevention": "It's not over yet.",
+  "BLEACHMOD-YORUICHI_MOD.aromaPrinciple": "I will rely on my training.",
+  "BLEACHMOD-YORUICHI_MOD.cardsModifierTitle": "Yoruichi Shihoin's Cards",
+  "BLEACHMOD-YORUICHI_MOD.cardsModifierDescription": "Use cards exclusive to Yoruichi Shihoin.",
+  "BLEACHMOD-YORUICHI_MOD.banter.alive.endTurnPing": "Time for the next move.",
+  "BLEACHMOD-YORUICHI_MOD.banter.dead.endTurnPing": "So this is it..."
 }

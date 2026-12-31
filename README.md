@@ -26,6 +26,8 @@ BLEACHの雛森桃をモチーフにした **Slay the Spire 2** 用MODの開発�
 
 ## 主なコード
 
+- `BleachMod/Yoruichi/` — 夜一の試作キャラクター、初期カード・レリック・専用プール（[仕様](docs/YoruichiSpec.md)、[進捗](docs/YoruichiProgress.md)）
+
 C# は BleachMod 配下で管理します。MOD ID、アセンブリ名、Godot のリソースルートは BleachMod です。旧 ID のセーブ互換性は未確認です。
 
 - `BleachMod/Hitsugaya/` — 日番谷のキャラクター、カード、パワー、レリックなど

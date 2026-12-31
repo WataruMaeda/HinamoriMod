@@ -312,5 +312,9 @@
   "BLEACHMOD-REINFORCEMENTS_TOSHIRO.description": "Generate {Ice:diff()} [gold]Ice[/gold].\nDraw {Cards:diff()} cards."
 ,
   "BLEACHMOD-UNCONTROLLABLE_ANGER_TOSHIRO.title": "Uncontrollable Anger",
-  "BLEACHMOD-UNCONTROLLABLE_ANGER_TOSHIRO.description": "Deal {SelfDamage:diff()} unblockable damage to yourself.\nGenerate {Ice:diff()} [gold]Ice[/gold].\nGain {Energy:diff()} Energy.\nDraw {Cards:diff()} cards."
+  "BLEACHMOD-UNCONTROLLABLE_ANGER_TOSHIRO.description": "Deal {SelfDamage:diff()} unblockable damage to yourself.\nGenerate {Ice:diff()} [gold]Ice[/gold].\nGain {Energy:diff()} Energy.\nDraw {Cards:diff()} cards.",
+  "BLEACHMOD-STRIKE_YORUICHI.title": "Strike",
+  "BLEACHMOD-STRIKE_YORUICHI.description": "Deal {Damage:diff()} damage.",
+  "BLEACHMOD-SHUNPO_YORUICHI.title": "Shunpo",
+  "BLEACHMOD-SHUNPO_YORUICHI.description": "Gain {Block:diff()} Block."
 }
