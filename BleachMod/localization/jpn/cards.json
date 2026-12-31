@@ -370,5 +370,11 @@
   "BLEACHMOD-RAIJIN_SENKEI_YORUICHI.title": "瞬閧・雷神戦形",
   "BLEACHMOD-RAIJIN_SENKEI_YORUICHI.description": "自分のターン終了時、敵全体に自身の[gold]敏捷[/gold]に等しいダメージを与える。\n手札に瞬霳黒猫戦姫を1枚加える。",
   "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_YORUICHI.title": "瞬霳黒猫戦姫",
-  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_YORUICHI.description": "戦闘終了まで混乱状態になる。自分のターン開始時、筋力2と敏捷2を得る。"
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_YORUICHI.description": "戦闘終了まで混乱状態になる。自分のターン開始時、筋力2と敏捷2を得る。",
+  "BLEACHMOD-HAKUDA_FOCUS_YORUICHI.title": "白打の集中",
+  "BLEACHMOD-HAKUDA_FOCUS_YORUICHI.description": "[gold]活力[/gold]{BuffAmount:diff()}を得る。",
+  "BLEACHMOD-WARM_UP_YORUICHI.title": "準備運動",
+  "BLEACHMOD-WARM_UP_YORUICHI.description": "このターン終了時まで[gold]筋力[/gold]{BuffAmount:diff()}と[gold]敏捷[/gold]{BuffAmount:diff()}を得る。",
+  "BLEACHMOD-PHYSICAL_RELEASE_YORUICHI.title": "身体の解放",
+  "BLEACHMOD-PHYSICAL_RELEASE_YORUICHI.description": "[gold]筋力[/gold]{BuffAmount:diff()}と[gold]敏捷[/gold]{BuffAmount:diff()}を得る。"
 }
