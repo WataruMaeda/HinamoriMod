@@ -170,5 +170,8 @@
   "BLEACHMOD-UPGRADED_ONMITSUKIDO_TRAINING_POWER.smartDescription": "ターン中にカードを2枚捨てるごとに[gold]敏捷[/gold]{Amount}を得る。",
   "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.title": "隠密機動の極意",
   "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.description": "この戦闘中、スキルを使用するたび、そのカードに[gold]スライ[/gold]を付与する。",
-  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.smartDescription": "この戦闘中、スキルを使用するたび、そのカードに[gold]スライ[/gold]を付与する。"
+  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.smartDescription": "この戦闘中、スキルを使用するたび、そのカードに[gold]スライ[/gold]を付与する。",
+  "BLEACHMOD-SHUNKO_POWER.title": "瞬閧",
+  "BLEACHMOD-SHUNKO_POWER.description": "[gold]スライ[/gold]でカードを自動プレイするたびに、カードを1枚引き、ランダムな敵1体に4ダメージを与える。",
+  "BLEACHMOD-SHUNKO_POWER.smartDescription": "[gold]スライ[/gold]でカードを自動プレイするたびに、カードを1枚引き、ランダムな敵1体に4ダメージを与える。"
 }

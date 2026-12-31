@@ -364,5 +364,7 @@
   "BLEACHMOD-ONMITSUKIDO_MASTERY_YORUICHI.title": "Onmitsukido Mastery",
   "BLEACHMOD-ONMITSUKIDO_MASTERY_YORUICHI.description": "For the rest of this combat, give each Skill you play [gold]Sly[/gold].",
   "BLEACHMOD-GETTING_SERIOUS_YORUICHI.title": "Getting Serious",
-  "BLEACHMOD-GETTING_SERIOUS_YORUICHI.description": "Discard your entire hand.\nGain 1 [gold]Strength[/gold] and 1 [gold]Dexterity[/gold] for each card discarded."
+  "BLEACHMOD-GETTING_SERIOUS_YORUICHI.description": "Discard your entire hand.\nGain 1 [gold]Strength[/gold] and 1 [gold]Dexterity[/gold] for each card discarded.",
+  "BLEACHMOD-SHUNKO_YORUICHI.title": "Shunko",
+  "BLEACHMOD-SHUNKO_YORUICHI.description": "Gain 2 [gold]Dexterity[/gold].\nWhenever you automatically play a card with [gold]Sly[/gold], draw 1 card and deal 4 damage to a random enemy."
 }

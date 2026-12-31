@@ -39,3 +39,9 @@
 
 - スライ・ドロー・敏捷関連10種とパワーモデル5種を追加。今回のC#はビルド未確認（環境に.NET SDK・ゲームDLLなし）。既存モデルと専用プール登録方式を使用し、初期デッキ・既存キャラ・レリックには変更なし。日英翻訳を追加。専用画像は共通フォールバック。
 - API根拠：GameReference/main の API/AbstractModel.md（BeforeCardAutoPlayed、BeforeCardPlayed、AfterCardPlayed、AfterCardDiscarded、BeforeSideTurnStart）、CardCmd.md、CardPileCmd.md、PowerCmd.md。既存 SnowstormToshiro、UneaseToshiro、RegroupToshiro、IceVortexToshiro、PiercingFrostToshiro、HiddenBladePowers を参照。本体の AutoPlayType.SlyDiscard と CardCmd.ApplyKeyword は公開参照資料（JokerXuan/sts2-source-code の型・メソッドシグネチャ）で確認したが、ユーザーの現行DLLとの一致は未確認。実装コードはMOD側の独自処理。現行DLLでの再照合と、スライ発動順・中断時・ターンリセット・複数プレイヤー・リプレイ・カード複製・重複パワー・ドロー上限・マイナス敏捷・キーワード表示・全手札捨て札の検証をTODOとする。
+
+## 瞬閧（暫定実装）
+
+- ShunkoYoruichi / ShunkoPower：R・Power・2→1EN。敏捷2、スライ実使用完了ごとに1ドロー、ランダムな敵1体に固定4ダメージ（Unpowered）。戦闘終了まで。同名再使用・リプレイによる再付与を防止。通常報酬に1種追加（合計27種）。
+- TODO：雷獣戦形の性能確定・実装と双方の排他判定、形態別戦闘画像・アニメーション、パワーアイコン。カード画像 shunko_yoruichi.png は指定Driveに保存済み、GitHubへの通常・拡大画像反映は未実施。
+- TODO：現行DLLとのAPI照合、ビルド、実機・マルチ、入れ子のスライ・リプレイ・中断・戦闘終了・パワー除去時の検証。現状は共通画像を使用。

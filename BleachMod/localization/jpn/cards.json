@@ -364,5 +364,7 @@
   "BLEACHMOD-ONMITSUKIDO_MASTERY_YORUICHI.title": "隠密機動の極意",
   "BLEACHMOD-ONMITSUKIDO_MASTERY_YORUICHI.description": "この戦闘中、スキルをプレイするたび、そのカードに[gold]スライ[/gold]を付与する。",
   "BLEACHMOD-GETTING_SERIOUS_YORUICHI.title": "本気を出すか",
-  "BLEACHMOD-GETTING_SERIOUS_YORUICHI.description": "手札をすべて捨てる。\n捨てたカード1枚につき[gold]筋力[/gold]1と[gold]敏捷[/gold]1を得る。"
+  "BLEACHMOD-GETTING_SERIOUS_YORUICHI.description": "手札をすべて捨てる。\n捨てたカード1枚につき[gold]筋力[/gold]1と[gold]敏捷[/gold]1を得る。",
+  "BLEACHMOD-SHUNKO_YORUICHI.title": "瞬閧",
+  "BLEACHMOD-SHUNKO_YORUICHI.description": "[gold]敏捷[/gold]2を得る。\n[gold]スライ[/gold]でカードを自動プレイするたびに、カードを1枚引き、ランダムな敵1体に4ダメージを与える。"
 }

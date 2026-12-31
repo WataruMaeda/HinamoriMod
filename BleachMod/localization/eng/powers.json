@@ -169,5 +169,8 @@
   "BLEACHMOD-UPGRADED_ONMITSUKIDO_TRAINING_POWER.smartDescription": "Gain {Amount} [gold]Dexterity[/gold] for every 2 cards discarded in a turn.",
   "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.title": "Onmitsukido Mastery",
   "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.description": "Each Skill you play gains [gold]Sly[/gold] for this combat.",
-  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.smartDescription": "Each Skill you play gains [gold]Sly[/gold] for this combat."
+  "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.smartDescription": "Each Skill you play gains [gold]Sly[/gold] for this combat.",
+  "BLEACHMOD-SHUNKO_POWER.title": "Shunko",
+  "BLEACHMOD-SHUNKO_POWER.description": "Whenever you automatically play a card with [gold]Sly[/gold], draw 1 card and deal 4 damage to a random enemy.",
+  "BLEACHMOD-SHUNKO_POWER.smartDescription": "Whenever you automatically play a card with [gold]Sly[/gold], draw 1 card and deal 4 damage to a random enemy."
 }
