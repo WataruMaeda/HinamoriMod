@@ -23,7 +23,7 @@ public class ShihoinFamilyTreasure : YoruichiModRelic
 
         rewards.Add(new RelicReward(player));
         var options = CardCreationOptions.ForNonCombatWithDefaultOdds([player.Character.CardPool]);
-        // 初期カードのみの試作段階では本体の抽選が失敗するため、通常報酬の候補数を先に確認する。
+        // 解放済みの候補が3種未満だと本体の抽選が失敗するため、通常報酬の候補数を先に確認する。
         var candidates = options.GetPossibleCards(player)
             .Where(card => card.Rarity is CardRarity.Common or CardRarity.Uncommon or CardRarity.Rare)
             .Select(card => card.Id).Distinct();

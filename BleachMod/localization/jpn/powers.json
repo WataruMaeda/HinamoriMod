@@ -143,5 +143,17 @@
   "BLEACHMOD-DOUBLE_PRECAUTION_POWER.smartDescription": "毎ターン、最初に氷の人形が破壊された時、氷の人形を再召喚する。",
   "BLEACHMOD-DISTURBANCE_POWER.title": "霊圧の乱れ",
   "BLEACHMOD-DISTURBANCE_POWER.description": "次のターンのみ混乱する。",
-  "BLEACHMOD-DISTURBANCE_POWER.smartDescription": "次のターンのみ混乱する。"
+  "BLEACHMOD-DISTURBANCE_POWER.smartDescription": "次のターンのみ混乱する。",
+  "BLEACHMOD-HIDDEN_BLADE_RESERVE_POWER.title": "暗剣の備え",
+  "BLEACHMOD-HIDDEN_BLADE_RESERVE_POWER.description": "ターン開始時、[gold]暗剣[/gold]1枚を手札に加える。",
+  "BLEACHMOD-HIDDEN_BLADE_RESERVE_POWER.smartDescription": "ターン開始時、[gold]暗剣[/gold]{Amount}枚を手札に加える。",
+  "BLEACHMOD-HIDDEN_BLADE_MASTERY_POWER.title": "暗剣の熟練",
+  "BLEACHMOD-HIDDEN_BLADE_MASTERY_POWER.description": "[gold]暗剣[/gold]のダメージが4増える。",
+  "BLEACHMOD-HIDDEN_BLADE_MASTERY_POWER.smartDescription": "[gold]暗剣[/gold]のダメージが{Amount}増える。",
+  "BLEACHMOD-SECRETS_OF_STEALTH_POWER.title": "隠密の極意",
+  "BLEACHMOD-SECRETS_OF_STEALTH_POWER.description": "[gold]暗剣[/gold]に[gold]保留[/gold]を付与する。\n毎ターン最初の[gold]暗剣[/gold]のダメージが9増える。",
+  "BLEACHMOD-SECRETS_OF_STEALTH_POWER.smartDescription": "[gold]暗剣[/gold]に[gold]保留[/gold]を付与する。\n毎ターン最初の[gold]暗剣[/gold]のダメージが{Amount}増える。",
+  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.title": "暗剣の雨",
+  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.description": "[gold]暗剣[/gold]が敵全体を攻撃するようになる。",
+  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.smartDescription": "[gold]暗剣[/gold]が敵全体を攻撃するようになる。"
 }

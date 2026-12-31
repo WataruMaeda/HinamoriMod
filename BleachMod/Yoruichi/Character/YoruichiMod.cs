@@ -12,7 +12,7 @@ namespace BleachMod.Yoruichi.Character;
 
 /// <summary>
 /// 四楓院夜一の試作キャラクター。初期HP70・打撃5枚・瞬歩5枚は動作確認用の暫定設定。
-/// 専用画像の完成までは仮素材を利用する。通常報酬プールの内容は今後追加する。
+/// 専用画像の完成までは仮素材を利用する。通常報酬には暗剣関連カードを使用する。
 /// </summary>
 public class YoruichiMod : PlaceholderCharacterModel
 {

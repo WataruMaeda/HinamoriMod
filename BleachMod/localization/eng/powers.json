@@ -142,5 +142,17 @@
   "BLEACHMOD-DOUBLE_PRECAUTION_POWER.smartDescription": "The first time your Ice Doll is destroyed each turn, summon it again.",
   "BLEACHMOD-DISTURBANCE_POWER.title": "Spiritual Pressure Disturbance",
   "BLEACHMOD-DISTURBANCE_POWER.description": "Become Confused next turn.",
-  "BLEACHMOD-DISTURBANCE_POWER.smartDescription": "Become Confused next turn."
+  "BLEACHMOD-DISTURBANCE_POWER.smartDescription": "Become Confused next turn.",
+  "BLEACHMOD-HIDDEN_BLADE_RESERVE_POWER.title": "Hidden Blade Reserve",
+  "BLEACHMOD-HIDDEN_BLADE_RESERVE_POWER.description": "At the start of your turn, add 1 [gold]Hidden Blade[/gold] to your hand.",
+  "BLEACHMOD-HIDDEN_BLADE_RESERVE_POWER.smartDescription": "At the start of your turn, add {Amount} [gold]{Amount:plural:Hidden Blade|Hidden Blades}[/gold] to your hand.",
+  "BLEACHMOD-HIDDEN_BLADE_MASTERY_POWER.title": "Hidden Blade Mastery",
+  "BLEACHMOD-HIDDEN_BLADE_MASTERY_POWER.description": "[gold]Hidden Blades[/gold] deal 4 additional damage.",
+  "BLEACHMOD-HIDDEN_BLADE_MASTERY_POWER.smartDescription": "[gold]Hidden Blades[/gold] deal {Amount} additional damage.",
+  "BLEACHMOD-SECRETS_OF_STEALTH_POWER.title": "Secrets of Stealth",
+  "BLEACHMOD-SECRETS_OF_STEALTH_POWER.description": "[gold]Hidden Blades[/gold] gain [gold]Retain[/gold].\nYour first [gold]Hidden Blade[/gold] each turn deals 9 additional damage.",
+  "BLEACHMOD-SECRETS_OF_STEALTH_POWER.smartDescription": "[gold]Hidden Blades[/gold] gain [gold]Retain[/gold].\nYour first [gold]Hidden Blade[/gold] each turn deals {Amount} additional damage.",
+  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.title": "Rain of Hidden Blades",
+  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.description": "[gold]Hidden Blades[/gold] target ALL enemies.",
+  "BLEACHMOD-RAIN_OF_HIDDEN_BLADES_POWER.smartDescription": "[gold]Hidden Blades[/gold] target ALL enemies."
 }
