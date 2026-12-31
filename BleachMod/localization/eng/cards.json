@@ -376,5 +376,13 @@
   "BLEACHMOD-WARM_UP_YORUICHI.title": "Warm Up",
   "BLEACHMOD-WARM_UP_YORUICHI.description": "Gain {BuffAmount:diff()} [gold]Strength[/gold] and {BuffAmount:diff()} [gold]Dexterity[/gold] this turn.",
   "BLEACHMOD-PHYSICAL_RELEASE_YORUICHI.title": "Physical Release",
-  "BLEACHMOD-PHYSICAL_RELEASE_YORUICHI.description": "Gain {BuffAmount:diff()} [gold]Strength[/gold] and {BuffAmount:diff()} [gold]Dexterity[/gold]."
+  "BLEACHMOD-PHYSICAL_RELEASE_YORUICHI.description": "Gain {BuffAmount:diff()} [gold]Strength[/gold] and {BuffAmount:diff()} [gold]Dexterity[/gold].",
+  "BLEACHMOD-AGILE_MOVEMENT_YORUICHI.title": "Agile Movement",
+  "BLEACHMOD-AGILE_MOVEMENT_YORUICHI.description": "Gain {BuffAmount:diff()} [gold]Stretch[/gold].",
+  "BLEACHMOD-HAKUDA_TRAINING_YORUICHI.title": "Hakuda Training",
+  "BLEACHMOD-HAKUDA_TRAINING_YORUICHI.description": "At the start of your turn, gain {BuffAmount:diff()} [gold]Vigor[/gold].",
+  "BLEACHMOD-SUPPLE_BODY_YORUICHI.title": "Supple Body",
+  "BLEACHMOD-SUPPLE_BODY_YORUICHI.description": "At the start of your turn, gain {BuffAmount:diff()} [gold]Stretch[/gold].",
+  "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.title": "Essence of Hakuda",
+  "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.description": "Whenever you play an Attack, gain [gold]Vigor[/gold] equal to the number of Attacks played this turn. Whenever you play a Skill, gain [gold]Stretch[/gold] equal to the number of Skills played this turn."
 }

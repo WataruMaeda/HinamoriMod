@@ -376,5 +376,13 @@
   "BLEACHMOD-WARM_UP_YORUICHI.title": "準備運動",
   "BLEACHMOD-WARM_UP_YORUICHI.description": "このターン終了時まで[gold]筋力[/gold]{BuffAmount:diff()}と[gold]敏捷[/gold]{BuffAmount:diff()}を得る。",
   "BLEACHMOD-PHYSICAL_RELEASE_YORUICHI.title": "身体の解放",
-  "BLEACHMOD-PHYSICAL_RELEASE_YORUICHI.description": "[gold]筋力[/gold]{BuffAmount:diff()}と[gold]敏捷[/gold]{BuffAmount:diff()}を得る。"
+  "BLEACHMOD-PHYSICAL_RELEASE_YORUICHI.description": "[gold]筋力[/gold]{BuffAmount:diff()}と[gold]敏捷[/gold]{BuffAmount:diff()}を得る。",
+  "BLEACHMOD-AGILE_MOVEMENT_YORUICHI.title": "柔軟な身のこなし",
+  "BLEACHMOD-AGILE_MOVEMENT_YORUICHI.description": "[gold]ストレッチ[/gold]{BuffAmount:diff()}を得る。",
+  "BLEACHMOD-HAKUDA_TRAINING_YORUICHI.title": "白打の鍛錬",
+  "BLEACHMOD-HAKUDA_TRAINING_YORUICHI.description": "ターン開始時、[gold]活力[/gold]{BuffAmount:diff()}を得る。",
+  "BLEACHMOD-SUPPLE_BODY_YORUICHI.title": "しなやかな肉体",
+  "BLEACHMOD-SUPPLE_BODY_YORUICHI.description": "ターン開始時、[gold]ストレッチ[/gold]{BuffAmount:diff()}を得る。",
+  "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.title": "白打の神髄",
+  "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.description": "アタックをプレイするたび、このターンの使用回数に等しい[gold]活力[/gold]を得る。\\nスキルも同様に[gold]ストレッチ[/gold]を得る。"
 }

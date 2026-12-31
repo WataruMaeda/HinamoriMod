@@ -179,5 +179,14 @@
   "BLEACHMOD-RAIJIN_SENKEI_POWER.smartDescription": "自分のターン終了時、敵全体に自身の[gold]敏捷[/gold]に等しいダメージを与える。",
   "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.title": "瞬霳黒猫戦姫",
   "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.description": "戦闘終了まで混乱状態になる。自分のターン開始時、筋力2と敏捷2を得る。",
-  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.smartDescription": "戦闘終了まで混乱状態になる。自分のターン開始時、筋力2と敏捷2を得る。"
+  "BLEACHMOD-SHUNRYU_KOKUBYO_SENKI_POWER.smartDescription": "戦闘終了まで混乱状態になる。自分のターン開始時、筋力2と敏捷2を得る。",
+  "BLEACHMOD-HAKUDA_TRAINING_POWER.title": "白打の鍛錬",
+  "BLEACHMOD-HAKUDA_TRAINING_POWER.description": "ターン開始時、[gold]活力[/gold]{Amount}を得る。",
+  "BLEACHMOD-HAKUDA_TRAINING_POWER.smartDescription": "ターン開始時、[gold]活力[/gold]{Amount}を得る。",
+  "BLEACHMOD-SUPPLE_BODY_POWER.title": "しなやかな肉体",
+  "BLEACHMOD-SUPPLE_BODY_POWER.description": "ターン開始時、[gold]ストレッチ[/gold]{Amount}を得る。",
+  "BLEACHMOD-SUPPLE_BODY_POWER.smartDescription": "ターン開始時、[gold]ストレッチ[/gold]{Amount}を得る。",
+  "BLEACHMOD-HAKUDA_ESSENCE_POWER.title": "白打の神髄",
+  "BLEACHMOD-HAKUDA_ESSENCE_POWER.description": "アタック・スキルの使用回数に応じて活力・ストレッチを得る。重複数：{Amount}。",
+  "BLEACHMOD-HAKUDA_ESSENCE_POWER.smartDescription": "アタック・スキルの使用回数に応じて活力・ストレッチを得る。重複数：{Amount}。"
 }
