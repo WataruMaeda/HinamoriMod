@@ -17,9 +17,10 @@ namespace BleachMod.Yoruichi.Character;
 public class YoruichiMod : PlaceholderCharacterModel
 {
     public const string CharacterId = "YoruichiMod";
-    public static readonly Color Color = new("e4ac55");
+    public static readonly Color Color = new("a66bdb");
 
     public override Color NameColor => Color;
+    public override Color MapDrawingColor => Color;
     public override CharacterGender Gender => CharacterGender.Feminine;
     public override int StartingHp => 70;
 
