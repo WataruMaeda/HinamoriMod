@@ -173,5 +173,8 @@
   "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.smartDescription": "この戦闘中、スキルを使用するたび、そのカードに[gold]スライ[/gold]を付与する。",
   "BLEACHMOD-SHUNKO_POWER.title": "瞬閧",
   "BLEACHMOD-SHUNKO_POWER.description": "[gold]スライ[/gold]でカードを自動プレイするたびに、カードを1枚引き、ランダムな敵1体に4ダメージを与える。",
-  "BLEACHMOD-SHUNKO_POWER.smartDescription": "[gold]スライ[/gold]でカードを自動プレイするたびに、カードを1枚引き、ランダムな敵1体に4ダメージを与える。"
+  "BLEACHMOD-SHUNKO_POWER.smartDescription": "[gold]スライ[/gold]でカードを自動プレイするたびに、カードを1枚引き、ランダムな敵1体に4ダメージを与える。",
+  "BLEACHMOD-RAIJIN_SENKEI_POWER.title": "瞬閧・雷神戦形",
+  "BLEACHMOD-RAIJIN_SENKEI_POWER.description": "自分のターン終了時、敵全体に自身の[gold]敏捷[/gold]に等しいダメージを与える。",
+  "BLEACHMOD-RAIJIN_SENKEI_POWER.smartDescription": "自分のターン終了時、敵全体に自身の[gold]敏捷[/gold]に等しいダメージを与える。"
 }

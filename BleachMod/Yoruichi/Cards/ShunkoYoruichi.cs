@@ -12,12 +12,11 @@ public sealed class ShunkoYoruichi() : YoruichiModCard(2, CardType.Power, CardRa
 {
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(CardKeyword.Sly)];
     protected override bool IsPlayable => base.IsPlayable &&
-        (!IsMutable || CombatState == null || Owner.Creature.GetPower<ShunkoPower>() == null);
+        (!IsMutable || CombatState == null || (Owner.Creature.GetPower<ShunkoPower>() == null && Owner.Creature.GetPower<RaijinSenkeiPower>() == null));
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        // TODO: 雷獣戦形実装時に双方の形態を共通判定する。
-        if (Owner.Creature.GetPower<ShunkoPower>() != null) return;
+        if (Owner.Creature.GetPower<ShunkoPower>() != null || Owner.Creature.GetPower<RaijinSenkeiPower>() != null) return;
         var power = await PowerCmd.Apply<ShunkoPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
         if (power != null && YoruichiDiscard.CanContinue(this))
             await PowerCmd.Apply<DexterityPower>(choiceContext, Owner.Creature, 2m, Owner.Creature, this);

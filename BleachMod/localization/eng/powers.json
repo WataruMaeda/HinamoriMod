@@ -172,5 +172,8 @@
   "BLEACHMOD-ONMITSUKIDO_MASTERY_POWER.smartDescription": "Each Skill you play gains [gold]Sly[/gold] for this combat.",
   "BLEACHMOD-SHUNKO_POWER.title": "Shunko",
   "BLEACHMOD-SHUNKO_POWER.description": "Whenever you automatically play a card with [gold]Sly[/gold], draw 1 card and deal 4 damage to a random enemy.",
-  "BLEACHMOD-SHUNKO_POWER.smartDescription": "Whenever you automatically play a card with [gold]Sly[/gold], draw 1 card and deal 4 damage to a random enemy."
+  "BLEACHMOD-SHUNKO_POWER.smartDescription": "Whenever you automatically play a card with [gold]Sly[/gold], draw 1 card and deal 4 damage to a random enemy.",
+  "BLEACHMOD-RAIJIN_SENKEI_POWER.title": "Shunko: Raijin Senkei",
+  "BLEACHMOD-RAIJIN_SENKEI_POWER.description": "At the end of your turn, deal damage equal to your [gold]Dexterity[/gold] to ALL enemies.",
+  "BLEACHMOD-RAIJIN_SENKEI_POWER.smartDescription": "At the end of your turn, deal damage equal to your [gold]Dexterity[/gold] to ALL enemies."
 }
