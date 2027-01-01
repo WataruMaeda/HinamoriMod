@@ -392,5 +392,9 @@
   "BLEACHMOD-OVERWHELMING_MARTIAL_ARTS_YORUICHI.title": "圧倒的な体術",
   "BLEACHMOD-OVERWHELMING_MARTIAL_ARTS_YORUICHI.description": "{Damage:diff()}ダメージを{HitCount}回与える。",
   "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.title": "瞬神の猛攻",
-  "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.description": "{Damage:diff()}ダメージをX回与える。"
+  "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.description": "{Damage:diff()}ダメージをX回与える。",
+  "BLEACHMOD-STEALTH_STRIKE_YORUICHI.title": "隠密の一撃",
+  "BLEACHMOD-STEALTH_STRIKE_YORUICHI.description": "{Damage:diff()}ダメージを与える。\n[gold]暗剣[/gold]{Cards:diff()}枚を手札に加える。",
+  "BLEACHMOD-FLASH_GODDESS_INGENUITY_YORUICHI.title": "瞬神の機転",
+  "BLEACHMOD-FLASH_GODDESS_INGENUITY_YORUICHI.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\nカードを2枚引く。\nカードを1枚選んで捨てる。"
 }

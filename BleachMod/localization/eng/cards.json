@@ -392,5 +392,9 @@
   "BLEACHMOD-OVERWHELMING_MARTIAL_ARTS_YORUICHI.title": "Overwhelming Martial Arts",
   "BLEACHMOD-OVERWHELMING_MARTIAL_ARTS_YORUICHI.description": "Deal {Damage:diff()} damage {HitCount} times.",
   "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.title": "Flash Goddess Assault",
-  "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.description": "Deal {Damage:diff()} damage X times."
+  "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.description": "Deal {Damage:diff()} damage X times.",
+  "BLEACHMOD-STEALTH_STRIKE_YORUICHI.title": "Stealth Strike",
+  "BLEACHMOD-STEALTH_STRIKE_YORUICHI.description": "Deal {Damage:diff()} damage.\nAdd {Cards:diff()} [gold]Hidden Blades[/gold] to your hand.",
+  "BLEACHMOD-FLASH_GODDESS_INGENUITY_YORUICHI.title": "Flash Goddess's Ingenuity",
+  "BLEACHMOD-FLASH_GODDESS_INGENUITY_YORUICHI.description": "Gain {Block:diff()} [gold]Block[/gold].\nDraw 2 cards.\nDiscard 1 card."
 }

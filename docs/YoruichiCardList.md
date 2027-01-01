@@ -1,11 +1,13 @@
 # 四楓院夜一 — カード一覧
 
-初期デッキでのキャラクター選択・戦闘確認用の仮カード。暗剣関連カードは初期デッキには含めない。
+初期デッキは打撃4枚、瞬歩4枚、隠密の一撃1枚、瞬神の機転1枚。暗剣Tokenそのものは初期デッキに含めない。
 
 | 名称（仮） | 英語（仮） | クラス | 種類・レアリティ | EN | 通常 → 強化 | 初期枚数 | 状態 |
 |---|---|---|---|---:|---|---:|---|
-| 打撃 | Strike | StrikeYoruichi | Attack / Basic | 1 | 単体6 → 9ダメージ | 5 | 暫定実装・未検証 |
-| 瞬歩 | Shunpo | ShunpoYoruichi | Skill / Basic | 1 | 5 → 8ブロック | 5 | 暫定実装・未検証 |
+| 打撃 | Strike | StrikeYoruichi | Attack / Basic | 1 | 単体6 → 9ダメージ | 4 | 実装・未検証 |
+| 瞬歩 | Shunpo | ShunpoYoruichi | Skill / Basic | 1 | 5 → 8ブロック | 4 | 実装・未検証 |
+| 隠密の一撃 | Stealth Strike | StealthStrikeYoruichi | Attack / Basic | 1 | 6ダメージ、暗剣1→2枚 | 1 | 実装・未検証 |
+| 瞬神の機転 | Flash Goddess's Ingenuity | FlashGoddessIngenuityYoruichi | Skill / Basic | 1→0 | 3ブロック、2ドロー、1枚捨てる | 1 | 実装・未検証 |
 
 暗剣・スライ・ドローの通常報酬を追加。瞬閧の具体的な性能と専用画像は未確定。
 
@@ -116,3 +118,9 @@ TODO：現行DLLで VigorPower、FlexPotionPower、SpeedPotionPower の具象型
 | 圧倒的な体術 | OverwhelmingMartialArtsYoruichi | Attack/R | 2 | 3→4ダメージ×5 |
 
 全て敵1体を対象とし、状態異常なし。既存の綴雷電の WithHitCount と日番谷の俺の武器の ResolveEnergyXValue を参照し、本体の攻撃補正・活力消費を使用。多段はカード使用1回。X=0は攻撃なし。カードモデル合計40種（Basic2/C9/UC14/R13/Token2）、通常報酬候補32種（マルチ専用1種・ストレッチ未完成3種を除く）。TODO：現行DLL、活力の多段補正、X無料化・自動使用・リプレイ、対象死亡、マルチ、ビルド、実機、カード画像。既存キャラ変更なし。
+
+## 初期専用カード（2027-01-01確定・コード実装）
+
+- 隠密の一撃：Basic Attack 1EN、6ダメージ、暗剣1→2枚生成。生成する暗剣自体は未強化。瞬神の機転：Basic Skill 1→0EN、3ブロック、2ドロー、1枚選択捨て札。既存の HiddenBladeSource と YoruichiDiscard を使用し、本体のスライを起動する。
+- 初期デッキは打撃4・瞬歩4・専用各1、計10枚。カードモデル合計42種（Basic4/C9/UC14/R13/Token2）、通常報酬候補32種で変更なし。初期レリック・他キャラは変更なし。
+- TODO：現行DLL・ビルド・実機、初期デッキ登録、強化表示、通常報酬除外、手札満杯・不足、スライ・自動使用・リプレイ・マルチ、専用画像を確認。
