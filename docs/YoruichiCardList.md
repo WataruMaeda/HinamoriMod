@@ -105,3 +105,14 @@ TODO：現行DLLで VigorPower、FlexPotionPower、SpeedPotionPower の具象型
 | 白打の神髄 | HakudaEssenceYoruichi | Power/R | 2→1 | アタック・スキル実使用完了ごとに種類別のターン内回数×スタック数の活力・ストレッチ |
 
 白打の神髄は付与後から独立カウントし、所有者ターン開始時にリセット。自動使用・リプレイも実行回ごと、多段は1回。既存活力の消費は本体に委ねる。途中付与前の使用回数を含める場合の履歴API、敵ターン中の自動使用、入れ子、消費順はTODO。ストレッチは本体ローカライズで効果確認済みだが具象型未確認のため YoruichiStretch.Apply にTODOを残し、実際の付与は未実装。未完成3種は FilterThroughEpochs で報酬から除外（他の生成経路は要確認）。白打の鍛錬のみ通常報酬に追加。カードモデル合計36種、通常報酬候補28種。現行DLL照合・ビルド・実機・画像は未対応。
+
+## 白打・連続攻撃4種（2027-01-01、暫定実装）
+
+| 名称（仮） | クラス | 種類・レア | EN | 通常→強化 |
+|---|---|---|---|---|
+| 連続打撃 | ComboStrikeYoruichi | Attack/C | 1 | 3→4ダメージ×3 |
+| 神速の白打 | SwiftHakudaYoruichi | Attack/UC | 2 | 4→5ダメージ×3、スライ |
+| 瞬神の猛攻 | FlashGoddessAssaultYoruichi | Attack/R | X | 5→7ダメージ×X |
+| 圧倒的な体術 | OverwhelmingMartialArtsYoruichi | Attack/R | 2 | 3→4ダメージ×5 |
+
+全て敵1体を対象とし、状態異常なし。既存の綴雷電の WithHitCount と日番谷の俺の武器の ResolveEnergyXValue を参照し、本体の攻撃補正・活力消費を使用。多段はカード使用1回。X=0は攻撃なし。カードモデル合計40種（Basic2/C9/UC14/R13/Token2）、通常報酬候補32種（マルチ専用1種・ストレッチ未完成3種を除く）。TODO：現行DLL、活力の多段補正、X無料化・自動使用・リプレイ、対象死亡、マルチ、ビルド、実機、カード画像。既存キャラ変更なし。

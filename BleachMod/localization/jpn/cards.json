@@ -384,5 +384,13 @@
   "BLEACHMOD-SUPPLE_BODY_YORUICHI.title": "しなやかな肉体",
   "BLEACHMOD-SUPPLE_BODY_YORUICHI.description": "ターン開始時、[gold]ストレッチ[/gold]{BuffAmount:diff()}を得る。",
   "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.title": "白打の神髄",
-  "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.description": "アタックをプレイするたび、このターンの使用回数に等しい[gold]活力[/gold]を得る。\\nスキルも同様に[gold]ストレッチ[/gold]を得る。"
+  "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.description": "アタックをプレイするたび、このターンの使用回数に等しい[gold]活力[/gold]を得る。\\nスキルも同様に[gold]ストレッチ[/gold]を得る。",
+  "BLEACHMOD-COMBO_STRIKE_YORUICHI.title": "連続打撃",
+  "BLEACHMOD-COMBO_STRIKE_YORUICHI.description": "{Damage:diff()}ダメージを{HitCount}回与える。",
+  "BLEACHMOD-SWIFT_HAKUDA_YORUICHI.title": "神速の白打",
+  "BLEACHMOD-SWIFT_HAKUDA_YORUICHI.description": "{Damage:diff()}ダメージを{HitCount}回与える。",
+  "BLEACHMOD-OVERWHELMING_MARTIAL_ARTS_YORUICHI.title": "圧倒的な体術",
+  "BLEACHMOD-OVERWHELMING_MARTIAL_ARTS_YORUICHI.description": "{Damage:diff()}ダメージを{HitCount}回与える。",
+  "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.title": "瞬神の猛攻",
+  "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.description": "{Damage:diff()}ダメージをX回与える。"
 }

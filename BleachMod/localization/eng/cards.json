@@ -384,5 +384,13 @@
   "BLEACHMOD-SUPPLE_BODY_YORUICHI.title": "Supple Body",
   "BLEACHMOD-SUPPLE_BODY_YORUICHI.description": "At the start of your turn, gain {BuffAmount:diff()} [gold]Stretch[/gold].",
   "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.title": "Essence of Hakuda",
-  "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.description": "Whenever you play an Attack, gain [gold]Vigor[/gold] equal to the number of Attacks played this turn. Whenever you play a Skill, gain [gold]Stretch[/gold] equal to the number of Skills played this turn."
+  "BLEACHMOD-HAKUDA_ESSENCE_YORUICHI.description": "Whenever you play an Attack, gain [gold]Vigor[/gold] equal to the number of Attacks played this turn. Whenever you play a Skill, gain [gold]Stretch[/gold] equal to the number of Skills played this turn.",
+  "BLEACHMOD-COMBO_STRIKE_YORUICHI.title": "Combo Strike",
+  "BLEACHMOD-COMBO_STRIKE_YORUICHI.description": "Deal {Damage:diff()} damage {HitCount} times.",
+  "BLEACHMOD-SWIFT_HAKUDA_YORUICHI.title": "Swift Hakuda",
+  "BLEACHMOD-SWIFT_HAKUDA_YORUICHI.description": "Deal {Damage:diff()} damage {HitCount} times.",
+  "BLEACHMOD-OVERWHELMING_MARTIAL_ARTS_YORUICHI.title": "Overwhelming Martial Arts",
+  "BLEACHMOD-OVERWHELMING_MARTIAL_ARTS_YORUICHI.description": "Deal {Damage:diff()} damage {HitCount} times.",
+  "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.title": "Flash Goddess Assault",
+  "BLEACHMOD-FLASH_GODDESS_ASSAULT_YORUICHI.description": "Deal {Damage:diff()} damage X times."
 }
