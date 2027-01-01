@@ -30,7 +30,7 @@
 ## APIと検証事項
 
 - GameReference/main: API/AbstractModel.md、API/CardPlay.md、API/PowerCmd.md、API/RelicModel.md、Mechanics/CardPlayFlow.md、Mechanics/TurnLifecycle.md。解析対象 Steam build 26660232、SHA-256 62ECBE91093E1FA862DE4329AAC865209DCB297804CAF0F0520D92D8C0B4A9C3。現行DLLとの一致未確認。
-- 既存 MOD の SekkiStone、ZombiePower、HyorinmaruResonancePower を確認。AfterCardPlayed は効果後・実行回ごと。PowerCmd.Apply には所有者のクリーチャーと choiceContext を渡す。攻撃・スキル別5回、10回、混在、パワー除外、複数ターン、戦闘リセット、他プレイヤー、自動使用・リプレイ、多段を検証する。
+- 既存 MOD の SekkiStone、ZombiePower、HyorinmaruResonancePower を確認。AfterCardPlayed は効果後・実行回ごと。PowerCmd.Apply には所有者のクリーチャーと choiceContext を渡す。攻撃・スキル別7回、14回（強化版5回、10回）、混在、パワー除外、複数ターン、戦闘リセット、他プレイヤー、自動使用・リプレイ、多段を検証する。
 - 四楓院家の財宝は TryModifyRestSiteHealRewards と ForNonCombatWithDefaultOdds を使用。代替モデルで所有者判定、模擬休憩除外、通常候補3種未満と3種以上、連続発動を確認。実機でHP全快、鍛冶、報酬取得・スキップ、マルチ同期を確認する。
 - 追加レリック・ポーションは未作成。通常ランの進行・報酬生成・保存再開は実機未確認。
 - 選択画面のアイコンに yoruichi_icon_preview.png（256×256）を使用し、カード・レリックは共通フォールバックを利用。選択・戦闘での表示未確認。
@@ -91,3 +91,9 @@ TODO：現行DLLで VigorPower、FlexPotionPower、SpeedPotionPower の具象型
 | 圧倒的な体術 | OverwhelmingMartialArtsYoruichi | Attack/R | 2 | 3→4ダメージ×5 |
 
 全て敵1体を対象とし、状態異常なし。既存の綴雷電の WithHitCount と日番谷の俺の武器の ResolveEnergyXValue を参照し、本体の攻撃補正・活力消費を使用。多段はカード使用1回。X=0は攻撃なし。カードモデル合計40種（Basic2/C9/UC14/R13/Token2）、通常報酬候補32種（マルチ専用1種・ストレッチ未完成3種を除く）。TODO：現行DLL、活力の多段補正、X無料化・自動使用・リプレイ、対象死亡、マルチ、ビルド、実機、カード画像。既存キャラ変更なし。
+
+## 瞬神の真髄（2027-01-01確定・コード実装）
+
+- 瞬神の称号はアタック・スキル各7回に変更。瞬神の真髄（FlashGoddessEssence / Essence of the Flash Goddess、Ancient）は戦闘開始時に筋力3・敏捷3、各5回ごとに対応能力1。独立カウンターは戦闘開始時リセット、ターンをまたぐ。自動使用・リプレイは実行回ごと、多段は1回。
+- オロバスの初期レリック交換に夜一専用パッチを追加。財宝は交換対象外、初期所持は変更なし。既存の日番谷パッチと戦闘開始時の PowerCmd.Apply を参照。雛森・日番谷のコードは変更なし。
+- TODO：現行DLL照合、ビルド、実機で交換選択・交換後の財宝保持・再交換不可・初期能力付与順・7/5回の境界・マルチ・専用画像を確認。

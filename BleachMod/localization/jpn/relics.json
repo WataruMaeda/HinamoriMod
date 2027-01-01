@@ -87,9 +87,12 @@
   "BLEACHMOD-ESSENCE_OF_HYORINMARU.description": "氷スロットが追加で3個増える。戦闘開始時、氷スロットをすべて満たす。毎ターン開始時、空きがあれば氷1を生成する。",
   "BLEACHMOD-ESSENCE_OF_HYORINMARU.flavor": "鍔を巡る氷龍が、静かに目を覚ます。",
   "BLEACHMOD-FLASH_GODDESS_TITLE.title": "瞬神の称号",
-  "BLEACHMOD-FLASH_GODDESS_TITLE.description": "戦闘中、アタックを5回使用するたびに[gold]筋力[/gold]1、スキルを5回使用するたびに[gold]敏捷[/gold]1を得る。",
+  "BLEACHMOD-FLASH_GODDESS_TITLE.description": "戦闘中、アタックを7回使用するたびに[gold]筋力[/gold]1、スキルを7回使用するたびに[gold]敏捷[/gold]1を得る。",
   "BLEACHMOD-FLASH_GODDESS_TITLE.flavor": "鍛錬の積み重ねは、戦いの中で力となる。",
   "BLEACHMOD-SHIHOIN_FAMILY_TREASURE.title": "四楓院家の財宝",
   "BLEACHMOD-SHIHOIN_FAMILY_TREASURE.description": "休憩所で休憩すると、通常の回復に加えてレリック1個とカード報酬1件を得る。",
-  "BLEACHMOD-SHIHOIN_FAMILY_TREASURE.flavor": "受け継がれてきた宝の一つ。"
+  "BLEACHMOD-SHIHOIN_FAMILY_TREASURE.flavor": "受け継がれてきた宝の一つ。",
+  "BLEACHMOD-FLASH_GODDESS_ESSENCE.title": "瞬神の真髄",
+  "BLEACHMOD-FLASH_GODDESS_ESSENCE.description": "戦闘開始時、[gold]筋力[/gold]3と[gold]敏捷[/gold]3を得る。戦闘中、アタックを5回使用するたびに[gold]筋力[/gold]1、スキルを5回使用するたびに[gold]敏捷[/gold]1を得る。",
+  "BLEACHMOD-FLASH_GODDESS_ESSENCE.flavor": "積み重ねた鍛錬が、瞬神の力を解き放つ。"
 }

@@ -7,13 +7,13 @@ using MegaCrit.Sts2.Core.Models.Powers;
 namespace BleachMod.Yoruichi.Relics;
 
 /// <summary>
-/// 瞬神の称号（仮）。戦闘中、アタック5回で筋力1、スキル5回で敏捷1を得る。
+/// 瞬神の称号（仮）。戦闘中、アタック7回で筋力1、スキル7回で敏捷1を得る。
 /// 両方の進捗を独立して保持し、毎戦闘開始時に初期化する。リプレイ・自動使用も1実行ごとに数える。
 /// </summary>
 public class FlashGoddessTitle : YoruichiModRelic
 {
     public override RelicRarity Rarity => RelicRarity.Starter;
-    internal const int PlaysPerBonus = 5;
+    internal virtual int PlaysPerBonus => 7;
     private int _attacks;
     private int _skills;
 

@@ -87,9 +87,12 @@
   "BLEACHMOD-ESSENCE_OF_HYORINMARU.description": "Gain 3 additional Ice slots. At the start of combat, fill all Ice slots. At the start of your turn, generate 1 Ice if there is room.",
   "BLEACHMOD-ESSENCE_OF_HYORINMARU.flavor": "The ice dragon coiled around the guard quietly awakens.",
   "BLEACHMOD-FLASH_GODDESS_TITLE.title": "Title of the Flash Goddess",
-  "BLEACHMOD-FLASH_GODDESS_TITLE.description": "Every 5 Attacks you play in combat, gain 1 [gold]Strength[/gold]. Every 5 Skills you play, gain 1 [gold]Dexterity[/gold].",
+  "BLEACHMOD-FLASH_GODDESS_TITLE.description": "Every 7 Attacks you play in combat, gain 1 [gold]Strength[/gold]. Every 7 Skills you play, gain 1 [gold]Dexterity[/gold].",
   "BLEACHMOD-FLASH_GODDESS_TITLE.flavor": "Training bears fruit in the heat of battle.",
   "BLEACHMOD-SHIHOIN_FAMILY_TREASURE.title": "Shihoin Family Treasure",
   "BLEACHMOD-SHIHOIN_FAMILY_TREASURE.description": "When you Rest at a Rest Site, gain 1 additional Relic and 1 Card Reward.",
-  "BLEACHMOD-SHIHOIN_FAMILY_TREASURE.flavor": "One of the treasures passed down through generations."
+  "BLEACHMOD-SHIHOIN_FAMILY_TREASURE.flavor": "One of the treasures passed down through generations.",
+  "BLEACHMOD-FLASH_GODDESS_ESSENCE.title": "Essence of the Flash Goddess",
+  "BLEACHMOD-FLASH_GODDESS_ESSENCE.description": "At the start of combat, gain 3 [gold]Strength[/gold] and 3 [gold]Dexterity[/gold]. Every 5 Attacks you play in combat, gain 1 [gold]Strength[/gold]. Every 5 Skills you play, gain 1 [gold]Dexterity[/gold].",
+  "BLEACHMOD-FLASH_GODDESS_ESSENCE.flavor": "Years of training unleash the Flash Goddess's power."
 }
